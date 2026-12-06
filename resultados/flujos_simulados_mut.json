@@ -1,0 +1,260 @@
+{
+  "interseccion": "Nudo Tobalaba / Av. Apoquindo / Av. Nueva Providencia — Cámara MUT",
+  "geometry_version": "v3_multi_acceso",
+  "clips_analizados": 30,
+  "bloque_pico": "11:00-12:00",
+  "composicion_vehicular": {
+    "auto": 0.8176,
+    "bus": 0.1052,
+    "camion": 0.0651,
+    "moto": 0.012
+  },
+  "por_acceso": {
+    "apoquindo_in": {
+      "nombre": "Av. Apoquindo (Entrada Oriente — 3 pistas)",
+      "carriles": 3,
+      "simulador_tramo": "Apoquindo_in",
+      "flujo_prom_veh_h": 738.0,
+      "demanda_prom_veh_h": 858.0,
+      "flujo_bloque_pico_veh_h": 2040.0,
+      "verde_prom_s": 35.2,
+      "amarillo_prom_s": 2.4,
+      "rojo_prom_s": 22.4,
+      "detencion_prom_s": 5.9
+    },
+    "tobalaba_in": {
+      "nombre": "Av. Tobalaba (Entrada Sur->Norte — 2 pistas Norte)",
+      "carriles": 2,
+      "simulador_tramo": "Tobalaba_S_in",
+      "flujo_prom_veh_h": 216.0,
+      "demanda_prom_veh_h": 312.0,
+      "flujo_bloque_pico_veh_h": 120.0,
+      "verde_prom_s": 16.7,
+      "amarillo_prom_s": 2.4,
+      "rojo_prom_s": 40.9,
+      "detencion_prom_s": 15.92
+    },
+    "nueva_providencia_in": {
+      "nombre": "Av. Nueva Providencia (Entrada SO->NE — 3 pistas)",
+      "carriles": 3,
+      "simulador_tramo": "Providencia_in",
+      "flujo_prom_veh_h": 548.0,
+      "demanda_prom_veh_h": 640.0,
+      "flujo_bloque_pico_veh_h": 1140.0,
+      "verde_prom_s": 35.2,
+      "amarillo_prom_s": 2.4,
+      "rojo_prom_s": 22.4,
+      "detencion_prom_s": 9.62
+    }
+  },
+  "por_salida": {
+    "encomenderos_out": {
+      "nombre": "Encomenderos (Salida Poniente — 2 pistas)",
+      "carriles": 2,
+      "flujo_prom_veh_h": 250.0
+    },
+    "tajamar_out": {
+      "nombre": "Tajamar (Salida Poniente — 3 pistas)",
+      "carriles": 3,
+      "flujo_prom_veh_h": 58.0
+    },
+    "nueva_providencia_out": {
+      "nombre": "Av. Nueva Providencia (Salida Poniente — 4 pistas)",
+      "carriles": 4,
+      "flujo_prom_veh_h": 672.0
+    },
+    "apoquindo_out": {
+      "nombre": "Av. Apoquindo (Salida Oriente — 3 pistas)",
+      "carriles": 3,
+      "flujo_prom_veh_h": 446.0
+    },
+    "tobalaba_sur_out": {
+      "nombre": "Av. Tobalaba (Salida Sur — 1 pista Sur)",
+      "carriles": 1,
+      "flujo_prom_veh_h": 268.0
+    }
+  },
+  "matriz_od": {
+    "apoquindo_in": {
+      "encomenderos_out": {
+        "vehiculos_totales": 86,
+        "probabilidad": 0.2331
+      },
+      "tajamar_out": {
+        "vehiculos_totales": 23,
+        "probabilidad": 0.0623
+      },
+      "nueva_providencia_out": {
+        "vehiculos_totales": 260,
+        "probabilidad": 0.7046
+      }
+    },
+    "tobalaba_in": {
+      "apoquindo_out": {
+        "vehiculos_totales": 12,
+        "probabilidad": 0.1111
+      },
+      "encomenderos_out": {
+        "vehiculos_totales": 39,
+        "probabilidad": 0.3611
+      },
+      "tajamar_out": {
+        "vehiculos_totales": 6,
+        "probabilidad": 0.0556
+      },
+      "nueva_providencia_out": {
+        "vehiculos_totales": 51,
+        "probabilidad": 0.4722
+      }
+    },
+    "nueva_providencia_in": {
+      "apoquindo_out": {
+        "vehiculos_totales": 196,
+        "probabilidad": 0.7153
+      },
+      "tobalaba_sur_out": {
+        "vehiculos_totales": 78,
+        "probabilidad": 0.2847
+      }
+    }
+  },
+  "aforos": {
+    "Apoquindo_in": 858.0,
+    "Tobalaba_S_in": 312.0,
+    "Providencia_in": 640.0
+  },
+  "origen_datos": "simulacion",
+  "etiqueta": "A0 — Realidad Calibrada Cruce Tobalaba MUT (Punta Tarde Diurna 13:00–18:00)",
+  "seed": 42,
+  "perfil_real_aplicado": true,
+  "kpis_simulador": {
+    "completados": 911,
+    "velocidad_prom_kmh": 33.2,
+    "demora_prom_s_por_vehiculo": 10.8,
+    "los_global": "B",
+    "tiempo_viaje_prom_s_por_persona": 39.1,
+    "demora_prom_s_por_persona": 11.5,
+    "tiempos_od": {
+      "Providencia_in->Apoquindo_out": {
+        "origen": "Providencia_in",
+        "destino": "Apoquindo_out",
+        "n": 212,
+        "tiempo_prom_s": 32.7,
+        "tiempo_min_s": 27.0,
+        "tiempo_max_s": 58.0,
+        "dist_m": 365.0,
+        "vel_prom_kmh": 40.2
+      },
+      "Apoquindo_in->Providencia_out": {
+        "origen": "Apoquindo_in",
+        "destino": "Providencia_out",
+        "n": 291,
+        "tiempo_prom_s": 34.9,
+        "tiempo_min_s": 27.0,
+        "tiempo_max_s": 59.0,
+        "dist_m": 365.0,
+        "vel_prom_kmh": 37.6
+      },
+      "Apoquindo_in->Vitacura_out": {
+        "origen": "Apoquindo_in",
+        "destino": "Vitacura_out",
+        "n": 95,
+        "tiempo_prom_s": 33.3,
+        "tiempo_min_s": 27.0,
+        "tiempo_max_s": 57.0,
+        "dist_m": 350.0,
+        "vel_prom_kmh": 37.8
+      },
+      "Apoquindo_in->Tobalaba_N_out": {
+        "origen": "Apoquindo_in",
+        "destino": "Tobalaba_N_out",
+        "n": 26,
+        "tiempo_prom_s": 31.7,
+        "tiempo_min_s": 25.0,
+        "tiempo_max_s": 53.0,
+        "dist_m": 330.0,
+        "vel_prom_kmh": 37.4
+      },
+      "Providencia_in->Tobalaba_S_out": {
+        "origen": "Providencia_in",
+        "destino": "Tobalaba_S_out",
+        "n": 84,
+        "tiempo_prom_s": 36.4,
+        "tiempo_min_s": 29.0,
+        "tiempo_max_s": 58.0,
+        "dist_m": 380.0,
+        "vel_prom_kmh": 37.6
+      },
+      "Tobalaba_N_in->Apoquindo_out": {
+        "origen": "Tobalaba_N_in",
+        "destino": "Apoquindo_out",
+        "n": 15,
+        "tiempo_prom_s": 48.3,
+        "tiempo_min_s": 26.0,
+        "tiempo_max_s": 78.0,
+        "dist_m": 330.0,
+        "vel_prom_kmh": 24.6
+      },
+      "Tobalaba_S_in->Vitacura_out": {
+        "origen": "Tobalaba_S_in",
+        "destino": "Vitacura_out",
+        "n": 42,
+        "tiempo_prom_s": 49.5,
+        "tiempo_min_s": 28.0,
+        "tiempo_max_s": 78.0,
+        "dist_m": 365.0,
+        "vel_prom_kmh": 26.5
+      },
+      "Tobalaba_S_in->Providencia_out": {
+        "origen": "Tobalaba_S_in",
+        "destino": "Providencia_out",
+        "n": 50,
+        "tiempo_prom_s": 52.2,
+        "tiempo_min_s": 29.0,
+        "tiempo_max_s": 81.0,
+        "dist_m": 380.0,
+        "vel_prom_kmh": 26.2
+      },
+      "Tobalaba_N_in->Providencia_out": {
+        "origen": "Tobalaba_N_in",
+        "destino": "Providencia_out",
+        "n": 23,
+        "tiempo_prom_s": 48.0,
+        "tiempo_min_s": 27.0,
+        "tiempo_max_s": 77.0,
+        "dist_m": 350.0,
+        "vel_prom_kmh": 26.2
+      },
+      "Tobalaba_N_in->Tobalaba_S_out": {
+        "origen": "Tobalaba_N_in",
+        "destino": "Tobalaba_S_out",
+        "n": 55,
+        "tiempo_prom_s": 51.5,
+        "tiempo_min_s": 27.0,
+        "tiempo_max_s": 81.0,
+        "dist_m": 345.0,
+        "vel_prom_kmh": 24.1
+      },
+      "Tobalaba_S_in->Tobalaba_N_out": {
+        "origen": "Tobalaba_S_in",
+        "destino": "Tobalaba_N_out",
+        "n": 6,
+        "tiempo_prom_s": 38.3,
+        "tiempo_min_s": 27.0,
+        "tiempo_max_s": 71.0,
+        "dist_m": 345.0,
+        "vel_prom_kmh": 32.4
+      },
+      "Tobalaba_S_in->Apoquindo_out": {
+        "origen": "Tobalaba_S_in",
+        "destino": "Apoquindo_out",
+        "n": 12,
+        "tiempo_prom_s": 48.5,
+        "tiempo_min_s": 28.0,
+        "tiempo_max_s": 77.0,
+        "dist_m": 360.0,
+        "vel_prom_kmh": 26.7
+      }
+    }
+  }
+}

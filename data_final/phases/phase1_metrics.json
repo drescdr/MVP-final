@@ -1,0 +1,272 @@
+{
+  "1": {
+    "vehiculos_totales": 313,
+    "tipo_vehiculo": {
+      "auto": 270,
+      "bus": 14,
+      "camion": 22,
+      "moto": 7
+    }
+  },
+  "2": {
+    "vehiculos_totales": 262,
+    "tipo_vehiculo": {
+      "auto": 163,
+      "bus": 42,
+      "camion": 47,
+      "moto": 10
+    }
+  },
+  "3": {
+    "vehiculos_totales": 347,
+    "tipo_vehiculo": {
+      "auto": 248,
+      "bus": 23,
+      "camion": 67,
+      "moto": 9
+    }
+  },
+  "4": {
+    "vehiculos_totales": 203,
+    "tipo_vehiculo": {
+      "auto": 167,
+      "bus": 15,
+      "camion": 17,
+      "moto": 4
+    }
+  },
+  "5": {
+    "vehiculos_totales": 173,
+    "tipo_vehiculo": {
+      "auto": 149,
+      "bus": 15,
+      "camion": 9,
+      "moto": 0
+    }
+  },
+  "6": {
+    "vehiculos_totales": 139,
+    "tipo_vehiculo": {
+      "auto": 125,
+      "bus": 6,
+      "camion": 7,
+      "moto": 1
+    }
+  },
+  "7": {
+    "vehiculos_totales": 144,
+    "tipo_vehiculo": {
+      "auto": 133,
+      "bus": 5,
+      "camion": 6,
+      "moto": 0
+    }
+  },
+  "8": {
+    "vehiculos_totales": 232,
+    "tipo_vehiculo": {
+      "auto": 191,
+      "bus": 19,
+      "camion": 21,
+      "moto": 1
+    }
+  },
+  "9": {
+    "vehiculos_totales": 116,
+    "tipo_vehiculo": {
+      "auto": 99,
+      "bus": 13,
+      "camion": 4,
+      "moto": 0
+    }
+  },
+  "10": {
+    "vehiculos_totales": 102,
+    "tipo_vehiculo": {
+      "auto": 87,
+      "bus": 7,
+      "camion": 8,
+      "moto": 0
+    }
+  },
+  "11": {
+    "vehiculos_totales": 141,
+    "tipo_vehiculo": {
+      "auto": 116,
+      "bus": 20,
+      "camion": 5,
+      "moto": 0
+    }
+  },
+  "12": {
+    "vehiculos_totales": 209,
+    "tipo_vehiculo": {
+      "auto": 161,
+      "bus": 34,
+      "camion": 14,
+      "moto": 0
+    }
+  },
+  "13": {
+    "vehiculos_totales": 215,
+    "tipo_vehiculo": {
+      "auto": 198,
+      "bus": 13,
+      "camion": 4,
+      "moto": 0
+    }
+  },
+  "14": {
+    "vehiculos_totales": 202,
+    "tipo_vehiculo": {
+      "auto": 187,
+      "bus": 12,
+      "camion": 3,
+      "moto": 0
+    }
+  },
+  "15": {
+    "vehiculos_totales": 227,
+    "tipo_vehiculo": {
+      "auto": 192,
+      "bus": 31,
+      "camion": 4,
+      "moto": 0
+    }
+  },
+  "16": {
+    "vehiculos_totales": 175,
+    "tipo_vehiculo": {
+      "auto": 157,
+      "bus": 11,
+      "camion": 7,
+      "moto": 0
+    }
+  },
+  "17": {
+    "vehiculos_totales": 193,
+    "tipo_vehiculo": {
+      "auto": 148,
+      "bus": 41,
+      "camion": 4,
+      "moto": 0
+    }
+  },
+  "18": {
+    "vehiculos_totales": 207,
+    "tipo_vehiculo": {
+      "auto": 159,
+      "bus": 42,
+      "camion": 6,
+      "moto": 0
+    }
+  },
+  "19": {
+    "vehiculos_totales": 129,
+    "tipo_vehiculo": {
+      "auto": 84,
+      "bus": 41,
+      "camion": 4,
+      "moto": 0
+    }
+  },
+  "20": {
+    "vehiculos_totales": 156,
+    "tipo_vehiculo": {
+      "auto": 141,
+      "bus": 13,
+      "camion": 2,
+      "moto": 0
+    }
+  },
+  "21": {
+    "vehiculos_totales": 237,
+    "tipo_vehiculo": {
+      "auto": 203,
+      "bus": 27,
+      "camion": 7,
+      "moto": 0
+    }
+  },
+  "22": {
+    "vehiculos_totales": 181,
+    "tipo_vehiculo": {
+      "auto": 150,
+      "bus": 23,
+      "camion": 8,
+      "moto": 0
+    }
+  },
+  "23": {
+    "vehiculos_totales": 155,
+    "tipo_vehiculo": {
+      "auto": 135,
+      "bus": 15,
+      "camion": 5,
+      "moto": 0
+    }
+  },
+  "24": {
+    "vehiculos_totales": 121,
+    "tipo_vehiculo": {
+      "auto": 108,
+      "bus": 12,
+      "camion": 1,
+      "moto": 0
+    }
+  },
+  "25": {
+    "vehiculos_totales": 132,
+    "tipo_vehiculo": {
+      "auto": 121,
+      "bus": 10,
+      "camion": 0,
+      "moto": 1
+    }
+  },
+  "26": {
+    "vehiculos_totales": 116,
+    "tipo_vehiculo": {
+      "auto": 87,
+      "bus": 26,
+      "camion": 3,
+      "moto": 0
+    }
+  },
+  "27": {
+    "vehiculos_totales": 73,
+    "tipo_vehiculo": {
+      "auto": 69,
+      "bus": 4,
+      "camion": 0,
+      "moto": 0
+    }
+  },
+  "28": {
+    "vehiculos_totales": 72,
+    "tipo_vehiculo": {
+      "auto": 67,
+      "bus": 3,
+      "camion": 2,
+      "moto": 0
+    }
+  },
+  "29": {
+    "vehiculos_totales": 86,
+    "tipo_vehiculo": {
+      "auto": 69,
+      "bus": 4,
+      "camion": 13,
+      "moto": 0
+    }
+  },
+  "30": {
+    "vehiculos_totales": 52,
+    "tipo_vehiculo": {
+      "auto": 45,
+      "bus": 5,
+      "camion": 2,
+      "moto": 0
+    }
+  }
+}

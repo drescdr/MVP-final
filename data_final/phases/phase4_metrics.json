@@ -1,0 +1,782 @@
+{
+  "1": {
+    "vehiculos_llegan_en_verde": 101,
+    "tiempo_detencion_promedio_seg": 8.94,
+    "llegadas_totales_acceso": 125,
+    "vehiculos_detenidos_en_rojo": 27,
+    "por_acceso": {
+      "apoquindo_in": {
+        "vehiculos_llegan_en_verde": 48,
+        "tiempo_detencion_promedio_seg": 5.97,
+        "llegadas_totales_acceso": 69,
+        "vehiculos_detenidos_en_rojo": 24
+      },
+      "tobalaba_in": {
+        "vehiculos_llegan_en_verde": 5,
+        "tiempo_detencion_promedio_seg": 48.03,
+        "llegadas_totales_acceso": 6,
+        "vehiculos_detenidos_en_rojo": 2
+      },
+      "nueva_providencia_in": {
+        "vehiculos_llegan_en_verde": 48,
+        "tiempo_detencion_promedio_seg": 2.0,
+        "llegadas_totales_acceso": 50,
+        "vehiculos_detenidos_en_rojo": 1
+      }
+    }
+  },
+  "2": {
+    "vehiculos_llegan_en_verde": 18,
+    "tiempo_detencion_promedio_seg": 9.43,
+    "llegadas_totales_acceso": 54,
+    "vehiculos_detenidos_en_rojo": 25,
+    "por_acceso": {
+      "apoquindo_in": {
+        "vehiculos_llegan_en_verde": 0,
+        "tiempo_detencion_promedio_seg": 5.44,
+        "llegadas_totales_acceso": 17,
+        "vehiculos_detenidos_en_rojo": 17
+      },
+      "tobalaba_in": {
+        "vehiculos_llegan_en_verde": 0,
+        "tiempo_detencion_promedio_seg": 20.2,
+        "llegadas_totales_acceso": 5,
+        "vehiculos_detenidos_en_rojo": 6
+      },
+      "nueva_providencia_in": {
+        "vehiculos_llegan_en_verde": 18,
+        "tiempo_detencion_promedio_seg": 11.03,
+        "llegadas_totales_acceso": 32,
+        "vehiculos_detenidos_en_rojo": 2
+      }
+    }
+  },
+  "3": {
+    "vehiculos_llegan_en_verde": 23,
+    "tiempo_detencion_promedio_seg": 11.5,
+    "llegadas_totales_acceso": 45,
+    "vehiculos_detenidos_en_rojo": 17,
+    "por_acceso": {
+      "apoquindo_in": {
+        "vehiculos_llegan_en_verde": 0,
+        "tiempo_detencion_promedio_seg": 12.36,
+        "llegadas_totales_acceso": 10,
+        "vehiculos_detenidos_en_rojo": 11
+      },
+      "tobalaba_in": {
+        "vehiculos_llegan_en_verde": 12,
+        "tiempo_detencion_promedio_seg": 10.27,
+        "llegadas_totales_acceso": 18,
+        "vehiculos_detenidos_en_rojo": 5
+      },
+      "nueva_providencia_in": {
+        "vehiculos_llegan_en_verde": 11,
+        "tiempo_detencion_promedio_seg": 8.13,
+        "llegadas_totales_acceso": 17,
+        "vehiculos_detenidos_en_rojo": 1
+      }
+    }
+  },
+  "4": {
+    "vehiculos_llegan_en_verde": 66,
+    "tiempo_detencion_promedio_seg": 8.96,
+    "llegadas_totales_acceso": 83,
+    "vehiculos_detenidos_en_rojo": 14,
+    "por_acceso": {
+      "apoquindo_in": {
+        "vehiculos_llegan_en_verde": 31,
+        "tiempo_detencion_promedio_seg": 5.88,
+        "llegadas_totales_acceso": 42,
+        "vehiculos_detenidos_en_rojo": 9
+      },
+      "tobalaba_in": {
+        "vehiculos_llegan_en_verde": 16,
+        "tiempo_detencion_promedio_seg": 14.52,
+        "llegadas_totales_acceso": 22,
+        "vehiculos_detenidos_en_rojo": 5
+      },
+      "nueva_providencia_in": {
+        "vehiculos_llegan_en_verde": 19,
+        "tiempo_detencion_promedio_seg": 0.0,
+        "llegadas_totales_acceso": 19,
+        "vehiculos_detenidos_en_rojo": 0
+      }
+    }
+  },
+  "5": {
+    "vehiculos_llegan_en_verde": 61,
+    "tiempo_detencion_promedio_seg": 7.37,
+    "llegadas_totales_acceso": 69,
+    "vehiculos_detenidos_en_rojo": 6,
+    "por_acceso": {
+      "apoquindo_in": {
+        "vehiculos_llegan_en_verde": 41,
+        "tiempo_detencion_promedio_seg": 0.0,
+        "llegadas_totales_acceso": 44,
+        "vehiculos_detenidos_en_rojo": 0
+      },
+      "tobalaba_in": {
+        "vehiculos_llegan_en_verde": 1,
+        "tiempo_detencion_promedio_seg": 7.53,
+        "llegadas_totales_acceso": 3,
+        "vehiculos_detenidos_en_rojo": 4
+      },
+      "nueva_providencia_in": {
+        "vehiculos_llegan_en_verde": 19,
+        "tiempo_detencion_promedio_seg": 7.05,
+        "llegadas_totales_acceso": 22,
+        "vehiculos_detenidos_en_rojo": 2
+      }
+    }
+  },
+  "6": {
+    "vehiculos_llegan_en_verde": 43,
+    "tiempo_detencion_promedio_seg": 14.45,
+    "llegadas_totales_acceso": 56,
+    "vehiculos_detenidos_en_rojo": 4,
+    "por_acceso": {
+      "apoquindo_in": {
+        "vehiculos_llegan_en_verde": 32,
+        "tiempo_detencion_promedio_seg": 9.35,
+        "llegadas_totales_acceso": 37,
+        "vehiculos_detenidos_en_rojo": 2
+      },
+      "tobalaba_in": {
+        "vehiculos_llegan_en_verde": 3,
+        "tiempo_detencion_promedio_seg": 19.55,
+        "llegadas_totales_acceso": 10,
+        "vehiculos_detenidos_en_rojo": 2
+      },
+      "nueva_providencia_in": {
+        "vehiculos_llegan_en_verde": 8,
+        "tiempo_detencion_promedio_seg": 0.0,
+        "llegadas_totales_acceso": 9,
+        "vehiculos_detenidos_en_rojo": 0
+      }
+    }
+  },
+  "7": {
+    "vehiculos_llegan_en_verde": 38,
+    "tiempo_detencion_promedio_seg": 16.88,
+    "llegadas_totales_acceso": 44,
+    "vehiculos_detenidos_en_rojo": 6,
+    "por_acceso": {
+      "apoquindo_in": {
+        "vehiculos_llegan_en_verde": 3,
+        "tiempo_detencion_promedio_seg": 18.65,
+        "llegadas_totales_acceso": 6,
+        "vehiculos_detenidos_en_rojo": 4
+      },
+      "tobalaba_in": {
+        "vehiculos_llegan_en_verde": 21,
+        "tiempo_detencion_promedio_seg": 13.35,
+        "llegadas_totales_acceso": 22,
+        "vehiculos_detenidos_en_rojo": 2
+      },
+      "nueva_providencia_in": {
+        "vehiculos_llegan_en_verde": 14,
+        "tiempo_detencion_promedio_seg": 0.0,
+        "llegadas_totales_acceso": 16,
+        "vehiculos_detenidos_en_rojo": 0
+      }
+    }
+  },
+  "8": {
+    "vehiculos_llegan_en_verde": 69,
+    "tiempo_detencion_promedio_seg": 7.5,
+    "llegadas_totales_acceso": 75,
+    "vehiculos_detenidos_en_rojo": 6,
+    "por_acceso": {
+      "apoquindo_in": {
+        "vehiculos_llegan_en_verde": 37,
+        "tiempo_detencion_promedio_seg": 0.0,
+        "llegadas_totales_acceso": 37,
+        "vehiculos_detenidos_en_rojo": 0
+      },
+      "tobalaba_in": {
+        "vehiculos_llegan_en_verde": 1,
+        "tiempo_detencion_promedio_seg": 14.65,
+        "llegadas_totales_acceso": 2,
+        "vehiculos_detenidos_en_rojo": 2
+      },
+      "nueva_providencia_in": {
+        "vehiculos_llegan_en_verde": 31,
+        "tiempo_detencion_promedio_seg": 3.92,
+        "llegadas_totales_acceso": 36,
+        "vehiculos_detenidos_en_rojo": 4
+      }
+    }
+  },
+  "9": {
+    "vehiculos_llegan_en_verde": 50,
+    "tiempo_detencion_promedio_seg": 7.52,
+    "llegadas_totales_acceso": 59,
+    "vehiculos_detenidos_en_rojo": 5,
+    "por_acceso": {
+      "apoquindo_in": {
+        "vehiculos_llegan_en_verde": 40,
+        "tiempo_detencion_promedio_seg": 4.93,
+        "llegadas_totales_acceso": 46,
+        "vehiculos_detenidos_en_rojo": 4
+      },
+      "tobalaba_in": {
+        "vehiculos_llegan_en_verde": 0,
+        "tiempo_detencion_promedio_seg": 17.9,
+        "llegadas_totales_acceso": 1,
+        "vehiculos_detenidos_en_rojo": 1
+      },
+      "nueva_providencia_in": {
+        "vehiculos_llegan_en_verde": 10,
+        "tiempo_detencion_promedio_seg": 0.0,
+        "llegadas_totales_acceso": 12,
+        "vehiculos_detenidos_en_rojo": 0
+      }
+    }
+  },
+  "10": {
+    "vehiculos_llegan_en_verde": 39,
+    "tiempo_detencion_promedio_seg": 13.17,
+    "llegadas_totales_acceso": 43,
+    "vehiculos_detenidos_en_rojo": 4,
+    "por_acceso": {
+      "apoquindo_in": {
+        "vehiculos_llegan_en_verde": 18,
+        "tiempo_detencion_promedio_seg": 21.45,
+        "llegadas_totales_acceso": 19,
+        "vehiculos_detenidos_en_rojo": 2
+      },
+      "tobalaba_in": {
+        "vehiculos_llegan_en_verde": 15,
+        "tiempo_detencion_promedio_seg": 4.9,
+        "llegadas_totales_acceso": 17,
+        "vehiculos_detenidos_en_rojo": 2
+      },
+      "nueva_providencia_in": {
+        "vehiculos_llegan_en_verde": 6,
+        "tiempo_detencion_promedio_seg": 0.0,
+        "llegadas_totales_acceso": 7,
+        "vehiculos_detenidos_en_rojo": 0
+      }
+    }
+  },
+  "11": {
+    "vehiculos_llegan_en_verde": 59,
+    "tiempo_detencion_promedio_seg": 14.53,
+    "llegadas_totales_acceso": 64,
+    "vehiculos_detenidos_en_rojo": 4,
+    "por_acceso": {
+      "apoquindo_in": {
+        "vehiculos_llegan_en_verde": 36,
+        "tiempo_detencion_promedio_seg": 2.8,
+        "llegadas_totales_acceso": 38,
+        "vehiculos_detenidos_en_rojo": 1
+      },
+      "tobalaba_in": {
+        "vehiculos_llegan_en_verde": 2,
+        "tiempo_detencion_promedio_seg": 18.43,
+        "llegadas_totales_acceso": 5,
+        "vehiculos_detenidos_en_rojo": 3
+      },
+      "nueva_providencia_in": {
+        "vehiculos_llegan_en_verde": 21,
+        "tiempo_detencion_promedio_seg": 0.0,
+        "llegadas_totales_acceso": 21,
+        "vehiculos_detenidos_en_rojo": 0
+      }
+    }
+  },
+  "12": {
+    "vehiculos_llegan_en_verde": 72,
+    "tiempo_detencion_promedio_seg": 7.25,
+    "llegadas_totales_acceso": 82,
+    "vehiculos_detenidos_en_rojo": 10,
+    "por_acceso": {
+      "apoquindo_in": {
+        "vehiculos_llegan_en_verde": 49,
+        "tiempo_detencion_promedio_seg": 6.45,
+        "llegadas_totales_acceso": 52,
+        "vehiculos_detenidos_en_rojo": 2
+      },
+      "tobalaba_in": {
+        "vehiculos_llegan_en_verde": 1,
+        "tiempo_detencion_promedio_seg": 8.14,
+        "llegadas_totales_acceso": 7,
+        "vehiculos_detenidos_en_rojo": 7
+      },
+      "nueva_providencia_in": {
+        "vehiculos_llegan_en_verde": 22,
+        "tiempo_detencion_promedio_seg": 2.6,
+        "llegadas_totales_acceso": 23,
+        "vehiculos_detenidos_en_rojo": 1
+      }
+    }
+  },
+  "13": {
+    "vehiculos_llegan_en_verde": 76,
+    "tiempo_detencion_promedio_seg": 8.46,
+    "llegadas_totales_acceso": 87,
+    "vehiculos_detenidos_en_rojo": 7,
+    "por_acceso": {
+      "apoquindo_in": {
+        "vehiculos_llegan_en_verde": 53,
+        "tiempo_detencion_promedio_seg": 3.1,
+        "llegadas_totales_acceso": 54,
+        "vehiculos_detenidos_en_rojo": 1
+      },
+      "tobalaba_in": {
+        "vehiculos_llegan_en_verde": 0,
+        "tiempo_detencion_promedio_seg": 15.5,
+        "llegadas_totales_acceso": 2,
+        "vehiculos_detenidos_en_rojo": 3
+      },
+      "nueva_providencia_in": {
+        "vehiculos_llegan_en_verde": 23,
+        "tiempo_detencion_promedio_seg": 3.2,
+        "llegadas_totales_acceso": 31,
+        "vehiculos_detenidos_en_rojo": 3
+      }
+    }
+  },
+  "14": {
+    "vehiculos_llegan_en_verde": 46,
+    "tiempo_detencion_promedio_seg": 25.6,
+    "llegadas_totales_acceso": 52,
+    "vehiculos_detenidos_en_rojo": 3,
+    "por_acceso": {
+      "apoquindo_in": {
+        "vehiculos_llegan_en_verde": 33,
+        "tiempo_detencion_promedio_seg": 0.0,
+        "llegadas_totales_acceso": 33,
+        "vehiculos_detenidos_en_rojo": 0
+      },
+      "tobalaba_in": {
+        "vehiculos_llegan_en_verde": 1,
+        "tiempo_detencion_promedio_seg": 37.1,
+        "llegadas_totales_acceso": 1,
+        "vehiculos_detenidos_en_rojo": 1
+      },
+      "nueva_providencia_in": {
+        "vehiculos_llegan_en_verde": 12,
+        "tiempo_detencion_promedio_seg": 19.85,
+        "llegadas_totales_acceso": 18,
+        "vehiculos_detenidos_en_rojo": 2
+      }
+    }
+  },
+  "15": {
+    "vehiculos_llegan_en_verde": 38,
+    "tiempo_detencion_promedio_seg": 1.6,
+    "llegadas_totales_acceso": 42,
+    "vehiculos_detenidos_en_rojo": 1,
+    "por_acceso": {
+      "apoquindo_in": {
+        "vehiculos_llegan_en_verde": 12,
+        "tiempo_detencion_promedio_seg": 1.6,
+        "llegadas_totales_acceso": 15,
+        "vehiculos_detenidos_en_rojo": 1
+      },
+      "tobalaba_in": {
+        "vehiculos_llegan_en_verde": 12,
+        "tiempo_detencion_promedio_seg": 0.0,
+        "llegadas_totales_acceso": 12,
+        "vehiculos_detenidos_en_rojo": 0
+      },
+      "nueva_providencia_in": {
+        "vehiculos_llegan_en_verde": 14,
+        "tiempo_detencion_promedio_seg": 0.0,
+        "llegadas_totales_acceso": 15,
+        "vehiculos_detenidos_en_rojo": 0
+      }
+    }
+  },
+  "16": {
+    "vehiculos_llegan_en_verde": 37,
+    "tiempo_detencion_promedio_seg": 4.3,
+    "llegadas_totales_acceso": 39,
+    "vehiculos_detenidos_en_rojo": 5,
+    "por_acceso": {
+      "apoquindo_in": {
+        "vehiculos_llegan_en_verde": 23,
+        "tiempo_detencion_promedio_seg": 4.9,
+        "llegadas_totales_acceso": 23,
+        "vehiculos_detenidos_en_rojo": 2
+      },
+      "tobalaba_in": {
+        "vehiculos_llegan_en_verde": 0,
+        "tiempo_detencion_promedio_seg": 0.0,
+        "llegadas_totales_acceso": 0,
+        "vehiculos_detenidos_en_rojo": 0
+      },
+      "nueva_providencia_in": {
+        "vehiculos_llegan_en_verde": 14,
+        "tiempo_detencion_promedio_seg": 3.9,
+        "llegadas_totales_acceso": 16,
+        "vehiculos_detenidos_en_rojo": 3
+      }
+    }
+  },
+  "17": {
+    "vehiculos_llegan_en_verde": 15,
+    "tiempo_detencion_promedio_seg": 11.5,
+    "llegadas_totales_acceso": 18,
+    "vehiculos_detenidos_en_rojo": 1,
+    "por_acceso": {
+      "apoquindo_in": {
+        "vehiculos_llegan_en_verde": 0,
+        "tiempo_detencion_promedio_seg": 0.0,
+        "llegadas_totales_acceso": 0,
+        "vehiculos_detenidos_en_rojo": 0
+      },
+      "tobalaba_in": {
+        "vehiculos_llegan_en_verde": 5,
+        "tiempo_detencion_promedio_seg": 11.5,
+        "llegadas_totales_acceso": 7,
+        "vehiculos_detenidos_en_rojo": 1
+      },
+      "nueva_providencia_in": {
+        "vehiculos_llegan_en_verde": 10,
+        "tiempo_detencion_promedio_seg": 0.0,
+        "llegadas_totales_acceso": 11,
+        "vehiculos_detenidos_en_rojo": 0
+      }
+    }
+  },
+  "18": {
+    "vehiculos_llegan_en_verde": 6,
+    "tiempo_detencion_promedio_seg": 6.98,
+    "llegadas_totales_acceso": 20,
+    "vehiculos_detenidos_en_rojo": 6,
+    "por_acceso": {
+      "apoquindo_in": {
+        "vehiculos_llegan_en_verde": 0,
+        "tiempo_detencion_promedio_seg": 1.1,
+        "llegadas_totales_acceso": 2,
+        "vehiculos_detenidos_en_rojo": 1
+      },
+      "tobalaba_in": {
+        "vehiculos_llegan_en_verde": 1,
+        "tiempo_detencion_promedio_seg": 9.82,
+        "llegadas_totales_acceso": 13,
+        "vehiculos_detenidos_en_rojo": 4
+      },
+      "nueva_providencia_in": {
+        "vehiculos_llegan_en_verde": 5,
+        "tiempo_detencion_promedio_seg": 1.5,
+        "llegadas_totales_acceso": 5,
+        "vehiculos_detenidos_en_rojo": 1
+      }
+    }
+  },
+  "19": {
+    "vehiculos_llegan_en_verde": 6,
+    "tiempo_detencion_promedio_seg": 4.95,
+    "llegadas_totales_acceso": 12,
+    "vehiculos_detenidos_en_rojo": 4,
+    "por_acceso": {
+      "apoquindo_in": {
+        "vehiculos_llegan_en_verde": 0,
+        "tiempo_detencion_promedio_seg": 0.0,
+        "llegadas_totales_acceso": 0,
+        "vehiculos_detenidos_en_rojo": 0
+      },
+      "tobalaba_in": {
+        "vehiculos_llegan_en_verde": 2,
+        "tiempo_detencion_promedio_seg": 6.6,
+        "llegadas_totales_acceso": 3,
+        "vehiculos_detenidos_en_rojo": 1
+      },
+      "nueva_providencia_in": {
+        "vehiculos_llegan_en_verde": 4,
+        "tiempo_detencion_promedio_seg": 4.4,
+        "llegadas_totales_acceso": 9,
+        "vehiculos_detenidos_en_rojo": 3
+      }
+    }
+  },
+  "20": {
+    "vehiculos_llegan_en_verde": 4,
+    "tiempo_detencion_promedio_seg": 2.78,
+    "llegadas_totales_acceso": 8,
+    "vehiculos_detenidos_en_rojo": 4,
+    "por_acceso": {
+      "apoquindo_in": {
+        "vehiculos_llegan_en_verde": 0,
+        "tiempo_detencion_promedio_seg": 0.0,
+        "llegadas_totales_acceso": 0,
+        "vehiculos_detenidos_en_rojo": 0
+      },
+      "tobalaba_in": {
+        "vehiculos_llegan_en_verde": 2,
+        "tiempo_detencion_promedio_seg": 1.1,
+        "llegadas_totales_acceso": 3,
+        "vehiculos_detenidos_en_rojo": 1
+      },
+      "nueva_providencia_in": {
+        "vehiculos_llegan_en_verde": 2,
+        "tiempo_detencion_promedio_seg": 3.33,
+        "llegadas_totales_acceso": 5,
+        "vehiculos_detenidos_en_rojo": 3
+      }
+    }
+  },
+  "21": {
+    "vehiculos_llegan_en_verde": 22,
+    "tiempo_detencion_promedio_seg": 6.18,
+    "llegadas_totales_acceso": 27,
+    "vehiculos_detenidos_en_rojo": 4,
+    "por_acceso": {
+      "apoquindo_in": {
+        "vehiculos_llegan_en_verde": 2,
+        "tiempo_detencion_promedio_seg": 0.0,
+        "llegadas_totales_acceso": 2,
+        "vehiculos_detenidos_en_rojo": 0
+      },
+      "tobalaba_in": {
+        "vehiculos_llegan_en_verde": 13,
+        "tiempo_detencion_promedio_seg": 6.4,
+        "llegadas_totales_acceso": 17,
+        "vehiculos_detenidos_en_rojo": 3
+      },
+      "nueva_providencia_in": {
+        "vehiculos_llegan_en_verde": 7,
+        "tiempo_detencion_promedio_seg": 5.5,
+        "llegadas_totales_acceso": 8,
+        "vehiculos_detenidos_en_rojo": 1
+      }
+    }
+  },
+  "22": {
+    "vehiculos_llegan_en_verde": 14,
+    "tiempo_detencion_promedio_seg": 6.8,
+    "llegadas_totales_acceso": 17,
+    "vehiculos_detenidos_en_rojo": 4,
+    "por_acceso": {
+      "apoquindo_in": {
+        "vehiculos_llegan_en_verde": 4,
+        "tiempo_detencion_promedio_seg": 10.7,
+        "llegadas_totales_acceso": 4,
+        "vehiculos_detenidos_en_rojo": 1
+      },
+      "tobalaba_in": {
+        "vehiculos_llegan_en_verde": 1,
+        "tiempo_detencion_promedio_seg": 5.5,
+        "llegadas_totales_acceso": 4,
+        "vehiculos_detenidos_en_rojo": 3
+      },
+      "nueva_providencia_in": {
+        "vehiculos_llegan_en_verde": 9,
+        "tiempo_detencion_promedio_seg": 0.0,
+        "llegadas_totales_acceso": 9,
+        "vehiculos_detenidos_en_rojo": 0
+      }
+    }
+  },
+  "23": {
+    "vehiculos_llegan_en_verde": 20,
+    "tiempo_detencion_promedio_seg": 3.25,
+    "llegadas_totales_acceso": 25,
+    "vehiculos_detenidos_en_rojo": 2,
+    "por_acceso": {
+      "apoquindo_in": {
+        "vehiculos_llegan_en_verde": 1,
+        "tiempo_detencion_promedio_seg": 0.0,
+        "llegadas_totales_acceso": 4,
+        "vehiculos_detenidos_en_rojo": 0
+      },
+      "tobalaba_in": {
+        "vehiculos_llegan_en_verde": 17,
+        "tiempo_detencion_promedio_seg": 0.0,
+        "llegadas_totales_acceso": 17,
+        "vehiculos_detenidos_en_rojo": 0
+      },
+      "nueva_providencia_in": {
+        "vehiculos_llegan_en_verde": 2,
+        "tiempo_detencion_promedio_seg": 3.25,
+        "llegadas_totales_acceso": 4,
+        "vehiculos_detenidos_en_rojo": 2
+      }
+    }
+  },
+  "24": {
+    "vehiculos_llegan_en_verde": 22,
+    "tiempo_detencion_promedio_seg": 8.23,
+    "llegadas_totales_acceso": 27,
+    "vehiculos_detenidos_en_rojo": 3,
+    "por_acceso": {
+      "apoquindo_in": {
+        "vehiculos_llegan_en_verde": 7,
+        "tiempo_detencion_promedio_seg": 0.0,
+        "llegadas_totales_acceso": 8,
+        "vehiculos_detenidos_en_rojo": 0
+      },
+      "tobalaba_in": {
+        "vehiculos_llegan_en_verde": 0,
+        "tiempo_detencion_promedio_seg": 11.75,
+        "llegadas_totales_acceso": 2,
+        "vehiculos_detenidos_en_rojo": 2
+      },
+      "nueva_providencia_in": {
+        "vehiculos_llegan_en_verde": 15,
+        "tiempo_detencion_promedio_seg": 1.2,
+        "llegadas_totales_acceso": 17,
+        "vehiculos_detenidos_en_rojo": 1
+      }
+    }
+  },
+  "25": {
+    "vehiculos_llegan_en_verde": 23,
+    "tiempo_detencion_promedio_seg": 4.67,
+    "llegadas_totales_acceso": 26,
+    "vehiculos_detenidos_en_rojo": 6,
+    "por_acceso": {
+      "apoquindo_in": {
+        "vehiculos_llegan_en_verde": 7,
+        "tiempo_detencion_promedio_seg": 4.37,
+        "llegadas_totales_acceso": 8,
+        "vehiculos_detenidos_en_rojo": 3
+      },
+      "tobalaba_in": {
+        "vehiculos_llegan_en_verde": 1,
+        "tiempo_detencion_promedio_seg": 5.9,
+        "llegadas_totales_acceso": 2,
+        "vehiculos_detenidos_en_rojo": 2
+      },
+      "nueva_providencia_in": {
+        "vehiculos_llegan_en_verde": 15,
+        "tiempo_detencion_promedio_seg": 3.1,
+        "llegadas_totales_acceso": 16,
+        "vehiculos_detenidos_en_rojo": 1
+      }
+    }
+  },
+  "26": {
+    "vehiculos_llegan_en_verde": 14,
+    "tiempo_detencion_promedio_seg": 2.07,
+    "llegadas_totales_acceso": 16,
+    "vehiculos_detenidos_en_rojo": 3,
+    "por_acceso": {
+      "apoquindo_in": {
+        "vehiculos_llegan_en_verde": 0,
+        "tiempo_detencion_promedio_seg": 2.07,
+        "llegadas_totales_acceso": 2,
+        "vehiculos_detenidos_en_rojo": 3
+      },
+      "tobalaba_in": {
+        "vehiculos_llegan_en_verde": 8,
+        "tiempo_detencion_promedio_seg": 0.0,
+        "llegadas_totales_acceso": 8,
+        "vehiculos_detenidos_en_rojo": 0
+      },
+      "nueva_providencia_in": {
+        "vehiculos_llegan_en_verde": 6,
+        "tiempo_detencion_promedio_seg": 0.0,
+        "llegadas_totales_acceso": 6,
+        "vehiculos_detenidos_en_rojo": 0
+      }
+    }
+  },
+  "27": {
+    "vehiculos_llegan_en_verde": 28,
+    "tiempo_detencion_promedio_seg": 0.0,
+    "llegadas_totales_acceso": 28,
+    "vehiculos_detenidos_en_rojo": 0,
+    "por_acceso": {
+      "apoquindo_in": {
+        "vehiculos_llegan_en_verde": 2,
+        "tiempo_detencion_promedio_seg": 0.0,
+        "llegadas_totales_acceso": 2,
+        "vehiculos_detenidos_en_rojo": 0
+      },
+      "tobalaba_in": {
+        "vehiculos_llegan_en_verde": 11,
+        "tiempo_detencion_promedio_seg": 0.0,
+        "llegadas_totales_acceso": 11,
+        "vehiculos_detenidos_en_rojo": 0
+      },
+      "nueva_providencia_in": {
+        "vehiculos_llegan_en_verde": 15,
+        "tiempo_detencion_promedio_seg": 0.0,
+        "llegadas_totales_acceso": 15,
+        "vehiculos_detenidos_en_rojo": 0
+      }
+    }
+  },
+  "28": {
+    "vehiculos_llegan_en_verde": 10,
+    "tiempo_detencion_promedio_seg": 3.5,
+    "llegadas_totales_acceso": 12,
+    "vehiculos_detenidos_en_rojo": 1,
+    "por_acceso": {
+      "apoquindo_in": {
+        "vehiculos_llegan_en_verde": 0,
+        "tiempo_detencion_promedio_seg": 0.0,
+        "llegadas_totales_acceso": 1,
+        "vehiculos_detenidos_en_rojo": 0
+      },
+      "tobalaba_in": {
+        "vehiculos_llegan_en_verde": 0,
+        "tiempo_detencion_promedio_seg": 0.0,
+        "llegadas_totales_acceso": 0,
+        "vehiculos_detenidos_en_rojo": 0
+      },
+      "nueva_providencia_in": {
+        "vehiculos_llegan_en_verde": 10,
+        "tiempo_detencion_promedio_seg": 3.5,
+        "llegadas_totales_acceso": 11,
+        "vehiculos_detenidos_en_rojo": 1
+      }
+    }
+  },
+  "29": {
+    "vehiculos_llegan_en_verde": 13,
+    "tiempo_detencion_promedio_seg": 10.95,
+    "llegadas_totales_acceso": 17,
+    "vehiculos_detenidos_en_rojo": 4,
+    "por_acceso": {
+      "apoquindo_in": {
+        "vehiculos_llegan_en_verde": 0,
+        "tiempo_detencion_promedio_seg": 16.35,
+        "llegadas_totales_acceso": 3,
+        "vehiculos_detenidos_en_rojo": 2
+      },
+      "tobalaba_in": {
+        "vehiculos_llegan_en_verde": 11,
+        "tiempo_detencion_promedio_seg": 5.55,
+        "llegadas_totales_acceso": 12,
+        "vehiculos_detenidos_en_rojo": 2
+      },
+      "nueva_providencia_in": {
+        "vehiculos_llegan_en_verde": 2,
+        "tiempo_detencion_promedio_seg": 0.0,
+        "llegadas_totales_acceso": 2,
+        "vehiculos_detenidos_en_rojo": 0
+      }
+    }
+  },
+  "30": {
+    "vehiculos_llegan_en_verde": 8,
+    "tiempo_detencion_promedio_seg": 1.3,
+    "llegadas_totales_acceso": 14,
+    "vehiculos_detenidos_en_rojo": 1,
+    "por_acceso": {
+      "apoquindo_in": {
+        "vehiculos_llegan_en_verde": 2,
+        "tiempo_detencion_promedio_seg": 0.0,
+        "llegadas_totales_acceso": 3,
+        "vehiculos_detenidos_en_rojo": 0
+      },
+      "tobalaba_in": {
+        "vehiculos_llegan_en_verde": 2,
+        "tiempo_detencion_promedio_seg": 1.3,
+        "llegadas_totales_acceso": 5,
+        "vehiculos_detenidos_en_rojo": 1
+      },
+      "nueva_providencia_in": {
+        "vehiculos_llegan_en_verde": 4,
+        "tiempo_detencion_promedio_seg": 0.0,
+        "llegadas_totales_acceso": 6,
+        "vehiculos_detenidos_en_rojo": 0
+      }
+    }
+  }
+}

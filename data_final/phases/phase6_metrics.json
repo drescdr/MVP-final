@@ -1,0 +1,1052 @@
+{
+  "1": {
+    "flujo_de_saturacion": 14185.7,
+    "tiempo_verde_efectivo_seg": 29.61,
+    "headway_saturacion_promedio_seg": 2.018,
+    "muestras_headway_saturado": 31,
+    "por_acceso": {
+      "apoquindo_in": {
+        "carriles_calibrados": 3,
+        "flujo_de_saturacion": 5114.53,
+        "tiempo_verde_efectivo_seg": 29.93,
+        "headway_saturacion_promedio_seg": 2.112,
+        "muestras_headway_saturado": 19,
+        "capacidad_veh_h": 2551.3,
+        "grado_saturacion_vc": 0.823
+      },
+      "tobalaba_in": {
+        "carriles_calibrados": 2,
+        "flujo_de_saturacion": 3801.48,
+        "tiempo_verde_efectivo_seg": 7.97,
+        "headway_saturacion_promedio_seg": 1.894,
+        "muestras_headway_saturado": 1,
+        "capacidad_veh_h": 504.96,
+        "grado_saturacion_vc": 0.832
+      },
+      "nueva_providencia_in": {
+        "carriles_calibrados": 3,
+        "flujo_de_saturacion": 5269.69,
+        "tiempo_verde_efectivo_seg": 50.93,
+        "headway_saturacion_promedio_seg": 2.049,
+        "muestras_headway_saturado": 11,
+        "capacidad_veh_h": 4473.09,
+        "grado_saturacion_vc": 0.389
+      }
+    }
+  },
+  "2": {
+    "flujo_de_saturacion": 3639.22,
+    "tiempo_verde_efectivo_seg": 8.36,
+    "headway_saturacion_promedio_seg": 2.968,
+    "muestras_headway_saturado": 6,
+    "por_acceso": {
+      "apoquindo_in": {
+        "carriles_calibrados": 3,
+        "flujo_de_saturacion": null,
+        "tiempo_verde_efectivo_seg": 0.0,
+        "headway_saturacion_promedio_seg": null,
+        "muestras_headway_saturado": 0,
+        "capacidad_veh_h": null,
+        "grado_saturacion_vc": null
+      },
+      "tobalaba_in": {
+        "carriles_calibrados": 2,
+        "flujo_de_saturacion": null,
+        "tiempo_verde_efectivo_seg": 0.0,
+        "headway_saturacion_promedio_seg": null,
+        "muestras_headway_saturado": 0,
+        "capacidad_veh_h": null,
+        "grado_saturacion_vc": null
+      },
+      "nueva_providencia_in": {
+        "carriles_calibrados": 3,
+        "flujo_de_saturacion": 3639.22,
+        "tiempo_verde_efectivo_seg": 25.07,
+        "headway_saturacion_promedio_seg": 2.968,
+        "muestras_headway_saturado": 6,
+        "capacidad_veh_h": 1520.59,
+        "grado_saturacion_vc": 0.829
+      }
+    }
+  },
+  "3": {
+    "flujo_de_saturacion": 6754.14,
+    "tiempo_verde_efectivo_seg": 15.53,
+    "headway_saturacion_promedio_seg": 2.638,
+    "muestras_headway_saturado": 5,
+    "por_acceso": {
+      "apoquindo_in": {
+        "carriles_calibrados": 3,
+        "flujo_de_saturacion": null,
+        "tiempo_verde_efectivo_seg": 1.47,
+        "headway_saturacion_promedio_seg": null,
+        "muestras_headway_saturado": 0,
+        "capacidad_veh_h": null,
+        "grado_saturacion_vc": null
+      },
+      "tobalaba_in": {
+        "carriles_calibrados": 2,
+        "flujo_de_saturacion": 3005.01,
+        "tiempo_verde_efectivo_seg": 32.73,
+        "headway_saturacion_promedio_seg": 2.396,
+        "muestras_headway_saturado": 2,
+        "capacidad_veh_h": 1639.23,
+        "grado_saturacion_vc": 0.366
+      },
+      "nueva_providencia_in": {
+        "carriles_calibrados": 3,
+        "flujo_de_saturacion": 3749.13,
+        "tiempo_verde_efectivo_seg": 12.4,
+        "headway_saturacion_promedio_seg": 2.881,
+        "muestras_headway_saturado": 3,
+        "capacidad_veh_h": 774.82,
+        "grado_saturacion_vc": 1.007
+      }
+    }
+  },
+  "4": {
+    "flujo_de_saturacion": 15289.6,
+    "tiempo_verde_efectivo_seg": 34.2,
+    "headway_saturacion_promedio_seg": 1.875,
+    "muestras_headway_saturado": 32,
+    "por_acceso": {
+      "apoquindo_in": {
+        "carriles_calibrados": 3,
+        "flujo_de_saturacion": 5809.58,
+        "tiempo_verde_efectivo_seg": 16.1,
+        "headway_saturacion_promedio_seg": 1.859,
+        "muestras_headway_saturado": 10,
+        "capacidad_veh_h": 1558.9,
+        "grado_saturacion_vc": 1.039
+      },
+      "tobalaba_in": {
+        "carriles_calibrados": 2,
+        "flujo_de_saturacion": 4076.24,
+        "tiempo_verde_efectivo_seg": 26.5,
+        "headway_saturacion_promedio_seg": 1.766,
+        "muestras_headway_saturado": 12,
+        "capacidad_veh_h": 1800.34,
+        "grado_saturacion_vc": 0.733
+      },
+      "nueva_providencia_in": {
+        "carriles_calibrados": 3,
+        "flujo_de_saturacion": 5403.78,
+        "tiempo_verde_efectivo_seg": 60.0,
+        "headway_saturacion_promedio_seg": 1.999,
+        "muestras_headway_saturado": 10,
+        "capacidad_veh_h": 5403.78,
+        "grado_saturacion_vc": 0.167
+      }
+    }
+  },
+  "5": {
+    "flujo_de_saturacion": 7687.36,
+    "tiempo_verde_efectivo_seg": 30.18,
+    "headway_saturacion_promedio_seg": 2.812,
+    "muestras_headway_saturado": 23,
+    "por_acceso": {
+      "apoquindo_in": {
+        "carriles_calibrados": 3,
+        "flujo_de_saturacion": 3963.22,
+        "tiempo_verde_efectivo_seg": 45.93,
+        "headway_saturacion_promedio_seg": 2.725,
+        "muestras_headway_saturado": 17,
+        "capacidad_veh_h": 3033.84,
+        "grado_saturacion_vc": 0.633
+      },
+      "tobalaba_in": {
+        "carriles_calibrados": 2,
+        "flujo_de_saturacion": null,
+        "tiempo_verde_efectivo_seg": 9.7,
+        "headway_saturacion_promedio_seg": null,
+        "muestras_headway_saturado": 0,
+        "capacidad_veh_h": null,
+        "grado_saturacion_vc": null
+      },
+      "nueva_providencia_in": {
+        "carriles_calibrados": 3,
+        "flujo_de_saturacion": 3724.14,
+        "tiempo_verde_efectivo_seg": 34.9,
+        "headway_saturacion_promedio_seg": 2.9,
+        "muestras_headway_saturado": 6,
+        "capacidad_veh_h": 2166.21,
+        "grado_saturacion_vc": 0.36
+      }
+    }
+  },
+  "6": {
+    "flujo_de_saturacion": 9141.87,
+    "tiempo_verde_efectivo_seg": 19.68,
+    "headway_saturacion_promedio_seg": 2.364,
+    "muestras_headway_saturado": 21,
+    "por_acceso": {
+      "apoquindo_in": {
+        "carriles_calibrados": 3,
+        "flujo_de_saturacion": 4457.08,
+        "tiempo_verde_efectivo_seg": 25.87,
+        "headway_saturacion_promedio_seg": 2.423,
+        "muestras_headway_saturado": 18,
+        "capacidad_veh_h": 1921.74,
+        "grado_saturacion_vc": 0.812
+      },
+      "tobalaba_in": {
+        "carriles_calibrados": 2,
+        "flujo_de_saturacion": null,
+        "tiempo_verde_efectivo_seg": 9.53,
+        "headway_saturacion_promedio_seg": null,
+        "muestras_headway_saturado": 0,
+        "capacidad_veh_h": null,
+        "grado_saturacion_vc": null
+      },
+      "nueva_providencia_in": {
+        "carriles_calibrados": 3,
+        "flujo_de_saturacion": 4684.79,
+        "tiempo_verde_efectivo_seg": 23.63,
+        "headway_saturacion_promedio_seg": 2.305,
+        "muestras_headway_saturado": 3,
+        "capacidad_veh_h": 1845.03,
+        "grado_saturacion_vc": 0.228
+      }
+    }
+  },
+  "7": {
+    "flujo_de_saturacion": 12241.01,
+    "tiempo_verde_efectivo_seg": 22.67,
+    "headway_saturacion_promedio_seg": 2.678,
+    "muestras_headway_saturado": 20,
+    "por_acceso": {
+      "apoquindo_in": {
+        "carriles_calibrados": 3,
+        "flujo_de_saturacion": 2464.07,
+        "tiempo_verde_efectivo_seg": 3.2,
+        "headway_saturacion_promedio_seg": 4.383,
+        "muestras_headway_saturado": 1,
+        "capacidad_veh_h": 131.42,
+        "grado_saturacion_vc": 1.826
+      },
+      "tobalaba_in": {
+        "carriles_calibrados": 2,
+        "flujo_de_saturacion": 4608.49,
+        "tiempo_verde_efectivo_seg": 22.1,
+        "headway_saturacion_promedio_seg": 1.562,
+        "muestras_headway_saturado": 9,
+        "capacidad_veh_h": 1697.46,
+        "grado_saturacion_vc": 0.601
+      },
+      "nueva_providencia_in": {
+        "carriles_calibrados": 3,
+        "flujo_de_saturacion": 5168.45,
+        "tiempo_verde_efectivo_seg": 42.7,
+        "headway_saturacion_promedio_seg": 2.09,
+        "muestras_headway_saturado": 10,
+        "capacidad_veh_h": 3678.21,
+        "grado_saturacion_vc": 0.245
+      }
+    }
+  },
+  "8": {
+    "flujo_de_saturacion": 8290.69,
+    "tiempo_verde_efectivo_seg": 38.93,
+    "headway_saturacion_promedio_seg": 2.612,
+    "muestras_headway_saturado": 30,
+    "por_acceso": {
+      "apoquindo_in": {
+        "carriles_calibrados": 3,
+        "flujo_de_saturacion": 4359.13,
+        "tiempo_verde_efectivo_seg": 60.0,
+        "headway_saturacion_promedio_seg": 2.478,
+        "muestras_headway_saturado": 25,
+        "capacidad_veh_h": 4359.13,
+        "grado_saturacion_vc": 0.482
+      },
+      "tobalaba_in": {
+        "carriles_calibrados": 2,
+        "flujo_de_saturacion": null,
+        "tiempo_verde_efectivo_seg": 16.2,
+        "headway_saturacion_promedio_seg": null,
+        "muestras_headway_saturado": 0,
+        "capacidad_veh_h": null,
+        "grado_saturacion_vc": null
+      },
+      "nueva_providencia_in": {
+        "carriles_calibrados": 3,
+        "flujo_de_saturacion": 3931.56,
+        "tiempo_verde_efectivo_seg": 40.6,
+        "headway_saturacion_promedio_seg": 2.747,
+        "muestras_headway_saturado": 5,
+        "capacidad_veh_h": 2660.36,
+        "grado_saturacion_vc": 0.496
+      }
+    }
+  },
+  "9": {
+    "flujo_de_saturacion": 13817.02,
+    "tiempo_verde_efectivo_seg": 40.9,
+    "headway_saturacion_promedio_seg": 1.661,
+    "muestras_headway_saturado": 18,
+    "por_acceso": {
+      "apoquindo_in": {
+        "carriles_calibrados": 3,
+        "flujo_de_saturacion": 5231.96,
+        "tiempo_verde_efectivo_seg": 34.3,
+        "headway_saturacion_promedio_seg": 2.064,
+        "muestras_headway_saturado": 17,
+        "capacidad_veh_h": 2990.94,
+        "grado_saturacion_vc": 0.602
+      },
+      "tobalaba_in": {
+        "carriles_calibrados": 2,
+        "flujo_de_saturacion": null,
+        "tiempo_verde_efectivo_seg": 37.5,
+        "headway_saturacion_promedio_seg": null,
+        "muestras_headway_saturado": 0,
+        "capacidad_veh_h": null,
+        "grado_saturacion_vc": null
+      },
+      "nueva_providencia_in": {
+        "carriles_calibrados": 3,
+        "flujo_de_saturacion": 8585.06,
+        "tiempo_verde_efectivo_seg": 50.9,
+        "headway_saturacion_promedio_seg": 1.258,
+        "muestras_headway_saturado": 1,
+        "capacidad_veh_h": 7282.99,
+        "grado_saturacion_vc": 0.049
+      }
+    }
+  },
+  "10": {
+    "flujo_de_saturacion": 8324.28,
+    "tiempo_verde_efectivo_seg": 25.61,
+    "headway_saturacion_promedio_seg": 2.141,
+    "muestras_headway_saturado": 15,
+    "por_acceso": {
+      "apoquindo_in": {
+        "carriles_calibrados": 3,
+        "flujo_de_saturacion": 4485.05,
+        "tiempo_verde_efectivo_seg": 16.6,
+        "headway_saturacion_promedio_seg": 2.408,
+        "muestras_headway_saturado": 7,
+        "capacidad_veh_h": 1240.86,
+        "grado_saturacion_vc": 0.822
+      },
+      "tobalaba_in": {
+        "carriles_calibrados": 2,
+        "flujo_de_saturacion": 3839.23,
+        "tiempo_verde_efectivo_seg": 40.6,
+        "headway_saturacion_promedio_seg": 1.875,
+        "muestras_headway_saturado": 8,
+        "capacidad_veh_h": 2597.88,
+        "grado_saturacion_vc": 0.3
+      },
+      "nueva_providencia_in": {
+        "carriles_calibrados": 3,
+        "flujo_de_saturacion": null,
+        "tiempo_verde_efectivo_seg": 19.63,
+        "headway_saturacion_promedio_seg": null,
+        "muestras_headway_saturado": 0,
+        "capacidad_veh_h": null,
+        "grado_saturacion_vc": null
+      }
+    }
+  },
+  "11": {
+    "flujo_de_saturacion": 9642.6,
+    "tiempo_verde_efectivo_seg": 32.99,
+    "headway_saturacion_promedio_seg": 2.289,
+    "muestras_headway_saturado": 29,
+    "por_acceso": {
+      "apoquindo_in": {
+        "carriles_calibrados": 3,
+        "flujo_de_saturacion": 4112.17,
+        "tiempo_verde_efectivo_seg": 35.2,
+        "headway_saturacion_promedio_seg": 2.626,
+        "muestras_headway_saturado": 23,
+        "capacidad_veh_h": 2412.47,
+        "grado_saturacion_vc": 0.796
+      },
+      "tobalaba_in": {
+        "carriles_calibrados": 2,
+        "flujo_de_saturacion": null,
+        "tiempo_verde_efectivo_seg": 3.77,
+        "headway_saturacion_promedio_seg": null,
+        "muestras_headway_saturado": 0,
+        "capacidad_veh_h": null,
+        "grado_saturacion_vc": null
+      },
+      "nueva_providencia_in": {
+        "carriles_calibrados": 3,
+        "flujo_de_saturacion": 5530.43,
+        "tiempo_verde_efectivo_seg": 60.0,
+        "headway_saturacion_promedio_seg": 1.953,
+        "muestras_headway_saturado": 6,
+        "capacidad_veh_h": 5530.43,
+        "grado_saturacion_vc": 0.163
+      }
+    }
+  },
+  "12": {
+    "flujo_de_saturacion": 10505.96,
+    "tiempo_verde_efectivo_seg": 29.5,
+    "headway_saturacion_promedio_seg": 2.101,
+    "muestras_headway_saturado": 18,
+    "por_acceso": {
+      "apoquindo_in": {
+        "carriles_calibrados": 3,
+        "flujo_de_saturacion": 4480.86,
+        "tiempo_verde_efectivo_seg": 37.2,
+        "headway_saturacion_promedio_seg": 2.41,
+        "muestras_headway_saturado": 16,
+        "capacidad_veh_h": 2778.13,
+        "grado_saturacion_vc": 0.626
+      },
+      "tobalaba_in": {
+        "carriles_calibrados": 2,
+        "flujo_de_saturacion": null,
+        "tiempo_verde_efectivo_seg": 1.6,
+        "headway_saturacion_promedio_seg": null,
+        "muestras_headway_saturado": 0,
+        "capacidad_veh_h": null,
+        "grado_saturacion_vc": null
+      },
+      "nueva_providencia_in": {
+        "carriles_calibrados": 3,
+        "flujo_de_saturacion": 6025.1,
+        "tiempo_verde_efectivo_seg": 49.7,
+        "headway_saturacion_promedio_seg": 1.792,
+        "muestras_headway_saturado": 2,
+        "capacidad_veh_h": 4990.79,
+        "grado_saturacion_vc": 0.144
+      }
+    }
+  },
+  "13": {
+    "flujo_de_saturacion": 8006.02,
+    "tiempo_verde_efectivo_seg": 24.04,
+    "headway_saturacion_promedio_seg": 2.7,
+    "muestras_headway_saturado": 26,
+    "por_acceso": {
+      "apoquindo_in": {
+        "carriles_calibrados": 3,
+        "flujo_de_saturacion": 3883.88,
+        "tiempo_verde_efectivo_seg": 50.9,
+        "headway_saturacion_promedio_seg": 2.781,
+        "muestras_headway_saturado": 22,
+        "capacidad_veh_h": 3294.82,
+        "grado_saturacion_vc": 0.656
+      },
+      "tobalaba_in": {
+        "carriles_calibrados": 2,
+        "flujo_de_saturacion": null,
+        "tiempo_verde_efectivo_seg": 0.0,
+        "headway_saturacion_promedio_seg": null,
+        "muestras_headway_saturado": 0,
+        "capacidad_veh_h": null,
+        "grado_saturacion_vc": null
+      },
+      "nueva_providencia_in": {
+        "carriles_calibrados": 3,
+        "flujo_de_saturacion": 4122.14,
+        "tiempo_verde_efectivo_seg": 21.23,
+        "headway_saturacion_promedio_seg": 2.62,
+        "muestras_headway_saturado": 4,
+        "capacidad_veh_h": 1458.55,
+        "grado_saturacion_vc": 0.658
+      }
+    }
+  },
+  "14": {
+    "flujo_de_saturacion": 10443.0,
+    "tiempo_verde_efectivo_seg": 29.46,
+    "headway_saturacion_promedio_seg": 2.071,
+    "muestras_headway_saturado": 19,
+    "por_acceso": {
+      "apoquindo_in": {
+        "carriles_calibrados": 3,
+        "flujo_de_saturacion": 5032.18,
+        "tiempo_verde_efectivo_seg": 60.0,
+        "headway_saturacion_promedio_seg": 2.146,
+        "muestras_headway_saturado": 16,
+        "capacidad_veh_h": 5032.18,
+        "grado_saturacion_vc": 0.346
+      },
+      "tobalaba_in": {
+        "carriles_calibrados": 2,
+        "flujo_de_saturacion": null,
+        "tiempo_verde_efectivo_seg": 12.9,
+        "headway_saturacion_promedio_seg": null,
+        "muestras_headway_saturado": 0,
+        "capacidad_veh_h": null,
+        "grado_saturacion_vc": null
+      },
+      "nueva_providencia_in": {
+        "carriles_calibrados": 3,
+        "flujo_de_saturacion": 5410.82,
+        "tiempo_verde_efectivo_seg": 15.47,
+        "headway_saturacion_promedio_seg": 1.996,
+        "muestras_headway_saturado": 3,
+        "capacidad_veh_h": 1395.09,
+        "grado_saturacion_vc": 0.516
+      }
+    }
+  },
+  "15": {
+    "flujo_de_saturacion": 12149.76,
+    "tiempo_verde_efectivo_seg": 47.32,
+    "headway_saturacion_promedio_seg": 2.352,
+    "muestras_headway_saturado": 9,
+    "por_acceso": {
+      "apoquindo_in": {
+        "carriles_calibrados": 3,
+        "flujo_de_saturacion": 4207.79,
+        "tiempo_verde_efectivo_seg": 35.77,
+        "headway_saturacion_promedio_seg": 2.567,
+        "muestras_headway_saturado": 3,
+        "capacidad_veh_h": 2508.54,
+        "grado_saturacion_vc": 0.263
+      },
+      "tobalaba_in": {
+        "carriles_calibrados": 2,
+        "flujo_de_saturacion": 3483.31,
+        "tiempo_verde_efectivo_seg": 60.0,
+        "headway_saturacion_promedio_seg": 2.067,
+        "muestras_headway_saturado": 2,
+        "capacidad_veh_h": 3483.31,
+        "grado_saturacion_vc": 0.155
+      },
+      "nueva_providencia_in": {
+        "carriles_calibrados": 3,
+        "flujo_de_saturacion": 4458.66,
+        "tiempo_verde_efectivo_seg": 46.2,
+        "headway_saturacion_promedio_seg": 2.422,
+        "muestras_headway_saturado": 4,
+        "capacidad_veh_h": 3433.17,
+        "grado_saturacion_vc": 0.157
+      }
+    }
+  },
+  "16": {
+    "flujo_de_saturacion": 6988.9,
+    "tiempo_verde_efectivo_seg": 52.62,
+    "headway_saturacion_promedio_seg": 3.094,
+    "muestras_headway_saturado": 8,
+    "por_acceso": {
+      "apoquindo_in": {
+        "carriles_calibrados": 3,
+        "flujo_de_saturacion": 3608.62,
+        "tiempo_verde_efectivo_seg": 46.57,
+        "headway_saturacion_promedio_seg": 2.993,
+        "muestras_headway_saturado": 6,
+        "capacidad_veh_h": 2800.89,
+        "grado_saturacion_vc": 0.321
+      },
+      "tobalaba_in": {
+        "carriles_calibrados": 2,
+        "flujo_de_saturacion": null,
+        "tiempo_verde_efectivo_seg": 60.0,
+        "headway_saturacion_promedio_seg": null,
+        "muestras_headway_saturado": 0,
+        "capacidad_veh_h": null,
+        "grado_saturacion_vc": null
+      },
+      "nueva_providencia_in": {
+        "carriles_calibrados": 3,
+        "flujo_de_saturacion": 3380.28,
+        "tiempo_verde_efectivo_seg": 51.3,
+        "headway_saturacion_promedio_seg": 3.195,
+        "muestras_headway_saturado": 2,
+        "capacidad_veh_h": 2890.14,
+        "grado_saturacion_vc": 0.249
+      }
+    }
+  },
+  "17": {
+    "flujo_de_saturacion": 4825.74,
+    "tiempo_verde_efectivo_seg": 39.2,
+    "headway_saturacion_promedio_seg": 2.238,
+    "muestras_headway_saturado": 2,
+    "por_acceso": {
+      "apoquindo_in": {
+        "carriles_calibrados": 3,
+        "flujo_de_saturacion": null,
+        "tiempo_verde_efectivo_seg": 60.0,
+        "headway_saturacion_promedio_seg": null,
+        "muestras_headway_saturado": 0,
+        "capacidad_veh_h": null,
+        "grado_saturacion_vc": null
+      },
+      "tobalaba_in": {
+        "carriles_calibrados": 2,
+        "flujo_de_saturacion": null,
+        "tiempo_verde_efectivo_seg": 39.0,
+        "headway_saturacion_promedio_seg": null,
+        "muestras_headway_saturado": 0,
+        "capacidad_veh_h": null,
+        "grado_saturacion_vc": null
+      },
+      "nueva_providencia_in": {
+        "carriles_calibrados": 3,
+        "flujo_de_saturacion": 4825.74,
+        "tiempo_verde_efectivo_seg": 18.6,
+        "headway_saturacion_promedio_seg": 2.238,
+        "muestras_headway_saturado": 2,
+        "capacidad_veh_h": 1495.98,
+        "grado_saturacion_vc": 0.321
+      }
+    }
+  },
+  "18": {
+    "flujo_de_saturacion": null,
+    "tiempo_verde_efectivo_seg": 23.5,
+    "headway_saturacion_promedio_seg": null,
+    "muestras_headway_saturado": 0,
+    "por_acceso": {
+      "apoquindo_in": {
+        "carriles_calibrados": 3,
+        "flujo_de_saturacion": null,
+        "tiempo_verde_efectivo_seg": 27.2,
+        "headway_saturacion_promedio_seg": null,
+        "muestras_headway_saturado": 0,
+        "capacidad_veh_h": null,
+        "grado_saturacion_vc": null
+      },
+      "tobalaba_in": {
+        "carriles_calibrados": 2,
+        "flujo_de_saturacion": null,
+        "tiempo_verde_efectivo_seg": 1.8,
+        "headway_saturacion_promedio_seg": null,
+        "muestras_headway_saturado": 0,
+        "capacidad_veh_h": null,
+        "grado_saturacion_vc": null
+      },
+      "nueva_providencia_in": {
+        "carriles_calibrados": 3,
+        "flujo_de_saturacion": null,
+        "tiempo_verde_efectivo_seg": 41.5,
+        "headway_saturacion_promedio_seg": null,
+        "muestras_headway_saturado": 0,
+        "capacidad_veh_h": null,
+        "grado_saturacion_vc": null
+      }
+    }
+  },
+  "19": {
+    "flujo_de_saturacion": null,
+    "tiempo_verde_efectivo_seg": 38.26,
+    "headway_saturacion_promedio_seg": null,
+    "muestras_headway_saturado": 0,
+    "por_acceso": {
+      "apoquindo_in": {
+        "carriles_calibrados": 3,
+        "flujo_de_saturacion": null,
+        "tiempo_verde_efectivo_seg": 60.0,
+        "headway_saturacion_promedio_seg": null,
+        "muestras_headway_saturado": 0,
+        "capacidad_veh_h": null,
+        "grado_saturacion_vc": null
+      },
+      "tobalaba_in": {
+        "carriles_calibrados": 2,
+        "flujo_de_saturacion": null,
+        "tiempo_verde_efectivo_seg": 41.2,
+        "headway_saturacion_promedio_seg": null,
+        "muestras_headway_saturado": 0,
+        "capacidad_veh_h": null,
+        "grado_saturacion_vc": null
+      },
+      "nueva_providencia_in": {
+        "carriles_calibrados": 3,
+        "flujo_de_saturacion": null,
+        "tiempo_verde_efectivo_seg": 13.57,
+        "headway_saturacion_promedio_seg": null,
+        "muestras_headway_saturado": 0,
+        "capacidad_veh_h": null,
+        "grado_saturacion_vc": null
+      }
+    }
+  },
+  "20": {
+    "flujo_de_saturacion": null,
+    "tiempo_verde_efectivo_seg": 36.5,
+    "headway_saturacion_promedio_seg": null,
+    "muestras_headway_saturado": 0,
+    "por_acceso": {
+      "apoquindo_in": {
+        "carriles_calibrados": 3,
+        "flujo_de_saturacion": null,
+        "tiempo_verde_efectivo_seg": 60.0,
+        "headway_saturacion_promedio_seg": null,
+        "muestras_headway_saturado": 0,
+        "capacidad_veh_h": null,
+        "grado_saturacion_vc": null
+      },
+      "tobalaba_in": {
+        "carriles_calibrados": 2,
+        "flujo_de_saturacion": null,
+        "tiempo_verde_efectivo_seg": 31.8,
+        "headway_saturacion_promedio_seg": null,
+        "muestras_headway_saturado": 0,
+        "capacidad_veh_h": null,
+        "grado_saturacion_vc": null
+      },
+      "nueva_providencia_in": {
+        "carriles_calibrados": 3,
+        "flujo_de_saturacion": null,
+        "tiempo_verde_efectivo_seg": 17.7,
+        "headway_saturacion_promedio_seg": null,
+        "muestras_headway_saturado": 0,
+        "capacidad_veh_h": null,
+        "grado_saturacion_vc": null
+      }
+    }
+  },
+  "21": {
+    "flujo_de_saturacion": 7385.64,
+    "tiempo_verde_efectivo_seg": 43.8,
+    "headway_saturacion_promedio_seg": 2.62,
+    "muestras_headway_saturado": 7,
+    "por_acceso": {
+      "apoquindo_in": {
+        "carriles_calibrados": 3,
+        "flujo_de_saturacion": null,
+        "tiempo_verde_efectivo_seg": 60.0,
+        "headway_saturacion_promedio_seg": null,
+        "muestras_headway_saturado": 0,
+        "capacidad_veh_h": null,
+        "grado_saturacion_vc": null
+      },
+      "tobalaba_in": {
+        "carriles_calibrados": 2,
+        "flujo_de_saturacion": 2314.62,
+        "tiempo_verde_efectivo_seg": 22.3,
+        "headway_saturacion_promedio_seg": 3.111,
+        "muestras_headway_saturado": 3,
+        "capacidad_veh_h": 860.27,
+        "grado_saturacion_vc": 0.767
+      },
+      "nueva_providencia_in": {
+        "carriles_calibrados": 3,
+        "flujo_de_saturacion": 5071.02,
+        "tiempo_verde_efectivo_seg": 49.1,
+        "headway_saturacion_promedio_seg": 2.13,
+        "muestras_headway_saturado": 4,
+        "capacidad_veh_h": 4149.78,
+        "grado_saturacion_vc": 0.101
+      }
+    }
+  },
+  "22": {
+    "flujo_de_saturacion": 4053.29,
+    "tiempo_verde_efectivo_seg": 39.49,
+    "headway_saturacion_promedio_seg": 2.665,
+    "muestras_headway_saturado": 2,
+    "por_acceso": {
+      "apoquindo_in": {
+        "carriles_calibrados": 3,
+        "flujo_de_saturacion": null,
+        "tiempo_verde_efectivo_seg": 39.27,
+        "headway_saturacion_promedio_seg": null,
+        "muestras_headway_saturado": 0,
+        "capacidad_veh_h": null,
+        "grado_saturacion_vc": null
+      },
+      "tobalaba_in": {
+        "carriles_calibrados": 2,
+        "flujo_de_saturacion": null,
+        "tiempo_verde_efectivo_seg": 19.2,
+        "headway_saturacion_promedio_seg": null,
+        "muestras_headway_saturado": 0,
+        "capacidad_veh_h": null,
+        "grado_saturacion_vc": null
+      },
+      "nueva_providencia_in": {
+        "carriles_calibrados": 3,
+        "flujo_de_saturacion": 4053.29,
+        "tiempo_verde_efectivo_seg": 60.0,
+        "headway_saturacion_promedio_seg": 2.665,
+        "muestras_headway_saturado": 2,
+        "capacidad_veh_h": 4053.29,
+        "grado_saturacion_vc": 0.089
+      }
+    }
+  },
+  "23": {
+    "flujo_de_saturacion": 2177.64,
+    "tiempo_verde_efectivo_seg": 34.4,
+    "headway_saturacion_promedio_seg": 3.306,
+    "muestras_headway_saturado": 3,
+    "por_acceso": {
+      "apoquindo_in": {
+        "carriles_calibrados": 3,
+        "flujo_de_saturacion": null,
+        "tiempo_verde_efectivo_seg": 0.2,
+        "headway_saturacion_promedio_seg": null,
+        "muestras_headway_saturado": 0,
+        "capacidad_veh_h": null,
+        "grado_saturacion_vc": null
+      },
+      "tobalaba_in": {
+        "carriles_calibrados": 2,
+        "flujo_de_saturacion": 2177.64,
+        "tiempo_verde_efectivo_seg": 60.0,
+        "headway_saturacion_promedio_seg": 3.306,
+        "muestras_headway_saturado": 3,
+        "capacidad_veh_h": 2177.64,
+        "grado_saturacion_vc": 0.276
+      },
+      "nueva_providencia_in": {
+        "carriles_calibrados": 3,
+        "flujo_de_saturacion": null,
+        "tiempo_verde_efectivo_seg": 43.0,
+        "headway_saturacion_promedio_seg": null,
+        "muestras_headway_saturado": 0,
+        "capacidad_veh_h": null,
+        "grado_saturacion_vc": null
+      }
+    }
+  },
+  "24": {
+    "flujo_de_saturacion": 3433.75,
+    "tiempo_verde_efectivo_seg": 34.57,
+    "headway_saturacion_promedio_seg": 3.145,
+    "muestras_headway_saturado": 8,
+    "por_acceso": {
+      "apoquindo_in": {
+        "carriles_calibrados": 3,
+        "flujo_de_saturacion": null,
+        "tiempo_verde_efectivo_seg": 50.1,
+        "headway_saturacion_promedio_seg": null,
+        "muestras_headway_saturado": 0,
+        "capacidad_veh_h": null,
+        "grado_saturacion_vc": null
+      },
+      "tobalaba_in": {
+        "carriles_calibrados": 2,
+        "flujo_de_saturacion": null,
+        "tiempo_verde_efectivo_seg": 7.8,
+        "headway_saturacion_promedio_seg": null,
+        "muestras_headway_saturado": 0,
+        "capacidad_veh_h": null,
+        "grado_saturacion_vc": null
+      },
+      "nueva_providencia_in": {
+        "carriles_calibrados": 3,
+        "flujo_de_saturacion": 3433.75,
+        "tiempo_verde_efectivo_seg": 45.8,
+        "headway_saturacion_promedio_seg": 3.145,
+        "muestras_headway_saturado": 8,
+        "capacidad_veh_h": 2621.1,
+        "grado_saturacion_vc": 0.275
+      }
+    }
+  },
+  "25": {
+    "flujo_de_saturacion": 5520.53,
+    "tiempo_verde_efectivo_seg": 38.2,
+    "headway_saturacion_promedio_seg": 1.956,
+    "muestras_headway_saturado": 3,
+    "por_acceso": {
+      "apoquindo_in": {
+        "carriles_calibrados": 3,
+        "flujo_de_saturacion": null,
+        "tiempo_verde_efectivo_seg": 32.0,
+        "headway_saturacion_promedio_seg": null,
+        "muestras_headway_saturado": 0,
+        "capacidad_veh_h": null,
+        "grado_saturacion_vc": null
+      },
+      "tobalaba_in": {
+        "carriles_calibrados": 2,
+        "flujo_de_saturacion": null,
+        "tiempo_verde_efectivo_seg": 32.7,
+        "headway_saturacion_promedio_seg": null,
+        "muestras_headway_saturado": 0,
+        "capacidad_veh_h": null,
+        "grado_saturacion_vc": null
+      },
+      "nueva_providencia_in": {
+        "carriles_calibrados": 3,
+        "flujo_de_saturacion": 5520.53,
+        "tiempo_verde_efectivo_seg": 49.9,
+        "headway_saturacion_promedio_seg": 1.956,
+        "muestras_headway_saturado": 3,
+        "capacidad_veh_h": 4591.24,
+        "grado_saturacion_vc": 0.144
+      }
+    }
+  },
+  "26": {
+    "flujo_de_saturacion": 3425.31,
+    "tiempo_verde_efectivo_seg": 43.53,
+    "headway_saturacion_promedio_seg": 3.153,
+    "muestras_headway_saturado": 3,
+    "por_acceso": {
+      "apoquindo_in": {
+        "carriles_calibrados": 3,
+        "flujo_de_saturacion": null,
+        "tiempo_verde_efectivo_seg": 10.6,
+        "headway_saturacion_promedio_seg": null,
+        "muestras_headway_saturado": 0,
+        "capacidad_veh_h": null,
+        "grado_saturacion_vc": null
+      },
+      "tobalaba_in": {
+        "carriles_calibrados": 2,
+        "flujo_de_saturacion": null,
+        "tiempo_verde_efectivo_seg": 60.0,
+        "headway_saturacion_promedio_seg": null,
+        "muestras_headway_saturado": 0,
+        "capacidad_veh_h": null,
+        "grado_saturacion_vc": null
+      },
+      "nueva_providencia_in": {
+        "carriles_calibrados": 3,
+        "flujo_de_saturacion": 3425.31,
+        "tiempo_verde_efectivo_seg": 60.0,
+        "headway_saturacion_promedio_seg": 3.153,
+        "muestras_headway_saturado": 3,
+        "capacidad_veh_h": 3425.31,
+        "grado_saturacion_vc": 0.123
+      }
+    }
+  },
+  "27": {
+    "flujo_de_saturacion": 7728.54,
+    "tiempo_verde_efectivo_seg": 50.4,
+    "headway_saturacion_promedio_seg": 2.312,
+    "muestras_headway_saturado": 7,
+    "por_acceso": {
+      "apoquindo_in": {
+        "carriles_calibrados": 3,
+        "flujo_de_saturacion": null,
+        "tiempo_verde_efectivo_seg": 31.2,
+        "headway_saturacion_promedio_seg": null,
+        "muestras_headway_saturado": 0,
+        "capacidad_veh_h": null,
+        "grado_saturacion_vc": null
+      },
+      "tobalaba_in": {
+        "carriles_calibrados": 2,
+        "flujo_de_saturacion": 3262.35,
+        "tiempo_verde_efectivo_seg": 60.0,
+        "headway_saturacion_promedio_seg": 2.207,
+        "muestras_headway_saturado": 1,
+        "capacidad_veh_h": 3262.35,
+        "grado_saturacion_vc": 0.166
+      },
+      "nueva_providencia_in": {
+        "carriles_calibrados": 3,
+        "flujo_de_saturacion": 4466.19,
+        "tiempo_verde_efectivo_seg": 60.0,
+        "headway_saturacion_promedio_seg": 2.418,
+        "muestras_headway_saturado": 6,
+        "capacidad_veh_h": 4466.19,
+        "grado_saturacion_vc": 0.134
+      }
+    }
+  },
+  "28": {
+    "flujo_de_saturacion": 3250.56,
+    "tiempo_verde_efectivo_seg": 39.68,
+    "headway_saturacion_promedio_seg": 3.322,
+    "muestras_headway_saturado": 2,
+    "por_acceso": {
+      "apoquindo_in": {
+        "carriles_calibrados": 3,
+        "flujo_de_saturacion": null,
+        "tiempo_verde_efectivo_seg": 23.9,
+        "headway_saturacion_promedio_seg": null,
+        "muestras_headway_saturado": 0,
+        "capacidad_veh_h": null,
+        "grado_saturacion_vc": null
+      },
+      "tobalaba_in": {
+        "carriles_calibrados": 2,
+        "flujo_de_saturacion": null,
+        "tiempo_verde_efectivo_seg": 60.0,
+        "headway_saturacion_promedio_seg": null,
+        "muestras_headway_saturado": 0,
+        "capacidad_veh_h": null,
+        "grado_saturacion_vc": null
+      },
+      "nueva_providencia_in": {
+        "carriles_calibrados": 3,
+        "flujo_de_saturacion": 3250.56,
+        "tiempo_verde_efectivo_seg": 35.13,
+        "headway_saturacion_promedio_seg": 3.322,
+        "muestras_headway_saturado": 2,
+        "capacidad_veh_h": 1903.2,
+        "grado_saturacion_vc": 0.315
+      }
+    }
+  },
+  "29": {
+    "flujo_de_saturacion": 2713.23,
+    "tiempo_verde_efectivo_seg": 36.67,
+    "headway_saturacion_promedio_seg": 2.654,
+    "muestras_headway_saturado": 3,
+    "por_acceso": {
+      "apoquindo_in": {
+        "carriles_calibrados": 3,
+        "flujo_de_saturacion": null,
+        "tiempo_verde_efectivo_seg": 8.0,
+        "headway_saturacion_promedio_seg": null,
+        "muestras_headway_saturado": 0,
+        "capacidad_veh_h": null,
+        "grado_saturacion_vc": null
+      },
+      "tobalaba_in": {
+        "carriles_calibrados": 2,
+        "flujo_de_saturacion": 2713.23,
+        "tiempo_verde_efectivo_seg": 42.0,
+        "headway_saturacion_promedio_seg": 2.654,
+        "muestras_headway_saturado": 3,
+        "capacidad_veh_h": 1899.26,
+        "grado_saturacion_vc": 0.221
+      },
+      "nueva_providencia_in": {
+        "carriles_calibrados": 3,
+        "flujo_de_saturacion": null,
+        "tiempo_verde_efectivo_seg": 60.0,
+        "headway_saturacion_promedio_seg": null,
+        "muestras_headway_saturado": 0,
+        "capacidad_veh_h": null,
+        "grado_saturacion_vc": null
+      }
+    }
+  },
+  "30": {
+    "flujo_de_saturacion": null,
+    "tiempo_verde_efectivo_seg": 33.77,
+    "headway_saturacion_promedio_seg": null,
+    "muestras_headway_saturado": 0,
+    "por_acceso": {
+      "apoquindo_in": {
+        "carriles_calibrados": 3,
+        "flujo_de_saturacion": null,
+        "tiempo_verde_efectivo_seg": 27.5,
+        "headway_saturacion_promedio_seg": null,
+        "muestras_headway_saturado": 0,
+        "capacidad_veh_h": null,
+        "grado_saturacion_vc": null
+      },
+      "tobalaba_in": {
+        "carriles_calibrados": 2,
+        "flujo_de_saturacion": null,
+        "tiempo_verde_efectivo_seg": 31.0,
+        "headway_saturacion_promedio_seg": null,
+        "muestras_headway_saturado": 0,
+        "capacidad_veh_h": null,
+        "grado_saturacion_vc": null
+      },
+      "nueva_providencia_in": {
+        "carriles_calibrados": 3,
+        "flujo_de_saturacion": null,
+        "tiempo_verde_efectivo_seg": 42.8,
+        "headway_saturacion_promedio_seg": null,
+        "muestras_headway_saturado": 0,
+        "capacidad_veh_h": null,
+        "grado_saturacion_vc": null
+      }
+    }
+  }
+}

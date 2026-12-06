@@ -1,0 +1,126 @@
+{
+  "interseccion": "Nudo Tobalaba / Av. Apoquindo / Av. Nueva Providencia — Cámara MUT",
+  "geometry_version": "v3_multi_acceso",
+  "clips_analizados": 30,
+  "bloque_pico": "11:00-12:00",
+  "composicion_vehicular": {
+    "auto": 0.8276,
+    "bus": 0.1068,
+    "camion": 0.0591,
+    "moto": 0.0065
+  },
+  "por_acceso": {
+    "apoquindo_in": {
+      "nombre": "Av. Apoquindo (Entrada Oriente — 3 pistas)",
+      "carriles": 3,
+      "simulador_tramo": "Apoquindo_in",
+      "flujo_prom_veh_h": 714.0,
+      "demanda_prom_veh_h": 780.0,
+      "flujo_bloque_pico_veh_h": 1800.0,
+      "verde_prom_s": 35.0,
+      "amarillo_prom_s": 1.6,
+      "rojo_prom_s": 23.4,
+      "detencion_prom_s": 4.58
+    },
+    "tobalaba_in": {
+      "nombre": "Av. Tobalaba (Entrada Sur->Norte — 2 pistas Norte)",
+      "carriles": 2,
+      "simulador_tramo": "Tobalaba_S_in",
+      "flujo_prom_veh_h": 254.0,
+      "demanda_prom_veh_h": 310.0,
+      "flujo_bloque_pico_veh_h": 300.0,
+      "verde_prom_s": 31.1,
+      "amarillo_prom_s": 2.0,
+      "rojo_prom_s": 26.9,
+      "detencion_prom_s": 10.52
+    },
+    "nueva_providencia_in": {
+      "nombre": "Av. Nueva Providencia (Entrada SO->NE — 3 pistas)",
+      "carriles": 3,
+      "simulador_tramo": "Providencia_in",
+      "flujo_prom_veh_h": 582.0,
+      "demanda_prom_veh_h": 622.0,
+      "flujo_bloque_pico_veh_h": 1560.0,
+      "verde_prom_s": 43.5,
+      "amarillo_prom_s": 2.5,
+      "rojo_prom_s": 14.0,
+      "detencion_prom_s": 2.92
+    }
+  },
+  "por_salida": {
+    "encomenderos_out": {
+      "nombre": "Encomenderos (Salida Poniente — 2 pistas)",
+      "carriles": 2,
+      "flujo_prom_veh_h": 606.0
+    },
+    "tajamar_out": {
+      "nombre": "Tajamar (Salida Poniente — 3 pistas)",
+      "carriles": 3,
+      "flujo_prom_veh_h": 568.0
+    },
+    "nueva_providencia_out": {
+      "nombre": "Av. Nueva Providencia (Salida Poniente — 4 pistas)",
+      "carriles": 4,
+      "flujo_prom_veh_h": 1240.0
+    },
+    "apoquindo_out": {
+      "nombre": "Av. Apoquindo (Salida Oriente — 3 pistas)",
+      "carriles": 3,
+      "flujo_prom_veh_h": 308.0
+    },
+    "tobalaba_sur_out": {
+      "nombre": "Av. Tobalaba (Salida Sur — 1 pista Sur)",
+      "carriles": 1,
+      "flujo_prom_veh_h": 174.0
+    }
+  },
+  "matriz_od": {
+    "apoquindo_in": {
+      "encomenderos_out": {
+        "vehiculos_totales": 0,
+        "probabilidad": 0.0
+      },
+      "tajamar_out": {
+        "vehiculos_totales": 7,
+        "probabilidad": 0.0302
+      },
+      "nueva_providencia_out": {
+        "vehiculos_totales": 225,
+        "probabilidad": 0.9698
+      }
+    },
+    "tobalaba_in": {
+      "apoquindo_out": {
+        "vehiculos_totales": 6,
+        "probabilidad": 0.1176
+      },
+      "encomenderos_out": {
+        "vehiculos_totales": 4,
+        "probabilidad": 0.0784
+      },
+      "tajamar_out": {
+        "vehiculos_totales": 19,
+        "probabilidad": 0.3725
+      },
+      "nueva_providencia_out": {
+        "vehiculos_totales": 22,
+        "probabilidad": 0.4314
+      }
+    },
+    "nueva_providencia_in": {
+      "apoquindo_out": {
+        "vehiculos_totales": 59,
+        "probabilidad": 0.7108
+      },
+      "tobalaba_sur_out": {
+        "vehiculos_totales": 24,
+        "probabilidad": 0.2892
+      }
+    }
+  },
+  "aforos": {
+    "Apoquindo_in": 780.0,
+    "Tobalaba_S_in": 310.0,
+    "Providencia_in": 622.0
+  }
+}

@@ -1,0 +1,849 @@
+{
+  "geometry_version": "v3_multi_acceso",
+  "nombre_interseccion": "Nudo Tobalaba / Av. Apoquindo / Av. Nueva Providencia — Cámara MUT",
+  "resolucion_referencia": {
+    "width": 1920,
+    "height": 1080
+  },
+  "accesos": [
+    {
+      "id": "apoquindo_in",
+      "nombre": "Av. Apoquindo (Entrada Oriente — 3 pistas)",
+      "simulador_tramo": "Apoquindo_in",
+      "color_bgr": [
+        40,
+        45,
+        235
+      ],
+      "vector_flujo_esperado": [
+        -0.45,
+        0.89
+      ],
+      "carriles": [
+        {
+          "id": "apoquindo_p1",
+          "nombre": "Apoquindo P1 (Der -> Encomenderos)",
+          "poligono": [
+            [
+              1218,
+              400
+            ],
+            [
+              1246,
+              400
+            ],
+            [
+              1285,
+              595
+            ],
+            [
+              1235,
+              588
+            ]
+          ]
+        },
+        {
+          "id": "apoquindo_p2",
+          "nombre": "Apoquindo P2 (Centro -> Tajamar)",
+          "poligono": [
+            [
+              1246,
+              400
+            ],
+            [
+              1274,
+              400
+            ],
+            [
+              1330,
+              602
+            ],
+            [
+              1285,
+              595
+            ]
+          ]
+        },
+        {
+          "id": "apoquindo_p3",
+          "nombre": "Apoquindo P3 (Izq -> N. Providencia)",
+          "poligono": [
+            [
+              1274,
+              400
+            ],
+            [
+              1304,
+              400
+            ],
+            [
+              1376,
+              610
+            ],
+            [
+              1330,
+              602
+            ]
+          ]
+        }
+      ],
+      "linea_entrada_cola": [
+        [
+          1218,
+          400
+        ],
+        [
+          1304,
+          400
+        ]
+      ],
+      "linea_parada": [
+        [
+          1235,
+          588
+        ],
+        [
+          1376,
+          610
+        ]
+      ],
+      "zona_cola": [
+        [
+          1218,
+          400
+        ],
+        [
+          1304,
+          400
+        ],
+        [
+          1376,
+          610
+        ],
+        [
+          1235,
+          588
+        ]
+      ],
+      "zona_descarga": [
+        [
+          1235,
+          588
+        ],
+        [
+          1376,
+          610
+        ],
+        [
+          1295,
+          705
+        ],
+        [
+          1120,
+          655
+        ]
+      ],
+      "semaforo_roi": {
+        "x1": 1428,
+        "y1": 636,
+        "x2": 1448,
+        "y2": 678,
+        "modo": "flow",
+        "nota": "Cabezales de Apoquindo miran en contra de cámara; inferencia por descarga y cola."
+      },
+      "movimientos_permitidos": [
+        "encomenderos_out",
+        "tajamar_out",
+        "nueva_providencia_out"
+      ]
+    },
+    {
+      "id": "tobalaba_in",
+      "nombre": "Av. Tobalaba (Entrada Sur->Norte — 2 pistas Norte)",
+      "simulador_tramo": "Tobalaba_S_in",
+      "color_bgr": [
+        40,
+        205,
+        45
+      ],
+      "vector_flujo_esperado": [
+        -0.97,
+        0.24
+      ],
+      "carriles": [
+        {
+          "id": "tobalaba_in_p1",
+          "nombre": "Tobalaba Norte P1 (Der -> Apoquindo/Encom.)",
+          "poligono": [
+            [
+              1852,
+              582
+            ],
+            [
+              1876,
+              616
+            ],
+            [
+              1660,
+              670
+            ],
+            [
+              1642,
+              638
+            ]
+          ]
+        },
+        {
+          "id": "tobalaba_in_p2",
+          "nombre": "Tobalaba Norte P2 (Izq -> Tajamar/N. Prov.)",
+          "poligono": [
+            [
+              1876,
+              616
+            ],
+            [
+              1900,
+              650
+            ],
+            [
+              1678,
+              702
+            ],
+            [
+              1660,
+              670
+            ]
+          ]
+        }
+      ],
+      "linea_entrada_cola": [
+        [
+          1852,
+          582
+        ],
+        [
+          1900,
+          650
+        ]
+      ],
+      "linea_parada": [
+        [
+          1642,
+          638
+        ],
+        [
+          1678,
+          702
+        ]
+      ],
+      "zona_cola": [
+        [
+          1852,
+          582
+        ],
+        [
+          1900,
+          650
+        ],
+        [
+          1678,
+          702
+        ],
+        [
+          1642,
+          638
+        ]
+      ],
+      "zona_descarga": [
+        [
+          1642,
+          638
+        ],
+        [
+          1678,
+          702
+        ],
+        [
+          1485,
+          735
+        ],
+        [
+          1465,
+          665
+        ]
+      ],
+      "semaforo_roi": {
+        "x1": 1515,
+        "y1": 622,
+        "x2": 1534,
+        "y2": 658,
+        "modo": "flow",
+        "nota": "Inferencia por cruces en línea de parada y descarga hacia eje poniente/oriente."
+      },
+      "movimientos_permitidos": [
+        "apoquindo_out",
+        "encomenderos_out",
+        "tajamar_out",
+        "nueva_providencia_out"
+      ]
+    },
+    {
+      "id": "nueva_providencia_in",
+      "nombre": "Av. Nueva Providencia (Entrada SO->NE — 3 pistas)",
+      "simulador_tramo": "Providencia_in",
+      "color_bgr": [
+        235,
+        160,
+        30
+      ],
+      "vector_flujo_esperado": [
+        -0.35,
+        -0.94
+      ],
+      "carriles": [
+        {
+          "id": "nprov_in_p1",
+          "nombre": "N. Providencia In P1 (Izq -> Apoquindo)",
+          "poligono": [
+            [
+              1742,
+              868
+            ],
+            [
+              1798,
+              838
+            ],
+            [
+              1675,
+              728
+            ],
+            [
+              1622,
+              750
+            ]
+          ]
+        },
+        {
+          "id": "nprov_in_p2",
+          "nombre": "N. Providencia In P2 (Centro -> Apoquindo)",
+          "poligono": [
+            [
+              1798,
+              838
+            ],
+            [
+              1856,
+              808
+            ],
+            [
+              1728,
+              706
+            ],
+            [
+              1675,
+              728
+            ]
+          ]
+        },
+        {
+          "id": "nprov_in_p3",
+          "nombre": "N. Providencia In P3 (Der -> Tobalaba Sur)",
+          "poligono": [
+            [
+              1856,
+              808
+            ],
+            [
+              1912,
+              778
+            ],
+            [
+              1782,
+              684
+            ],
+            [
+              1728,
+              706
+            ]
+          ]
+        }
+      ],
+      "linea_entrada_cola": [
+        [
+          1742,
+          868
+        ],
+        [
+          1912,
+          778
+        ]
+      ],
+      "linea_parada": [
+        [
+          1622,
+          750
+        ],
+        [
+          1782,
+          684
+        ]
+      ],
+      "zona_cola": [
+        [
+          1742,
+          868
+        ],
+        [
+          1912,
+          778
+        ],
+        [
+          1782,
+          684
+        ],
+        [
+          1622,
+          750
+        ]
+      ],
+      "zona_descarga": [
+        [
+          1622,
+          750
+        ],
+        [
+          1782,
+          684
+        ],
+        [
+          1710,
+          622
+        ],
+        [
+          1518,
+          668
+        ]
+      ],
+      "semaforo_roi": {
+        "x1": 1762,
+        "y1": 732,
+        "x2": 1782,
+        "y2": 768,
+        "modo": "flow",
+        "nota": "Acceso SO->NE hacia Apoquindo Oriente y giro derecha a Tobalaba 1 pista Sur."
+      },
+      "movimientos_permitidos": [
+        "apoquindo_out",
+        "tobalaba_sur_out"
+      ]
+    }
+  ],
+  "salidas": [
+    {
+      "id": "encomenderos_out",
+      "nombre": "Encomenderos (Salida Poniente — 2 pistas)",
+      "simulador_tramo": "Vitacura_out",
+      "carriles_calibrados": 2,
+      "color_bgr": [
+        220,
+        75,
+        220
+      ],
+      "vector_flujo_esperado": [
+        -0.99,
+        -0.08
+      ],
+      "linea_salida": [
+        [
+          695,
+          592
+        ],
+        [
+          706,
+          655
+        ]
+      ],
+      "zona_salida": [
+        [
+          510,
+          582
+        ],
+        [
+          730,
+          592
+        ],
+        [
+          740,
+          660
+        ],
+        [
+          510,
+          652
+        ]
+      ]
+    },
+    {
+      "id": "tajamar_out",
+      "nombre": "Tajamar (Salida Poniente — 3 pistas)",
+      "simulador_tramo": "Tajamar_out",
+      "carriles_calibrados": 3,
+      "color_bgr": [
+        55,
+        215,
+        130
+      ],
+      "vector_flujo_esperado": [
+        -0.95,
+        0.3
+      ],
+      "linea_salida": [
+        [
+          692,
+          672
+        ],
+        [
+          728,
+          762
+        ]
+      ],
+      "zona_salida": [
+        [
+          535,
+          695
+        ],
+        [
+          705,
+          668
+        ],
+        [
+          742,
+          764
+        ],
+        [
+          555,
+          798
+        ]
+      ]
+    },
+    {
+      "id": "nueva_providencia_out",
+      "nombre": "Av. Nueva Providencia (Salida Poniente — 4 pistas)",
+      "simulador_tramo": "Providencia_out",
+      "carriles_calibrados": 4,
+      "color_bgr": [
+        255,
+        205,
+        55
+      ],
+      "vector_flujo_esperado": [
+        -0.88,
+        0.47
+      ],
+      "linea_salida": [
+        [
+          952,
+          772
+        ],
+        [
+          1088,
+          932
+        ]
+      ],
+      "zona_salida": [
+        [
+          690,
+          882
+        ],
+        [
+          978,
+          762
+        ],
+        [
+          1120,
+          922
+        ],
+        [
+          830,
+          1065
+        ]
+      ]
+    },
+    {
+      "id": "apoquindo_out",
+      "nombre": "Av. Apoquindo (Salida Oriente — 3 pistas)",
+      "simulador_tramo": "Apoquindo_out",
+      "carriles_calibrados": 3,
+      "color_bgr": [
+        165,
+        165,
+        255
+      ],
+      "vector_flujo_esperado": [
+        -0.55,
+        -0.84
+      ],
+      "linea_salida": [
+        [
+          1462,
+          602
+        ],
+        [
+          1578,
+          576
+        ]
+      ],
+      "zona_salida": [
+        [
+          1428,
+          492
+        ],
+        [
+          1522,
+          480
+        ],
+        [
+          1595,
+          584
+        ],
+        [
+          1462,
+          610
+        ]
+      ]
+    },
+    {
+      "id": "tobalaba_sur_out",
+      "nombre": "Av. Tobalaba (Salida Sur — 1 pista Sur)",
+      "simulador_tramo": "Tobalaba_S_out",
+      "carriles_calibrados": 1,
+      "color_bgr": [
+        20,
+        215,
+        255
+      ],
+      "vector_flujo_esperado": [
+        0.78,
+        -0.62
+      ],
+      "linea_salida": [
+        [
+          1812,
+          626
+        ],
+        [
+          1860,
+          686
+        ]
+      ],
+      "zona_salida": [
+        [
+          1792,
+          622
+        ],
+        [
+          1916,
+          592
+        ],
+        [
+          1916,
+          674
+        ],
+        [
+          1838,
+          698
+        ]
+      ]
+    }
+  ],
+  "carriles": [
+    {
+      "id": "apoquindo_p1",
+      "nombre": "Apoquindo P1 (Der -> Encomenderos)",
+      "poligono": [
+        [
+          1218,
+          400
+        ],
+        [
+          1246,
+          400
+        ],
+        [
+          1285,
+          595
+        ],
+        [
+          1235,
+          588
+        ]
+      ]
+    },
+    {
+      "id": "apoquindo_p2",
+      "nombre": "Apoquindo P2 (Centro -> Tajamar)",
+      "poligono": [
+        [
+          1246,
+          400
+        ],
+        [
+          1274,
+          400
+        ],
+        [
+          1330,
+          602
+        ],
+        [
+          1285,
+          595
+        ]
+      ]
+    },
+    {
+      "id": "apoquindo_p3",
+      "nombre": "Apoquindo P3 (Izq -> N. Providencia)",
+      "poligono": [
+        [
+          1274,
+          400
+        ],
+        [
+          1304,
+          400
+        ],
+        [
+          1376,
+          610
+        ],
+        [
+          1330,
+          602
+        ]
+      ]
+    },
+    {
+      "id": "tobalaba_in_p1",
+      "nombre": "Tobalaba Norte P1 (Der -> Apoquindo/Encom.)",
+      "poligono": [
+        [
+          1852,
+          582
+        ],
+        [
+          1876,
+          616
+        ],
+        [
+          1660,
+          670
+        ],
+        [
+          1642,
+          638
+        ]
+      ]
+    },
+    {
+      "id": "tobalaba_in_p2",
+      "nombre": "Tobalaba Norte P2 (Izq -> Tajamar/N. Prov.)",
+      "poligono": [
+        [
+          1876,
+          616
+        ],
+        [
+          1900,
+          650
+        ],
+        [
+          1678,
+          702
+        ],
+        [
+          1660,
+          670
+        ]
+      ]
+    },
+    {
+      "id": "nprov_in_p1",
+      "nombre": "N. Providencia In P1 (Izq -> Apoquindo)",
+      "poligono": [
+        [
+          1742,
+          868
+        ],
+        [
+          1798,
+          838
+        ],
+        [
+          1675,
+          728
+        ],
+        [
+          1622,
+          750
+        ]
+      ]
+    },
+    {
+      "id": "nprov_in_p2",
+      "nombre": "N. Providencia In P2 (Centro -> Apoquindo)",
+      "poligono": [
+        [
+          1798,
+          838
+        ],
+        [
+          1856,
+          808
+        ],
+        [
+          1728,
+          706
+        ],
+        [
+          1675,
+          728
+        ]
+      ]
+    },
+    {
+      "id": "nprov_in_p3",
+      "nombre": "N. Providencia In P3 (Der -> Tobalaba Sur)",
+      "poligono": [
+        [
+          1856,
+          808
+        ],
+        [
+          1912,
+          778
+        ],
+        [
+          1782,
+          684
+        ],
+        [
+          1728,
+          706
+        ]
+      ]
+    }
+  ],
+  "parametros_ingenieria": {
+    "umbral_detencion_px_s": 16.0,
+    "velocidad_descarga_verde_px_s": 34.0,
+    "ventana_suavizado_semaforo_seg": 2.5,
+    "duracion_amarillo_estimada_seg": 3.0,
+    "vehiculos_descartados_arranque": 2,
+    "perdida_arranque_seg": 2.0,
+    "perdida_despeje_seg": 1.5,
+    "headway_saturacion_min_seg": 0.65,
+    "headway_saturacion_max_seg": 4.5,
+    "distancia_max_cola_stop_px": 280.0,
+    "ventana_cruce_verde_seg": 1.5
+  }
+}
