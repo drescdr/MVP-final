@@ -2,7 +2,11 @@
 
 **Hack Infra Futuro 2026** — *«¿Cómo reducirías la congestión sin mover el taco a otra calle? Pruébalo con un gemelo digital.»*
 
-Aplicación web interactiva con **Vista Dual Sincronizada (`A0` Realidad Calibrada vs. Escenario Simulado)**, motor microscópico multi-carril de partículas viales, propagación de ondas a intersecciones vecinas y validación empírica contra 30 clips reales de visión computacional (cámara MUT Ledrium).
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/drescdr/MVP-final)
+
+> **Demo web compartida (para el equipo y jurado):** Haz clic en **Deploy to Render** arriba (usa `render.yaml` + Python stdlib puro, levanta en ~30 s sin instalar PyTorch/YOLO y soporta **sesiones independientes por navegador** vía `X-Session-Id`).
+
+Aplicación web interactiva con **Vista Dual Sincronizada (`A0` Realidad Calibrada vs. Escenario Simulado)**, motor microscópico multi-carril de partículas viales, propagación de ondas HCM (`descarga_fisica` / `hibrido_hcm`) a intersecciones vecinas (con `Encomenderos_out` unidireccional al Norte) y validación empírica contra 30 clips reales de visión computacional (cámara MUT Ledrium).
 
 ---
 
