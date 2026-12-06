@@ -431,6 +431,15 @@
       flex-direction: column;
       gap: 8px;
     }
+    .wave-empty {
+      padding: 18px 12px;
+      text-align: center;
+      font-size: 11px;
+      color: var(--muted);
+      background: #0a0f1c;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
     .wave-svg {
       width: 100%;
       height: auto;
@@ -1039,7 +1048,16 @@
           <span>Flujo de Ondas — Esquema de Calles</span>
           <small style="font-size:10px;color:var(--muted);text-transform:none;letter-spacing:0;">Una línea por sentido · color por congestión</small>
         </h2>
-        <div id="waveList" class="wave-list"></div>
+        <div class="chart-split">
+          <div class="chart-panel">
+            <div class="chart-panel-title">Simulado</div>
+            <div id="waveList" class="wave-list"></div>
+          </div>
+          <div class="chart-panel">
+            <div class="chart-panel-title">A0 Realidad</div>
+            <div id="waveListA0" class="wave-list"></div>
+          </div>
+        </div>
       </div>
 
       <div class="card">
@@ -2429,19 +2447,18 @@
       return defs + line + arrow;
     }
 
-    function renderWaveFlow() {
-      const container = document.getElementById("waveList");
+    function renderWaveFlowFor(containerId, data) {
+      const container = document.getElementById(containerId);
       if (!container) return;
-      const snap = state.snap;
-      const cfg = state.config;
-      if (!snap || !cfg) { container.innerHTML = ""; return; }
+      if (!data || !data.ondas || !data.geometria) { container.innerHTML = ""; return; }
 
-      const metricas = snap.metricas?.por_calle || {};
-      const tramos = cfg.tramos || {};
-      const geom = cfg.geometria?.tramos || {};
-      const centro = cfg.geometria?.centro_cruce || [0.5, 0.5];
-      const ondasCorredores = snap.ondas?.corredores || [];
-      const qMax = snap.ondas?.q_sat || 1800;
+      const gradPrefix = containerId === "waveListA0" ? "a0-" : "sim-";
+      const metricas = data.metricas || {};
+      const tramos = data.tramos || {};
+      const geom = data.geometria?.tramos || {};
+      const centro = data.geometria?.centro_cruce || [0.5, 0.5];
+      const ondasCorredores = data.ondas?.corredores || [];
+      const qMax = data.ondas?.q_sat || 1800;
 
       // Agrupar tramos reales por (calle, sentido)
       const streets = {};
@@ -2539,7 +2556,7 @@
           }
           const pct = agg[d.dir] ?? 0;
           const label = `${meta.abbr} ${isIn ? "\u2192C" : "\u2192borde"}: ${pct.toFixed(0)}%`;
-          const gradId = `wg-${streetId}-${d.dir}`;
+          const gradId = `wg-${gradPrefix}${streetId}-${d.dir}`;
           parts.push(`<g><title>${label}</title>${waveLineGradient(x0, y0, x1, y1, d.muestras, qMax, 2.6, 3.4, gradId)}</g>`);
         });
 
@@ -2551,6 +2568,36 @@
       }
 
       container.innerHTML = `<svg viewBox="-8 -8 116 116" class="wave-svg" preserveAspectRatio="xMidYMid meet">${parts.join("")}</svg>`;
+    }
+
+    function renderWaveFlow() {
+      const snap = state.snap;
+      const cfg = state.config;
+      if (!snap || !cfg) return;
+      renderWaveFlowFor("waveList", {
+        ondas: snap.ondas,
+        geometria: cfg.geometria,
+        tramos: cfg.tramos,
+        metricas: snap.metricas?.por_calle || {},
+      });
+    }
+
+    function renderWaveFlowA0() {
+      const container = document.getElementById("waveListA0");
+      const snap = state.snap;
+      const ondasA0 = snap?.ondas_a0;
+      const geomA0 = snap?.a0_geometria;
+      const cfgA0 = snap?.a0_config;
+      if (!ondasA0 || !geomA0) {
+        if (container) container.innerHTML = '<div class="wave-empty">A0 no disponible — activa la comparación A0.</div>';
+        return;
+      }
+      renderWaveFlowFor("waveListA0", {
+        ondas: ondasA0,
+        geometria: geomA0,
+        tramos: cfgA0?.tramos || {},
+        metricas: snap?.metricas_a0?.por_calle || {},
+      });
     }
 
     function updateUI() {
@@ -2664,6 +2711,7 @@
       drawChart();
       drawChartA0();
       renderWaveFlow();
+      renderWaveFlowA0();
     }
 
     function updateInspectorBanner() {
