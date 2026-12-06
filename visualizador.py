@@ -775,6 +775,7 @@ class ControladorSimulacion:
             "a0_t": (self.sim_a0.t if self.sim_a0 is not None else 0),
             "historial_a0": self.historial_a0,
             "metricas_a0": (self.sim_a0.metricas() if self.sim_a0 is not None else None),
+            "ondas_a0": (self.sim_a0.ondas() if self.sim_a0 is not None else None),
             "a0_meta": self.a0_meta,
             "a0_vehiculos": (self._serializar_vehiculos(self.sim_a0, self.prev_vehiculos_a0) if self.sim_a0 is not None else []),
             "a0_geometria": (copy.deepcopy(self.a0_config.get("geometria")) if self.a0_config else None),

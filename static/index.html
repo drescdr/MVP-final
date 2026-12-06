@@ -1022,6 +1022,19 @@
       </div>
 
       <div class="card">
+        <h2>Comparación A0 vs Simulado</h2>
+        <label for="compareMetricSelect" style="display:block;font-size:11px;color:var(--muted);margin-bottom:4px;">Métrica a comparar</label>
+        <select id="compareMetricSelect" style="width:100%;">
+          <option value="congestion">Congestión (%)</option>
+          <option value="flujo">Flujo vehicular (veh/h)</option>
+          <option value="tiempo">Tiempo estimado de viaje (s)</option>
+        </select>
+        <div id="a0CompareContainer" class="subcard-muted" style="color:var(--muted);">
+          Selecciona una métrica para comparar el caso A0 con el simulado.
+        </div>
+      </div>
+
+      <div class="card">
         <h2>
           <span>Flujo de Ondas — Esquema de Calles</span>
           <small style="font-size:10px;color:var(--muted);text-transform:none;letter-spacing:0;">Una línea por sentido · color por congestión</small>
@@ -2642,6 +2655,7 @@
       syncStreetFlowControls(entradasActuales);
       updateVehicleMixUI();
       renderABComparator();
+      renderA0Comparison();
       renderGEH();
       renderLOS();
       renderODTravelTimes();
@@ -2938,6 +2952,75 @@
             `).join("")}
           </tbody>
         </table>
+      `;
+    }
+
+    // --- Comparación A0 vs Simulado (menú desplegable) ---
+    const A0_COMPARE_METRICS = {
+      congestion: {
+        label: "Congestión",
+        unidad: "%",
+        dec: 1,
+        higherIsBetter: false,
+        getSim: (snap) => (snap?.ondas?.central?.congestion ?? 0) * 100,
+        getA0: (snap) => (snap?.ondas_a0?.central?.congestion ?? 0) * 100,
+      },
+      flujo: {
+        label: "Flujo vehicular",
+        unidad: "veh/h",
+        dec: 0,
+        higherIsBetter: null,
+        getSim: (snap) => snap?.ondas?.central?.flujo_medio ?? 0,
+        getA0: (snap) => snap?.ondas_a0?.central?.flujo_medio ?? 0,
+      },
+      tiempo: {
+        label: "Tiempo estimado de viaje",
+        unidad: "s",
+        dec: 1,
+        higherIsBetter: false,
+        getSim: (snap) => snap?.metricas?.tiempo_viaje_prom_s ?? 0,
+        getA0: (snap) => snap?.metricas_a0?.tiempo_viaje_prom_s ?? 0,
+      },
+    };
+
+    function renderA0Comparison() {
+      const cont = document.getElementById("a0CompareContainer");
+      if (!cont) return;
+      const snap = state.snap;
+      const key = document.getElementById("compareMetricSelect")?.value || "congestion";
+      const cfg = A0_COMPARE_METRICS[key] || A0_COMPARE_METRICS.congestion;
+      const a0Disponible = snap && (snap.ondas_a0 || snap.metricas_a0);
+      if (!snap || !a0Disponible) {
+        cont.innerHTML = "A0 no disponible — el panel A0 actúa como default (sin cambios).";
+        return;
+      }
+      const simVal = Number(cfg.getSim(snap)) || 0;
+      const a0Val = Number(cfg.getA0(snap)) || 0;
+      const delta = a0Val !== 0 ? ((simVal - a0Val) / Math.abs(a0Val)) * 100 : null;
+      const sign = delta != null && delta > 0 ? "+" : "";
+      let cls = "delta-neutral";
+      if (delta != null && Math.abs(delta) >= 0.5 && cfg.higherIsBetter !== null) {
+        const improved = cfg.higherIsBetter ? delta > 0 : delta < 0;
+        cls = improved ? "delta-good" : "delta-bad";
+      }
+      const deltaHtml = delta == null
+        ? '<span class="delta-neutral">—</span>'
+        : `<span class="${cls}">${sign}${delta.toFixed(1)}%</span>`;
+      cont.innerHTML = `
+        <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:4px;">
+          <strong>${cfg.label}</strong>
+          ${deltaHtml}
+        </div>
+        <table class="eng-table">
+          <thead>
+            <tr><th>Caso</th><th>Valor</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>A0 Realidad</td><td>${a0Val.toFixed(cfg.dec)} ${cfg.unidad}</td></tr>
+            <tr><td>Simulado</td><td>${simVal.toFixed(cfg.dec)} ${cfg.unidad}</td></tr>
+          </tbody>
+        </table>
+        <div style="font-size:10px;color:var(--muted);margin-top:4px;">Δ = Simulado vs A0 (%)</div>
       `;
     }
 
@@ -3783,6 +3866,10 @@
     }
 
     // --- Bloque 3 & 4 bindings: A/B, CSV, GEH, O-D ---
+    document.getElementById("compareMetricSelect")?.addEventListener("change", () => {
+      renderA0Comparison();
+    });
+
     document.getElementById("btnSaveBase")?.addEventListener("click", async () => {
       state.snap = await apiPost("/api/guardar_base", { pasos: 0 });
       updateUI();
