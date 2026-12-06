@@ -79,8 +79,8 @@ DATOS_REALES_MUT = {
     },
     "salidas_medidas_camara": {
         "Providencia_out": {"nombre_real": "Av. Nueva Providencia (Salida Poniente — 4 pistas)", "flujo_real_veh_h": 1549.1, "carriles": 4},
-        "Vitacura_out": {"nombre_real": "Tajamar (Salida Poniente NW — 3 pistas)", "flujo_real_veh_h": 632.7, "carriles": 3},
-        "Tobalaba_N_out": {"nombre_real": "Encomenderos / Tobalaba Norte (Salida — 2 pistas)", "flujo_real_veh_h": 594.5, "carriles": 2},
+        "Vitacura_out": {"nombre_real": "Tajamar / Vitacura (Salida Poniente NW — 3 pistas)", "flujo_real_veh_h": 632.7, "carriles": 3},
+        "Encomenderos_out": {"nombre_real": "Av. Encomenderos (Salida Norte — 2 pistas al Norte)", "flujo_real_veh_h": 594.5, "carriles": 2},
         "Apoquindo_out": {"nombre_real": "Av. Apoquindo (Salida Oriente — 3 pistas)", "flujo_real_veh_h": 376.4, "carriles": 3},
         "Tobalaba_S_out": {"nombre_real": "Av. Tobalaba Sur (Salida Sur — 1 pista)", "flujo_real_veh_h": 250.9, "carriles": 1},
     },
@@ -115,9 +115,8 @@ PARAMETROS_FIJOS_A0 = {
         "Apoquindo_in": 1610,
         "Providencia_in": 720,
         "Tobalaba_S_in": 300,
-        "Tobalaba_N_in": 180,   # Acceso secundario norte fuera de cámara (estimado conservador)
         "Vitacura_in": 0,       # En terreno Tajamar es salida unidireccional Poniente
-        "Tajamar_in": 0,        # En terreno Encomenderos es salida unidireccional Poniente
+        "Tajamar_in": 0,        # En terreno Encomenderos es salida unidireccional Norte
     },
     "probabilidad_tipo": dict(DATOS_REALES_MUT["composicion_vehicular"]),
 }
@@ -138,19 +137,76 @@ def construir_escenario_a0(base_cfg: dict) -> dict:
     cfg["entropia"] = PARAMETROS_FIJOS_A0["entropia"]
     cfg["probabilidad_tipo"] = dict(PARAMETROS_FIJOS_A0["probabilidad_tipo"])
 
+    # 0) Corrección topológica real: Tobalaba Norte es en realidad Av. Encomenderos
+    #    y AMBAS vías van hacia el Norte (unidireccional salida Norte, ninguna hacia el Sur).
+    #    Eliminamos `Tobalaba_N_in` y sus conectores entrantes, y renombramos `Tobalaba_N_out` -> `Encomenderos_out`.
+    geom_tramos = cfg.get("geometria", {}).get("tramos", {})
+    for obsoleto in (
+        "Tobalaba_N_in",
+        "cruce_Tobalaba_N_in_Tobalaba_S_out",
+        "cruce_Tobalaba_N_in_Apoquindo_out",
+        "cruce_Tobalaba_N_in_Providencia_out",
+    ):
+        cfg["tramos"].pop(obsoleto, None)
+        cfg["rutas"].pop(obsoleto, None)
+        cfg["entradas"].pop(obsoleto, None)
+        geom_tramos.pop(obsoleto, None)
+
+    if "Tobalaba_N_out" in cfg["tramos"]:
+        spec_enc = cfg["tramos"].pop("Tobalaba_N_out")
+        spec_enc["hasta"] = "SALIDA_ENCOMENDEROS"
+        spec_enc["carriles"] = 2
+        spec_enc["sentido"] = "normal"
+        spec_enc["vel_kmh"] = 45
+        spec_enc["etiqueta"] = "Av. Encomenderos (Salida Norte — 2 pistas al Norte)"
+        cfg["tramos"]["Encomenderos_out"] = spec_enc
+    geom_tramos.pop("Tobalaba_N_out", None)
+    # Eje central del corredor Encomenderos (ambas vías en sentido Norte: y=0.415 -> y=0.0)
+    geom_tramos["Encomenderos_out"] = [
+        [0.478, 0.415],
+        [0.418, 0.23],
+        [0.351, 0.0],
+    ]
+
+    # Renombrar conectores hacia `Tobalaba_N_out` -> `Encomenderos_out`
+    for cid in list(cfg["tramos"].keys()):
+        if cid.endswith("_Tobalaba_N_out"):
+            nuevo_cid = cid.replace("_Tobalaba_N_out", "_Encomenderos_out")
+            cspec = cfg["tramos"].pop(cid)
+            cspec["hasta"] = "Encomenderos_out"
+            cspec["ruta_hacia"] = "Encomenderos_out"
+            cspec["etiqueta"] = cspec.get("etiqueta", "").replace("Tobalaba_N_out", "Encomenderos_out")
+            cfg["tramos"][nuevo_cid] = cspec
+            if cid in cfg["rutas"]:
+                cfg["rutas"].pop(cid)
+            cfg["rutas"][nuevo_cid] = {"Encomenderos_out": 1.0}
+            if cid in geom_tramos:
+                pts = geom_tramos.pop(cid)
+                if pts:
+                    pts[-1] = [0.478, 0.415]
+                geom_tramos[nuevo_cid] = pts
+
+    # Limpiar posibles referencias residuales a `Tobalaba_N_out` en rutas de otros accesos
+    for orig, dist in list(cfg["rutas"].items()):
+        if isinstance(dist, dict):
+            nueva_dist = {}
+            for k, val in dist.items():
+                nk = k.replace("Tobalaba_N_out", "Encomenderos_out")
+                nueva_dist[nk] = val
+            cfg["rutas"][orig] = nueva_dist
+
     # 1) Geometría física real (carriles, velocidades y etiquetas alineadas a cámara MUT)
     ajustes_tramos = {
-        "Apoquindo_in":   {"carriles": 3, "vel_kmh": 45, "etiqueta": "Av. Apoquindo (Entrada Oriente — 3p)"},
-        "Providencia_in": {"carriles": 3, "vel_kmh": 45, "etiqueta": "Av. Nueva Providencia (Entrada SO — 3p)"},
-        "Tobalaba_S_in":  {"carriles": 2, "vel_kmh": 40, "etiqueta": "Av. Tobalaba (Entrada Sur→Norte — 2p)"},
-        "Tobalaba_N_in":  {"carriles": 2, "vel_kmh": 40, "etiqueta": "Av. Tobalaba Norte (Secundario N→S — 2p)"},
-        "Vitacura_in":    {"carriles": 3, "vel_kmh": 45, "etiqueta": "Tajamar (Inactivo en A0 — sentido salida)"},
-        "Tajamar_in":     {"carriles": 2, "vel_kmh": 45, "etiqueta": "Encomenderos (Inactivo en A0 — sentido salida)"},
-        "Providencia_out": {"carriles": 4, "vel_kmh": 50, "etiqueta": "Av. Nueva Providencia (Salida Poniente — 4p)"},
-        "Vitacura_out":    {"carriles": 3, "vel_kmh": 50, "etiqueta": "Tajamar / Vitacura (Salida Poniente — 3p)"},
-        "Tobalaba_N_out":  {"carriles": 2, "vel_kmh": 45, "etiqueta": "Encomenderos / Tobalaba N (Salida — 2p)"},
-        "Apoquindo_out":   {"carriles": 3, "vel_kmh": 50, "etiqueta": "Av. Apoquindo (Salida Oriente — 3p)"},
-        "Tobalaba_S_out":  {"carriles": 1, "vel_kmh": 45, "etiqueta": "Av. Tobalaba Sur (Salida Sur — 1p)"},
+        "Apoquindo_in":     {"carriles": 3, "vel_kmh": 45, "etiqueta": "Av. Apoquindo (Entrada Oriente — 3p)"},
+        "Providencia_in":   {"carriles": 3, "vel_kmh": 45, "etiqueta": "Av. Nueva Providencia (Entrada SO — 3p)"},
+        "Tobalaba_S_in":    {"carriles": 2, "vel_kmh": 40, "etiqueta": "Av. Tobalaba (Entrada Sur→Norte — 2p)"},
+        "Vitacura_in":      {"carriles": 3, "vel_kmh": 45, "etiqueta": "Tajamar (Inactivo en A0 — sentido salida)"},
+        "Tajamar_in":       {"carriles": 2, "vel_kmh": 45, "etiqueta": "Encomenderos Lateral (Inactivo en A0)"},
+        "Providencia_out":  {"carriles": 4, "vel_kmh": 50, "etiqueta": "Av. Nueva Providencia (Salida Poniente — 4p)"},
+        "Vitacura_out":     {"carriles": 3, "vel_kmh": 50, "etiqueta": "Tajamar / Vitacura (Salida Poniente — 3p)"},
+        "Encomenderos_out": {"carriles": 2, "vel_kmh": 45, "etiqueta": "Av. Encomenderos (Salida Norte — 2p al Norte)"},
+        "Apoquindo_out":    {"carriles": 3, "vel_kmh": 50, "etiqueta": "Av. Apoquindo (Salida Oriente — 3p)"},
+        "Tobalaba_S_out":   {"carriles": 1, "vel_kmh": 45, "etiqueta": "Av. Tobalaba Sur (Salida Sur — 1p)"},
     }
     for tramo_id, props in ajustes_tramos.items():
         if tramo_id in cfg["tramos"]:
@@ -164,8 +220,8 @@ def construir_escenario_a0(base_cfg: dict) -> dict:
             cspec["carriles"] = max(1, min(c_de, c_ha))
 
     # 2) Semáforo calibrado a tiempos reales 13:00–18:00 (2 fases operativas + despeje UOCT 3s/2s)
-    #    Ciclo = 74s -> Fase 1: 44s verde (35.7 s/min vs 37.0 s/min medido en Apoquindo)
-    #                   Fase 2: 20s verde (16.2 s/min + 3s amar. vs 20.0 s/min medido en Tobalaba)
+    #    Ciclo = 74s -> Fase 1: 44s verde (Apoquindo + Nueva Providencia)
+    #                   Fase 2: 20s verde (Tobalaba Sur -> Norte; Encomenderos solo sale al Norte)
     cfg["semaforos"] = {
         "CRUCE_TOBALABA": {
             "ciclo": 74,
@@ -179,41 +235,36 @@ def construir_escenario_a0(base_cfg: dict) -> dict:
                     "etiqueta": "Av. Apoquindo ↔ Av. Nueva Providencia",
                 },
                 {
-                    "ejes_in": ["Tobalaba_N_in", "Tobalaba_S_in"],
+                    "ejes_in": ["Tobalaba_S_in"],
                     "dur_verde": 20,
                     "dur_amarillo": 3,
                     "dur_todo_rojo": 2,
-                    "etiqueta": "Av. Tobalaba N ↔ S",
+                    "etiqueta": "Av. Tobalaba (Sur → Norte)",
                 },
             ],
         }
     }
 
-    # 3) Demanda fija de referencia A0 (Punta Tarde Diurna 13:00–18:00)
+    # 3) Demanda fija de referencia A0 (solo los 3 accesos reales medidos en 13:00–18:00)
     cfg["entradas"] = dict(PARAMETROS_FIJOS_A0["entradas_veh_h"])
 
     # 4) Matriz O-D empírica legal verificada con cámara MUT
     cfg["rutas"]["Apoquindo_in"] = {
         "cruce_Apoquindo_in_Providencia_out": 0.72,
         "cruce_Apoquindo_in_Vitacura_out": 0.20,
-        "cruce_Apoquindo_in_Tobalaba_N_out": 0.08,
+        "cruce_Apoquindo_in_Encomenderos_out": 0.08,
         "cruce_Apoquindo_in_Tobalaba_S_out": 0.0,
     }
     cfg["rutas"]["Providencia_in"] = {
         "cruce_Providencia_in_Apoquindo_out": 0.71,
         "cruce_Providencia_in_Tobalaba_S_out": 0.29,
-        "cruce_Providencia_in_Tobalaba_N_out": 0.0,
+        "cruce_Providencia_in_Encomenderos_out": 0.0,
     }
     cfg["rutas"]["Tobalaba_S_in"] = {
         "cruce_Tobalaba_S_in_Providencia_out": 0.43,
         "cruce_Tobalaba_S_in_Vitacura_out": 0.37,
         "cruce_Tobalaba_S_in_Apoquindo_out": 0.12,
-        "cruce_Tobalaba_S_in_Tobalaba_N_out": 0.08,
-    }
-    cfg["rutas"]["Tobalaba_N_in"] = {
-        "cruce_Tobalaba_N_in_Tobalaba_S_out": 0.55,
-        "cruce_Tobalaba_N_in_Apoquindo_out": 0.20,
-        "cruce_Tobalaba_N_in_Providencia_out": 0.25,
+        "cruce_Tobalaba_S_in_Encomenderos_out": 0.08,
     }
 
     # Metadatos explícitos para el backend/frontend
@@ -404,7 +455,7 @@ def evaluar_calibracion_vs_real(cfg: dict, seeds: list[int]) -> dict:
     mapa_salidas_ondas = {
         "Providencia_out": "Providencia",
         "Vitacura_out": "Vitacura",
-        "Tobalaba_N_out": "Tobalaba_N",
+        "Encomenderos_out": "Encomenderos",
         "Apoquindo_out": "Apoquindo",
         "Tobalaba_S_out": "Tobalaba_S",
     }
@@ -552,7 +603,7 @@ def main() -> int:
                         "desfase": 0,
                         "fases": [
                             {"ejes_in": ["Apoquindo_in", "Providencia_in"], "dur_verde": 36, "dur_amarillo": 3, "dur_todo_rojo": 2, "etiqueta": "Av. Apoquindo ↔ Av. Nueva Providencia"},
-                            {"ejes_in": ["Tobalaba_N_in", "Tobalaba_S_in"], "dur_verde": 16, "dur_amarillo": 3, "dur_todo_rojo": 2, "etiqueta": "Av. Tobalaba N ↔ S"},
+                            {"ejes_in": ["Tobalaba_S_in"], "dur_verde": 16, "dur_amarillo": 3, "dur_todo_rojo": 2, "etiqueta": "Av. Tobalaba (Sur → Norte)"},
                         ],
                     }
                 }
@@ -573,7 +624,7 @@ def main() -> int:
                         "desfase": 0,
                         "fases": [
                             {"ejes_in": ["Apoquindo_in", "Providencia_in"], "dur_verde": 66, "dur_amarillo": 3, "dur_todo_rojo": 2, "etiqueta": "Av. Apoquindo ↔ Av. Nueva Providencia"},
-                            {"ejes_in": ["Tobalaba_N_in", "Tobalaba_S_in"], "dur_verde": 10, "dur_amarillo": 3, "dur_todo_rojo": 2, "etiqueta": "Av. Tobalaba N ↔ S"},
+                            {"ejes_in": ["Tobalaba_S_in"], "dur_verde": 10, "dur_amarillo": 3, "dur_todo_rojo": 2, "etiqueta": "Av. Tobalaba (Sur → Norte)"},
                         ],
                     }
                 }

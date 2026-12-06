@@ -1,309 +1,309 @@
 bloque_horario,metrica_key,metrica,real_promedio,simulado_promedio,diferencia_sim_menos_real,error_relativo_pct,geh,estado,nota_metodologica
-11:00-12:00,vehiculos_totales,Vehículos Activos/Vistos (unid/min),313.0,71.0,-242.0,-77.32,,Comparado,Accesos observados en ventana 60 s
-11:00-12:00,autos,Autos (unid/min),270.0,58.0,-212.0,-78.52,,Comparado,Desglose por tipo vehicular
-11:00-12:00,buses,Buses (unid/min),14.0,3.0,-11.0,-78.57,,Comparado,Desglose por tipo vehicular
-11:00-12:00,camiones,Camiones (unid/min),22.0,10.0,-12.0,-54.55,,Comparado,Desglose por tipo vehicular
+11:00-12:00,vehiculos_totales,Vehículos Activos/Vistos (unid/min),313.0,61.0,-252.0,-80.51,,Comparado,Accesos observados en ventana 60 s
+11:00-12:00,autos,Autos (unid/min),270.0,52.0,-218.0,-80.74,,Comparado,Desglose por tipo vehicular
+11:00-12:00,buses,Buses (unid/min),14.0,5.0,-9.0,-64.29,,Comparado,Desglose por tipo vehicular
+11:00-12:00,camiones,Camiones (unid/min),22.0,4.0,-18.0,-81.82,,Comparado,Desglose por tipo vehicular
 11:00-12:00,motos,Motos (unid/min),7.0,0.0,-7.0,-100.0,,Comparado,Desglose por tipo vehicular
-11:00-12:00,apoquindo_in_flujo_h,Apoquindo In — Flujo (veh/h),1800.0,2040.0,240.0,13.33,5.48,ACEPTABLE,Entrada Oriente (3 pistas)
-11:00-12:00,apoquindo_in_demanda_h,Apoquindo In — Demanda (veh/h),2100.0,2160.0,60.0,2.86,1.3,CALIBRADO,Descargados + retenidos en cola
-11:00-12:00,tobalaba_in_flujo_h,Tobalaba In — Flujo (veh/h),300.0,120.0,-180.0,-60.0,12.42,DESCALIBRADO,Entrada Sur->Norte (2 pistas Norte)
-11:00-12:00,tobalaba_in_demanda_h,Tobalaba In — Demanda (veh/h),420.0,180.0,-240.0,-57.14,13.86,DESCALIBRADO,Descargados + retenidos en cola
-11:00-12:00,nueva_providencia_in_flujo_h,N. Providencia In — Flujo (veh/h),1560.0,1140.0,-420.0,-26.92,11.43,DESCALIBRADO,Entrada SO->NE (3 pistas)
-11:00-12:00,nueva_providencia_in_demanda_h,N. Providencia In — Demanda (veh/h),1740.0,1320.0,-420.0,-24.14,10.74,DESCALIBRADO,Descargados + retenidos en cola
+11:00-12:00,apoquindo_in_flujo_h,Apoquindo In — Flujo (veh/h),1800.0,1800.0,0.0,0.0,0.0,CALIBRADO,Entrada Oriente (3 pistas)
+11:00-12:00,apoquindo_in_demanda_h,Apoquindo In — Demanda (veh/h),2100.0,1860.0,-240.0,-11.43,5.39,ACEPTABLE,Descargados + retenidos en cola
+11:00-12:00,tobalaba_in_flujo_h,Tobalaba In — Flujo (veh/h),300.0,360.0,60.0,20.0,3.3,CALIBRADO,Entrada Sur->Norte (2 pistas Norte)
+11:00-12:00,tobalaba_in_demanda_h,Tobalaba In — Demanda (veh/h),420.0,540.0,120.0,28.57,5.48,ACEPTABLE,Descargados + retenidos en cola
+11:00-12:00,nueva_providencia_in_flujo_h,N. Providencia In — Flujo (veh/h),1560.0,840.0,-720.0,-46.15,20.78,DESCALIBRADO,Entrada SO->NE (3 pistas)
+11:00-12:00,nueva_providencia_in_demanda_h,N. Providencia In — Demanda (veh/h),1740.0,1020.0,-720.0,-41.38,19.38,DESCALIBRADO,Descargados + retenidos en cola
 11:00-12:00,luz_verde_seg,Luz Verde Prom. (s/min),32.44,28.0,-4.44,-13.69,,Comparado,Promedio entre los 3 accesos
 11:00-12:00,luz_amarilla_seg,Luz Amarilla Prom. (s/min),3.0,1.67,-1.33,-44.33,,Comparado,Transición verde->rojo
 11:00-12:00,luz_roja_seg,Luz Roja + Todo-Rojo Prom. (s/min),24.56,30.33,5.77,23.49,,Comparado,Promedio entre los 3 accesos
-11:00-12:00,vehiculos_llegan_en_verde,Llegadas en Verde (veh/min),101.0,30.0,-71.0,-70.3,,Comparado,Total 3 accesos
-11:00-12:00,tiempo_detencion_promedio_seg,Detención Prom. en Rojo (s),8.94,8.67,-0.27,-3.02,,Comparado,Solo vel < 0.5 m/s en rojo/amarillo (>=1 s)
-11:00-12:00,flujo_veh_min,Flujo Total Descarga (veh/min),61.0,55.0,-6.0,-9.84,,Comparado,Suma de los 3 accesos mapeados
-11:00-12:00,flujo_veh_hora,Flujo Total Descarga (veh/h),3660.0,3300.0,-360.0,-9.84,6.1,ACEPTABLE,Suma horaria de los 3 accesos mapeados
-11:00-12:00,demanda_veh_min,Demanda Total (veh/min),71.0,61.0,-10.0,-14.08,,Comparado,Descarga + retenidos fin de ventana
-11:00-12:00,demanda_veh_hora,Demanda Total (veh/h),4260.0,3660.0,-600.0,-14.08,9.53,ACEPTABLE,Demanda horaria total
-11:00-12:00,flujo_saturacion_veh_h_verde,Flujo Saturación HCM (veh/h verde),14185.7,14100.54,-85.16,-0.6,,Comparado,Suma de flujos saturados por acceso
+11:00-12:00,vehiculos_llegan_en_verde,Llegadas en Verde (veh/min),101.0,25.0,-76.0,-75.25,,Comparado,Total 3 accesos
+11:00-12:00,tiempo_detencion_promedio_seg,Detención Prom. en Rojo (s),8.94,10.29,1.35,15.1,,Comparado,Solo vel < 0.5 m/s en rojo/amarillo (>=1 s)
+11:00-12:00,flujo_veh_min,Flujo Total Descarga (veh/min),61.0,50.0,-11.0,-18.03,,Comparado,Suma de los 3 accesos mapeados
+11:00-12:00,flujo_veh_hora,Flujo Total Descarga (veh/h),3660.0,3000.0,-660.0,-18.03,11.44,DESCALIBRADO,Suma horaria de los 3 accesos mapeados
+11:00-12:00,demanda_veh_min,Demanda Total (veh/min),71.0,57.0,-14.0,-19.72,,Comparado,Descarga + retenidos fin de ventana
+11:00-12:00,demanda_veh_hora,Demanda Total (veh/h),4260.0,3420.0,-840.0,-19.72,13.56,DESCALIBRADO,Demanda horaria total
+11:00-12:00,flujo_saturacion_veh_h_verde,Flujo Saturación HCM (veh/h verde),14185.7,17659.51,3473.81,24.49,,Comparado,Suma de flujos saturados por acceso
 11:00-12:00,tiempo_verde_efectivo_seg,Verde Efectivo HCM Prom. (s/min),29.61,25.5,-4.11,-13.88,,Comparado,G - 2.0s arranque - 1.5s despeje
-12:00-13:00,vehiculos_totales,Vehículos Activos/Vistos (unid/min),304.5,29.0,-275.5,-90.48,,Comparado,Accesos observados en ventana 60 s
-12:00-13:00,autos,Autos (unid/min),205.5,22.5,-183.0,-89.05,,Comparado,Desglose por tipo vehicular
-12:00-13:00,buses,Buses (unid/min),32.5,3.5,-29.0,-89.23,,Comparado,Desglose por tipo vehicular
-12:00-13:00,camiones,Camiones (unid/min),57.0,3.0,-54.0,-94.74,,Comparado,Desglose por tipo vehicular
+12:00-13:00,vehiculos_totales,Vehículos Activos/Vistos (unid/min),304.5,33.0,-271.5,-89.16,,Comparado,Accesos observados en ventana 60 s
+12:00-13:00,autos,Autos (unid/min),205.5,28.0,-177.5,-86.37,,Comparado,Desglose por tipo vehicular
+12:00-13:00,buses,Buses (unid/min),32.5,1.0,-31.5,-96.92,,Comparado,Desglose por tipo vehicular
+12:00-13:00,camiones,Camiones (unid/min),57.0,4.0,-53.0,-92.98,,Comparado,Desglose por tipo vehicular
 12:00-13:00,motos,Motos (unid/min),9.5,0.0,-9.5,-100.0,,Comparado,Desglose por tipo vehicular
-12:00-13:00,apoquindo_in_flujo_h,Apoquindo In — Flujo (veh/h),90.0,330.0,240.0,266.67,16.56,DESCALIBRADO,Entrada Oriente (3 pistas)
-12:00-13:00,apoquindo_in_demanda_h,Apoquindo In — Demanda (veh/h),330.0,330.0,0.0,0.0,0.0,CALIBRADO,Descargados + retenidos en cola
-12:00-13:00,tobalaba_in_flujo_h,Tobalaba In — Flujo (veh/h),240.0,240.0,0.0,0.0,0.0,CALIBRADO,Entrada Sur->Norte (2 pistas Norte)
-12:00-13:00,tobalaba_in_demanda_h,Tobalaba In — Demanda (veh/h),360.0,330.0,-30.0,-8.33,1.62,CALIBRADO,Descargados + retenidos en cola
-12:00-13:00,nueva_providencia_in_flujo_h,N. Providencia In — Flujo (veh/h),930.0,840.0,-90.0,-9.68,3.03,CALIBRADO,Entrada SO->NE (3 pistas)
-12:00-13:00,nueva_providencia_in_demanda_h,N. Providencia In — Demanda (veh/h),1020.0,870.0,-150.0,-14.71,4.88,CALIBRADO,Descargados + retenidos en cola
+12:00-13:00,apoquindo_in_flujo_h,Apoquindo In — Flujo (veh/h),90.0,180.0,90.0,100.0,7.75,ACEPTABLE,Entrada Oriente (3 pistas)
+12:00-13:00,apoquindo_in_demanda_h,Apoquindo In — Demanda (veh/h),330.0,210.0,-120.0,-36.36,7.3,ACEPTABLE,Descargados + retenidos en cola
+12:00-13:00,tobalaba_in_flujo_h,Tobalaba In — Flujo (veh/h),240.0,450.0,210.0,87.5,11.31,DESCALIBRADO,Entrada Sur->Norte (2 pistas Norte)
+12:00-13:00,tobalaba_in_demanda_h,Tobalaba In — Demanda (veh/h),360.0,480.0,120.0,33.33,5.86,ACEPTABLE,Descargados + retenidos en cola
+12:00-13:00,nueva_providencia_in_flujo_h,N. Providencia In — Flujo (veh/h),930.0,960.0,30.0,3.23,0.98,CALIBRADO,Entrada SO->NE (3 pistas)
+12:00-13:00,nueva_providencia_in_demanda_h,N. Providencia In — Demanda (veh/h),1020.0,1110.0,90.0,8.82,2.76,CALIBRADO,Descargados + retenidos en cola
 12:00-13:00,luz_verde_seg,Luz Verde Prom. (s/min),15.84,26.67,10.83,68.37,,Comparado,Promedio entre los 3 accesos
 12:00-13:00,luz_amarilla_seg,Luz Amarilla Prom. (s/min),2.0,3.0,1.0,50.0,,Comparado,Transición verde->rojo
 12:00-13:00,luz_roja_seg,Luz Roja + Todo-Rojo Prom. (s/min),42.16,30.33,-11.83,-28.06,,Comparado,Promedio entre los 3 accesos
-12:00-13:00,vehiculos_llegan_en_verde,Llegadas en Verde (veh/min),20.5,16.5,-4.0,-19.51,,Comparado,Total 3 accesos
-12:00-13:00,tiempo_detencion_promedio_seg,Detención Prom. en Rojo (s),10.46,13.77,3.31,31.64,,Comparado,Solo vel < 0.5 m/s en rojo/amarillo (>=1 s)
-12:00-13:00,flujo_veh_min,Flujo Total Descarga (veh/min),21.0,23.5,2.5,11.9,,Comparado,Suma de los 3 accesos mapeados
-12:00-13:00,flujo_veh_hora,Flujo Total Descarga (veh/h),1260.0,1410.0,150.0,11.9,4.11,CALIBRADO,Suma horaria de los 3 accesos mapeados
-12:00-13:00,demanda_veh_min,Demanda Total (veh/min),28.5,25.5,-3.0,-10.53,,Comparado,Descarga + retenidos fin de ventana
-12:00-13:00,demanda_veh_hora,Demanda Total (veh/h),1710.0,1530.0,-180.0,-10.53,4.47,CALIBRADO,Demanda horaria total
-12:00-13:00,flujo_saturacion_veh_h_verde,Flujo Saturación HCM (veh/h verde),5196.68,8468.23,3271.55,62.95,,Comparado,Suma de flujos saturados por acceso
+12:00-13:00,vehiculos_llegan_en_verde,Llegadas en Verde (veh/min),20.5,15.5,-5.0,-24.39,,Comparado,Total 3 accesos
+12:00-13:00,tiempo_detencion_promedio_seg,Detención Prom. en Rojo (s),10.46,12.71,2.25,21.51,,Comparado,Solo vel < 0.5 m/s en rojo/amarillo (>=1 s)
+12:00-13:00,flujo_veh_min,Flujo Total Descarga (veh/min),21.0,26.5,5.5,26.19,,Comparado,Suma de los 3 accesos mapeados
+12:00-13:00,flujo_veh_hora,Flujo Total Descarga (veh/h),1260.0,1590.0,330.0,26.19,8.74,ACEPTABLE,Suma horaria de los 3 accesos mapeados
+12:00-13:00,demanda_veh_min,Demanda Total (veh/min),28.5,30.0,1.5,5.26,,Comparado,Descarga + retenidos fin de ventana
+12:00-13:00,demanda_veh_hora,Demanda Total (veh/h),1710.0,1800.0,90.0,5.26,2.15,CALIBRADO,Demanda horaria total
+12:00-13:00,flujo_saturacion_veh_h_verde,Flujo Saturación HCM (veh/h verde),5196.68,6184.77,988.09,19.01,,Comparado,Suma de flujos saturados por acceso
 12:00-13:00,tiempo_verde_efectivo_seg,Verde Efectivo HCM Prom. (s/min),11.95,23.17,11.22,93.89,,Comparado,G - 2.0s arranque - 1.5s despeje
-13:00-14:00,vehiculos_totales,Vehículos Activos/Vistos (unid/min),188.0,59.0,-129.0,-68.62,,Comparado,Accesos observados en ventana 60 s
-13:00-14:00,autos,Autos (unid/min),158.0,48.0,-110.0,-69.62,,Comparado,Desglose por tipo vehicular
-13:00-14:00,buses,Buses (unid/min),15.0,5.5,-9.5,-63.33,,Comparado,Desglose por tipo vehicular
-13:00-14:00,camiones,Camiones (unid/min),13.0,5.0,-8.0,-61.54,,Comparado,Desglose por tipo vehicular
-13:00-14:00,motos,Motos (unid/min),2.0,0.5,-1.5,-75.0,,Comparado,Desglose por tipo vehicular
-13:00-14:00,apoquindo_in_flujo_h,Apoquindo In — Flujo (veh/h),1560.0,1200.0,-360.0,-23.08,9.69,ACEPTABLE,Entrada Oriente (3 pistas)
-13:00-14:00,apoquindo_in_demanda_h,Apoquindo In — Demanda (veh/h),1770.0,1440.0,-330.0,-18.64,8.24,ACEPTABLE,Descargados + retenidos en cola
-13:00-14:00,tobalaba_in_flujo_h,Tobalaba In — Flujo (veh/h),570.0,630.0,60.0,10.53,2.45,CALIBRADO,Entrada Sur->Norte (2 pistas Norte)
+13:00-14:00,vehiculos_totales,Vehículos Activos/Vistos (unid/min),188.0,65.0,-123.0,-65.43,,Comparado,Accesos observados en ventana 60 s
+13:00-14:00,autos,Autos (unid/min),158.0,54.0,-104.0,-65.82,,Comparado,Desglose por tipo vehicular
+13:00-14:00,buses,Buses (unid/min),15.0,7.0,-8.0,-53.33,,Comparado,Desglose por tipo vehicular
+13:00-14:00,camiones,Camiones (unid/min),13.0,4.0,-9.0,-69.23,,Comparado,Desglose por tipo vehicular
+13:00-14:00,motos,Motos (unid/min),2.0,0.0,-2.0,-100.0,,Comparado,Desglose por tipo vehicular
+13:00-14:00,apoquindo_in_flujo_h,Apoquindo In — Flujo (veh/h),1560.0,1230.0,-330.0,-21.15,8.84,ACEPTABLE,Entrada Oriente (3 pistas)
+13:00-14:00,apoquindo_in_demanda_h,Apoquindo In — Demanda (veh/h),1770.0,1560.0,-210.0,-11.86,5.15,ACEPTABLE,Descargados + retenidos en cola
+13:00-14:00,tobalaba_in_flujo_h,Tobalaba In — Flujo (veh/h),570.0,750.0,180.0,31.58,7.01,ACEPTABLE,Entrada Sur->Norte (2 pistas Norte)
 13:00-14:00,tobalaba_in_demanda_h,Tobalaba In — Demanda (veh/h),690.0,750.0,60.0,8.7,2.24,CALIBRADO,Descargados + retenidos en cola
-13:00-14:00,nueva_providencia_in_flujo_h,N. Providencia In — Flujo (veh/h),810.0,840.0,30.0,3.7,1.04,CALIBRADO,Entrada SO->NE (3 pistas)
-13:00-14:00,nueva_providencia_in_demanda_h,N. Providencia In — Demanda (veh/h),840.0,990.0,150.0,17.86,4.96,CALIBRADO,Descargados + retenidos en cola
+13:00-14:00,nueva_providencia_in_flujo_h,N. Providencia In — Flujo (veh/h),810.0,1050.0,240.0,29.63,7.87,ACEPTABLE,Entrada SO->NE (3 pistas)
+13:00-14:00,nueva_providencia_in_demanda_h,N. Providencia In — Demanda (veh/h),840.0,1260.0,420.0,50.0,12.96,DESCALIBRADO,Descargados + retenidos en cola
 13:00-14:00,luz_verde_seg,Luz Verde Prom. (s/min),35.02,31.5,-3.52,-10.05,,Comparado,Promedio entre los 3 accesos
 13:00-14:00,luz_amarilla_seg,Luz Amarilla Prom. (s/min),2.5,2.5,0.0,0.0,,Comparado,Transición verde->rojo
 13:00-14:00,luz_roja_seg,Luz Roja + Todo-Rojo Prom. (s/min),22.48,26.0,3.52,15.66,,Comparado,Promedio entre los 3 accesos
-13:00-14:00,vehiculos_llegan_en_verde,Llegadas en Verde (veh/min),63.5,31.5,-32.0,-50.39,,Comparado,Total 3 accesos
-13:00-14:00,tiempo_detencion_promedio_seg,Detención Prom. en Rojo (s),8.17,15.42,7.25,88.74,,Comparado,Solo vel < 0.5 m/s en rojo/amarillo (>=1 s)
-13:00-14:00,flujo_veh_min,Flujo Total Descarga (veh/min),49.0,44.5,-4.5,-9.18,,Comparado,Suma de los 3 accesos mapeados
-13:00-14:00,flujo_veh_hora,Flujo Total Descarga (veh/h),2940.0,2670.0,-270.0,-9.18,5.1,ACEPTABLE,Suma horaria de los 3 accesos mapeados
-13:00-14:00,demanda_veh_min,Demanda Total (veh/min),55.0,53.0,-2.0,-3.64,,Comparado,Descarga + retenidos fin de ventana
-13:00-14:00,demanda_veh_hora,Demanda Total (veh/h),3300.0,3180.0,-120.0,-3.64,2.11,CALIBRADO,Demanda horaria total
-13:00-14:00,flujo_saturacion_veh_h_verde,Flujo Saturación HCM (veh/h verde),11488.48,14122.51,2634.03,22.93,,Comparado,Suma de flujos saturados por acceso
+13:00-14:00,vehiculos_llegan_en_verde,Llegadas en Verde (veh/min),63.5,29.0,-34.5,-54.33,,Comparado,Total 3 accesos
+13:00-14:00,tiempo_detencion_promedio_seg,Detención Prom. en Rojo (s),8.17,12.04,3.87,47.37,,Comparado,Solo vel < 0.5 m/s en rojo/amarillo (>=1 s)
+13:00-14:00,flujo_veh_min,Flujo Total Descarga (veh/min),49.0,50.5,1.5,3.06,,Comparado,Suma de los 3 accesos mapeados
+13:00-14:00,flujo_veh_hora,Flujo Total Descarga (veh/h),2940.0,3030.0,90.0,3.06,1.65,CALIBRADO,Suma horaria de los 3 accesos mapeados
+13:00-14:00,demanda_veh_min,Demanda Total (veh/min),55.0,59.5,4.5,8.18,,Comparado,Descarga + retenidos fin de ventana
+13:00-14:00,demanda_veh_hora,Demanda Total (veh/h),3300.0,3570.0,270.0,8.18,4.61,CALIBRADO,Demanda horaria total
+13:00-14:00,flujo_saturacion_veh_h_verde,Flujo Saturación HCM (veh/h verde),11488.48,15383.89,3895.41,33.91,,Comparado,Suma de flujos saturados por acceso
 13:00-14:00,tiempo_verde_efectivo_seg,Verde Efectivo HCM Prom. (s/min),32.19,29.09,-3.1,-9.63,,Comparado,G - 2.0s arranque - 1.5s despeje
-14:00-15:00,vehiculos_totales,Vehículos Activos/Vistos (unid/min),141.5,38.0,-103.5,-73.14,,Comparado,Accesos observados en ventana 60 s
-14:00-15:00,autos,Autos (unid/min),129.0,31.0,-98.0,-75.97,,Comparado,Desglose por tipo vehicular
+14:00-15:00,vehiculos_totales,Vehículos Activos/Vistos (unid/min),141.5,45.0,-96.5,-68.2,,Comparado,Accesos observados en ventana 60 s
+14:00-15:00,autos,Autos (unid/min),129.0,36.0,-93.0,-72.09,,Comparado,Desglose por tipo vehicular
 14:00-15:00,buses,Buses (unid/min),5.5,5.0,-0.5,-9.09,,Comparado,Desglose por tipo vehicular
-14:00-15:00,camiones,Camiones (unid/min),6.5,1.5,-5.0,-76.92,,Comparado,Desglose por tipo vehicular
+14:00-15:00,camiones,Camiones (unid/min),6.5,3.5,-3.0,-46.15,,Comparado,Desglose por tipo vehicular
 14:00-15:00,motos,Motos (unid/min),0.5,0.5,0.0,0.0,,Comparado,Desglose por tipo vehicular
-14:00-15:00,apoquindo_in_flujo_h,Apoquindo In — Flujo (veh/h),870.0,1140.0,270.0,31.03,8.52,ACEPTABLE,Entrada Oriente (3 pistas)
-14:00-15:00,apoquindo_in_demanda_h,Apoquindo In — Demanda (veh/h),900.0,1200.0,300.0,33.33,9.26,ACEPTABLE,Descargados + retenidos en cola
+14:00-15:00,apoquindo_in_flujo_h,Apoquindo In — Flujo (veh/h),870.0,1230.0,360.0,41.38,11.11,DESCALIBRADO,Entrada Oriente (3 pistas)
+14:00-15:00,apoquindo_in_demanda_h,Apoquindo In — Demanda (veh/h),900.0,1290.0,390.0,43.33,11.79,DESCALIBRADO,Descargados + retenidos en cola
 14:00-15:00,tobalaba_in_flujo_h,Tobalaba In — Flujo (veh/h),570.0,210.0,-360.0,-63.16,18.23,DESCALIBRADO,Entrada Sur->Norte (2 pistas Norte)
-14:00-15:00,tobalaba_in_demanda_h,Tobalaba In — Demanda (veh/h),720.0,480.0,-240.0,-33.33,9.8,ACEPTABLE,Descargados + retenidos en cola
-14:00-15:00,nueva_providencia_in_flujo_h,N. Providencia In — Flujo (veh/h),660.0,420.0,-240.0,-36.36,10.33,DESCALIBRADO,Entrada SO->NE (3 pistas)
-14:00-15:00,nueva_providencia_in_demanda_h,N. Providencia In — Demanda (veh/h),660.0,420.0,-240.0,-36.36,10.33,DESCALIBRADO,Descargados + retenidos en cola
+14:00-15:00,tobalaba_in_demanda_h,Tobalaba In — Demanda (veh/h),720.0,420.0,-300.0,-41.67,12.57,DESCALIBRADO,Descargados + retenidos en cola
+14:00-15:00,nueva_providencia_in_flujo_h,N. Providencia In — Flujo (veh/h),660.0,690.0,30.0,4.55,1.15,CALIBRADO,Entrada SO->NE (3 pistas)
+14:00-15:00,nueva_providencia_in_demanda_h,N. Providencia In — Demanda (veh/h),660.0,780.0,120.0,18.18,4.47,CALIBRADO,Descargados + retenidos en cola
 14:00-15:00,luz_verde_seg,Luz Verde Prom. (s/min),24.68,28.5,3.82,15.48,,Comparado,Promedio entre los 3 accesos
 14:00-15:00,luz_amarilla_seg,Luz Amarilla Prom. (s/min),2.5,2.0,-0.5,-20.0,,Comparado,Transición verde->rojo
 14:00-15:00,luz_roja_seg,Luz Roja + Todo-Rojo Prom. (s/min),32.83,29.5,-3.33,-10.14,,Comparado,Promedio entre los 3 accesos
-14:00-15:00,vehiculos_llegan_en_verde,Llegadas en Verde (veh/min),40.5,17.5,-23.0,-56.79,,Comparado,Total 3 accesos
-14:00-15:00,tiempo_detencion_promedio_seg,Detención Prom. en Rojo (s),15.66,12.39,-3.27,-20.88,,Comparado,Solo vel < 0.5 m/s en rojo/amarillo (>=1 s)
-14:00-15:00,flujo_veh_min,Flujo Total Descarga (veh/min),35.0,29.5,-5.5,-15.71,,Comparado,Suma de los 3 accesos mapeados
-14:00-15:00,flujo_veh_hora,Flujo Total Descarga (veh/h),2100.0,1770.0,-330.0,-15.71,7.5,ACEPTABLE,Suma horaria de los 3 accesos mapeados
-14:00-15:00,demanda_veh_min,Demanda Total (veh/min),38.0,35.0,-3.0,-7.89,,Comparado,Descarga + retenidos fin de ventana
-14:00-15:00,demanda_veh_hora,Demanda Total (veh/h),2280.0,2100.0,-180.0,-7.89,3.85,CALIBRADO,Demanda horaria total
-14:00-15:00,flujo_saturacion_veh_h_verde,Flujo Saturación HCM (veh/h verde),10691.44,8100.95,-2590.49,-24.23,,Comparado,Suma de flujos saturados por acceso
+14:00-15:00,vehiculos_llegan_en_verde,Llegadas en Verde (veh/min),40.5,20.5,-20.0,-49.38,,Comparado,Total 3 accesos
+14:00-15:00,tiempo_detencion_promedio_seg,Detención Prom. en Rojo (s),15.66,12.28,-3.38,-21.58,,Comparado,Solo vel < 0.5 m/s en rojo/amarillo (>=1 s)
+14:00-15:00,flujo_veh_min,Flujo Total Descarga (veh/min),35.0,35.5,0.5,1.43,,Comparado,Suma de los 3 accesos mapeados
+14:00-15:00,flujo_veh_hora,Flujo Total Descarga (veh/h),2100.0,2130.0,30.0,1.43,0.65,CALIBRADO,Suma horaria de los 3 accesos mapeados
+14:00-15:00,demanda_veh_min,Demanda Total (veh/min),38.0,41.5,3.5,9.21,,Comparado,Descarga + retenidos fin de ventana
+14:00-15:00,demanda_veh_hora,Demanda Total (veh/h),2280.0,2490.0,210.0,9.21,4.3,CALIBRADO,Demanda horaria total
+14:00-15:00,flujo_saturacion_veh_h_verde,Flujo Saturación HCM (veh/h verde),10691.44,14253.61,3562.17,33.32,,Comparado,Suma de flujos saturados por acceso
 14:00-15:00,tiempo_verde_efectivo_seg,Verde Efectivo HCM Prom. (s/min),21.18,25.84,4.66,22.0,,Comparado,G - 2.0s arranque - 1.5s despeje
-15:00-16:00,vehiculos_totales,Vehículos Activos/Vistos (unid/min),174.0,46.0,-128.0,-73.56,,Comparado,Accesos observados en ventana 60 s
-15:00-16:00,autos,Autos (unid/min),145.0,41.5,-103.5,-71.38,,Comparado,Desglose por tipo vehicular
-15:00-16:00,buses,Buses (unid/min),16.0,2.0,-14.0,-87.5,,Comparado,Desglose por tipo vehicular
-15:00-16:00,camiones,Camiones (unid/min),12.5,2.0,-10.5,-84.0,,Comparado,Desglose por tipo vehicular
-15:00-16:00,motos,Motos (unid/min),0.5,0.5,0.0,0.0,,Comparado,Desglose por tipo vehicular
-15:00-16:00,apoquindo_in_flujo_h,Apoquindo In — Flujo (veh/h),1920.0,1170.0,-750.0,-39.06,19.08,DESCALIBRADO,Entrada Oriente (3 pistas)
-15:00-16:00,apoquindo_in_demanda_h,Apoquindo In — Demanda (veh/h),1950.0,1500.0,-450.0,-23.08,10.83,DESCALIBRADO,Descargados + retenidos en cola
-15:00-16:00,tobalaba_in_flujo_h,Tobalaba In — Flujo (veh/h),30.0,300.0,270.0,900.0,21.02,DESCALIBRADO,Entrada Sur->Norte (2 pistas Norte)
-15:00-16:00,tobalaba_in_demanda_h,Tobalaba In — Demanda (veh/h),60.0,300.0,240.0,400.0,17.89,DESCALIBRADO,Descargados + retenidos en cola
-15:00-16:00,nueva_providencia_in_flujo_h,N. Providencia In — Flujo (veh/h),720.0,660.0,-60.0,-8.33,2.28,CALIBRADO,Entrada SO->NE (3 pistas)
-15:00-16:00,nueva_providencia_in_demanda_h,N. Providencia In — Demanda (veh/h),840.0,750.0,-90.0,-10.71,3.19,CALIBRADO,Descargados + retenidos en cola
+15:00-16:00,vehiculos_totales,Vehículos Activos/Vistos (unid/min),174.0,52.0,-122.0,-70.11,,Comparado,Accesos observados en ventana 60 s
+15:00-16:00,autos,Autos (unid/min),145.0,42.5,-102.5,-70.69,,Comparado,Desglose por tipo vehicular
+15:00-16:00,buses,Buses (unid/min),16.0,6.5,-9.5,-59.38,,Comparado,Desglose por tipo vehicular
+15:00-16:00,camiones,Camiones (unid/min),12.5,3.0,-9.5,-76.0,,Comparado,Desglose por tipo vehicular
+15:00-16:00,motos,Motos (unid/min),0.5,0.0,-0.5,-100.0,,Comparado,Desglose por tipo vehicular
+15:00-16:00,apoquindo_in_flujo_h,Apoquindo In — Flujo (veh/h),1920.0,1410.0,-510.0,-26.56,12.5,DESCALIBRADO,Entrada Oriente (3 pistas)
+15:00-16:00,apoquindo_in_demanda_h,Apoquindo In — Demanda (veh/h),1950.0,1890.0,-60.0,-3.08,1.37,CALIBRADO,Descargados + retenidos en cola
+15:00-16:00,tobalaba_in_flujo_h,Tobalaba In — Flujo (veh/h),30.0,240.0,210.0,700.0,18.07,DESCALIBRADO,Entrada Sur->Norte (2 pistas Norte)
+15:00-16:00,tobalaba_in_demanda_h,Tobalaba In — Demanda (veh/h),60.0,240.0,180.0,300.0,14.7,DESCALIBRADO,Descargados + retenidos en cola
+15:00-16:00,nueva_providencia_in_flujo_h,N. Providencia In — Flujo (veh/h),720.0,540.0,-180.0,-25.0,7.17,ACEPTABLE,Entrada SO->NE (3 pistas)
+15:00-16:00,nueva_providencia_in_demanda_h,N. Providencia In — Demanda (veh/h),840.0,720.0,-120.0,-14.29,4.3,CALIBRADO,Descargados + retenidos en cola
 15:00-16:00,luz_verde_seg,Luz Verde Prom. (s/min),43.08,28.5,-14.58,-33.84,,Comparado,Promedio entre los 3 accesos
 15:00-16:00,luz_amarilla_seg,Luz Amarilla Prom. (s/min),2.5,2.5,0.0,0.0,,Comparado,Transición verde->rojo
 15:00-16:00,luz_roja_seg,Luz Roja + Todo-Rojo Prom. (s/min),14.42,29.0,14.58,101.11,,Comparado,Promedio entre los 3 accesos
-15:00-16:00,vehiculos_llegan_en_verde,Llegadas en Verde (veh/min),59.5,19.5,-40.0,-67.23,,Comparado,Total 3 accesos
-15:00-16:00,tiempo_detencion_promedio_seg,Detención Prom. en Rojo (s),7.51,11.7,4.19,55.79,,Comparado,Solo vel < 0.5 m/s en rojo/amarillo (>=1 s)
-15:00-16:00,flujo_veh_min,Flujo Total Descarga (veh/min),44.5,35.5,-9.0,-20.22,,Comparado,Suma de los 3 accesos mapeados
-15:00-16:00,flujo_veh_hora,Flujo Total Descarga (veh/h),2670.0,2130.0,-540.0,-20.22,11.02,DESCALIBRADO,Suma horaria de los 3 accesos mapeados
-15:00-16:00,demanda_veh_min,Demanda Total (veh/min),47.5,42.5,-5.0,-10.53,,Comparado,Descarga + retenidos fin de ventana
-15:00-16:00,demanda_veh_hora,Demanda Total (veh/h),2850.0,2550.0,-300.0,-10.53,5.77,ACEPTABLE,Demanda horaria total
-15:00-16:00,flujo_saturacion_veh_h_verde,Flujo Saturación HCM (veh/h verde),11053.85,11639.55,585.7,5.3,,Comparado,Suma de flujos saturados por acceso
+15:00-16:00,vehiculos_llegan_en_verde,Llegadas en Verde (veh/min),59.5,25.5,-34.0,-57.14,,Comparado,Total 3 accesos
+15:00-16:00,tiempo_detencion_promedio_seg,Detención Prom. en Rojo (s),7.51,11.71,4.2,55.93,,Comparado,Solo vel < 0.5 m/s en rojo/amarillo (>=1 s)
+15:00-16:00,flujo_veh_min,Flujo Total Descarga (veh/min),44.5,36.5,-8.0,-17.98,,Comparado,Suma de los 3 accesos mapeados
+15:00-16:00,flujo_veh_hora,Flujo Total Descarga (veh/h),2670.0,2190.0,-480.0,-17.98,9.74,ACEPTABLE,Suma horaria de los 3 accesos mapeados
+15:00-16:00,demanda_veh_min,Demanda Total (veh/min),47.5,47.5,0.0,0.0,,Comparado,Descarga + retenidos fin de ventana
+15:00-16:00,demanda_veh_hora,Demanda Total (veh/h),2850.0,2850.0,0.0,0.0,0.0,CALIBRADO,Demanda horaria total
+15:00-16:00,flujo_saturacion_veh_h_verde,Flujo Saturación HCM (veh/h verde),11053.85,10895.11,-158.74,-1.44,,Comparado,Suma de flujos saturados por acceso
 15:00-16:00,tiempo_verde_efectivo_seg,Verde Efectivo HCM Prom. (s/min),39.91,25.92,-13.99,-35.05,,Comparado,G - 2.0s arranque - 1.5s despeje
-16:00-17:00,vehiculos_totales,Vehículos Activos/Vistos (unid/min),150.67,49.67,-101.0,-67.03,,Comparado,Accesos observados en ventana 60 s
-16:00-17:00,autos,Autos (unid/min),121.33,41.33,-80.0,-65.94,,Comparado,Desglose por tipo vehicular
+16:00-17:00,vehiculos_totales,Vehículos Activos/Vistos (unid/min),150.67,50.33,-100.34,-66.6,,Comparado,Accesos observados en ventana 60 s
+16:00-17:00,autos,Autos (unid/min),121.33,44.0,-77.33,-63.74,,Comparado,Desglose por tipo vehicular
 16:00-17:00,buses,Buses (unid/min),20.33,4.67,-15.66,-77.03,,Comparado,Desglose por tipo vehicular
-16:00-17:00,camiones,Camiones (unid/min),9.0,3.0,-6.0,-66.67,,Comparado,Desglose por tipo vehicular
+16:00-17:00,camiones,Camiones (unid/min),9.0,1.0,-8.0,-88.89,,Comparado,Desglose por tipo vehicular
 16:00-17:00,motos,Motos (unid/min),0.0,0.67,0.67,,,Comparado,Desglose por tipo vehicular
-16:00-17:00,apoquindo_in_flujo_h,Apoquindo In — Flujo (veh/h),1500.0,1580.0,80.0,5.33,2.04,CALIBRADO,Entrada Oriente (3 pistas)
-16:00-17:00,apoquindo_in_demanda_h,Apoquindo In — Demanda (veh/h),1560.0,1740.0,180.0,11.54,4.43,CALIBRADO,Descargados + retenidos en cola
-16:00-17:00,tobalaba_in_flujo_h,Tobalaba In — Flujo (veh/h),300.0,180.0,-120.0,-40.0,7.75,ACEPTABLE,Entrada Sur->Norte (2 pistas Norte)
-16:00-17:00,tobalaba_in_demanda_h,Tobalaba In — Demanda (veh/h),360.0,220.0,-140.0,-38.89,8.22,ACEPTABLE,Descargados + retenidos en cola
+16:00-17:00,apoquindo_in_flujo_h,Apoquindo In — Flujo (veh/h),1500.0,1620.0,120.0,8.0,3.04,CALIBRADO,Entrada Oriente (3 pistas)
+16:00-17:00,apoquindo_in_demanda_h,Apoquindo In — Demanda (veh/h),1560.0,1640.0,80.0,5.13,2.0,CALIBRADO,Descargados + retenidos en cola
+16:00-17:00,tobalaba_in_flujo_h,Tobalaba In — Flujo (veh/h),300.0,260.0,-40.0,-13.33,2.39,CALIBRADO,Entrada Sur->Norte (2 pistas Norte)
+16:00-17:00,tobalaba_in_demanda_h,Tobalaba In — Demanda (veh/h),360.0,380.0,20.0,5.56,1.04,CALIBRADO,Descargados + retenidos en cola
 16:00-17:00,nueva_providencia_in_flujo_h,N. Providencia In — Flujo (veh/h),580.0,680.0,100.0,17.24,3.98,CALIBRADO,Entrada SO->NE (3 pistas)
 16:00-17:00,nueva_providencia_in_demanda_h,N. Providencia In — Demanda (veh/h),600.0,720.0,120.0,20.0,4.67,CALIBRADO,Descargados + retenidos en cola
 16:00-17:00,luz_verde_seg,Luz Verde Prom. (s/min),32.09,29.89,-2.2,-6.86,,Comparado,Promedio entre los 3 accesos
 16:00-17:00,luz_amarilla_seg,Luz Amarilla Prom. (s/min),1.0,2.33,1.33,133.0,,Comparado,Transición verde->rojo
 16:00-17:00,luz_roja_seg,Luz Roja + Todo-Rojo Prom. (s/min),26.91,27.78,0.87,3.23,,Comparado,Promedio entre los 3 accesos
-16:00-17:00,vehiculos_llegan_en_verde,Llegadas en Verde (veh/min),56.67,25.33,-31.34,-55.3,,Comparado,Total 3 accesos
-16:00-17:00,tiempo_detencion_promedio_seg,Detención Prom. en Rojo (s),11.65,10.91,-0.74,-6.35,,Comparado,Solo vel < 0.5 m/s en rojo/amarillo (>=1 s)
-16:00-17:00,flujo_veh_min,Flujo Total Descarga (veh/min),39.67,40.67,1.0,2.52,,Comparado,Suma de los 3 accesos mapeados
-16:00-17:00,flujo_veh_hora,Flujo Total Descarga (veh/h),2380.0,2440.0,60.0,2.52,1.22,CALIBRADO,Suma horaria de los 3 accesos mapeados
-16:00-17:00,demanda_veh_min,Demanda Total (veh/min),42.0,44.67,2.67,6.36,,Comparado,Descarga + retenidos fin de ventana
-16:00-17:00,demanda_veh_hora,Demanda Total (veh/h),2520.0,2680.0,160.0,6.35,3.14,CALIBRADO,Demanda horaria total
-16:00-17:00,flujo_saturacion_veh_h_verde,Flujo Saturación HCM (veh/h verde),9490.95,11566.16,2075.21,21.87,,Comparado,Suma de flujos saturados por acceso
+16:00-17:00,vehiculos_llegan_en_verde,Llegadas en Verde (veh/min),56.67,22.33,-34.34,-60.6,,Comparado,Total 3 accesos
+16:00-17:00,tiempo_detencion_promedio_seg,Detención Prom. en Rojo (s),11.65,12.36,0.71,6.09,,Comparado,Solo vel < 0.5 m/s en rojo/amarillo (>=1 s)
+16:00-17:00,flujo_veh_min,Flujo Total Descarga (veh/min),39.67,42.67,3.0,7.56,,Comparado,Suma de los 3 accesos mapeados
+16:00-17:00,flujo_veh_hora,Flujo Total Descarga (veh/h),2380.0,2560.0,180.0,7.56,3.62,CALIBRADO,Suma horaria de los 3 accesos mapeados
+16:00-17:00,demanda_veh_min,Demanda Total (veh/min),42.0,45.67,3.67,8.74,,Comparado,Descarga + retenidos fin de ventana
+16:00-17:00,demanda_veh_hora,Demanda Total (veh/h),2520.0,2740.0,220.0,8.73,4.29,CALIBRADO,Demanda horaria total
+16:00-17:00,flujo_saturacion_veh_h_verde,Flujo Saturación HCM (veh/h verde),9490.95,17217.68,7726.73,81.41,,Comparado,Suma de flujos saturados por acceso
 16:00-17:00,tiempo_verde_efectivo_seg,Verde Efectivo HCM Prom. (s/min),29.37,27.0,-2.37,-8.07,,Comparado,G - 2.0s arranque - 1.5s despeje
-17:00-18:00,vehiculos_totales,Vehículos Activos/Vistos (unid/min),208.5,54.5,-154.0,-73.86,,Comparado,Accesos observados en ventana 60 s
-17:00-18:00,autos,Autos (unid/min),192.5,43.5,-149.0,-77.4,,Comparado,Desglose por tipo vehicular
-17:00-18:00,buses,Buses (unid/min),12.5,8.5,-4.0,-32.0,,Comparado,Desglose por tipo vehicular
-17:00-18:00,camiones,Camiones (unid/min),3.5,2.0,-1.5,-42.86,,Comparado,Desglose por tipo vehicular
+17:00-18:00,vehiculos_totales,Vehículos Activos/Vistos (unid/min),208.5,50.0,-158.5,-76.02,,Comparado,Accesos observados en ventana 60 s
+17:00-18:00,autos,Autos (unid/min),192.5,39.5,-153.0,-79.48,,Comparado,Desglose por tipo vehicular
+17:00-18:00,buses,Buses (unid/min),12.5,6.5,-6.0,-48.0,,Comparado,Desglose por tipo vehicular
+17:00-18:00,camiones,Camiones (unid/min),3.5,3.5,0.0,0.0,,Comparado,Desglose por tipo vehicular
 17:00-18:00,motos,Motos (unid/min),0.0,0.5,0.5,,,Comparado,Desglose por tipo vehicular
-17:00-18:00,apoquindo_in_flujo_h,Apoquindo In — Flujo (veh/h),1920.0,1560.0,-360.0,-18.75,8.63,ACEPTABLE,Entrada Oriente (3 pistas)
-17:00-18:00,apoquindo_in_demanda_h,Apoquindo In — Demanda (veh/h),1950.0,2100.0,150.0,7.69,3.33,CALIBRADO,Descargados + retenidos en cola
+17:00-18:00,apoquindo_in_flujo_h,Apoquindo In — Flujo (veh/h),1920.0,1290.0,-630.0,-32.81,15.73,DESCALIBRADO,Entrada Oriente (3 pistas)
+17:00-18:00,apoquindo_in_demanda_h,Apoquindo In — Demanda (veh/h),1950.0,1770.0,-180.0,-9.23,4.17,CALIBRADO,Descargados + retenidos en cola
 17:00-18:00,tobalaba_in_flujo_h,Tobalaba In — Flujo (veh/h),0.0,0.0,0.0,,0.0,CALIBRADO,Entrada Sur->Norte (2 pistas Norte)
 17:00-18:00,tobalaba_in_demanda_h,Tobalaba In — Demanda (veh/h),30.0,0.0,-30.0,-100.0,7.75,ACEPTABLE,Descargados + retenidos en cola
-17:00-18:00,nueva_providencia_in_flujo_h,N. Providencia In — Flujo (veh/h),810.0,570.0,-240.0,-29.63,9.14,ACEPTABLE,Entrada SO->NE (3 pistas)
-17:00-18:00,nueva_providencia_in_demanda_h,N. Providencia In — Demanda (veh/h),840.0,900.0,60.0,7.14,2.03,CALIBRADO,Descargados + retenidos en cola
+17:00-18:00,nueva_providencia_in_flujo_h,N. Providencia In — Flujo (veh/h),810.0,690.0,-120.0,-14.81,4.38,CALIBRADO,Entrada SO->NE (3 pistas)
+17:00-18:00,nueva_providencia_in_demanda_h,N. Providencia In — Demanda (veh/h),840.0,810.0,-30.0,-3.57,1.04,CALIBRADO,Descargados + retenidos en cola
 17:00-18:00,luz_verde_seg,Luz Verde Prom. (s/min),30.1,27.34,-2.76,-9.17,,Comparado,Promedio entre los 3 accesos
 17:00-18:00,luz_amarilla_seg,Luz Amarilla Prom. (s/min),2.0,3.0,1.0,50.0,,Comparado,Transición verde->rojo
 17:00-18:00,luz_roja_seg,Luz Roja + Todo-Rojo Prom. (s/min),27.91,29.66,1.75,6.27,,Comparado,Promedio entre los 3 accesos
-17:00-18:00,vehiculos_llegan_en_verde,Llegadas en Verde (veh/min),61.0,25.5,-35.5,-58.2,,Comparado,Total 3 accesos
-17:00-18:00,tiempo_detencion_promedio_seg,Detención Prom. en Rojo (s),17.03,13.18,-3.85,-22.61,,Comparado,Solo vel < 0.5 m/s en rojo/amarillo (>=1 s)
-17:00-18:00,flujo_veh_min,Flujo Total Descarga (veh/min),45.5,35.5,-10.0,-21.98,,Comparado,Suma de los 3 accesos mapeados
-17:00-18:00,flujo_veh_hora,Flujo Total Descarga (veh/h),2730.0,2130.0,-600.0,-21.98,12.17,DESCALIBRADO,Suma horaria de los 3 accesos mapeados
-17:00-18:00,demanda_veh_min,Demanda Total (veh/min),47.0,50.0,3.0,6.38,,Comparado,Descarga + retenidos fin de ventana
-17:00-18:00,demanda_veh_hora,Demanda Total (veh/h),2820.0,3000.0,180.0,6.38,3.34,CALIBRADO,Demanda horaria total
-17:00-18:00,flujo_saturacion_veh_h_verde,Flujo Saturación HCM (veh/h verde),9224.51,11008.24,1783.73,19.34,,Comparado,Suma de flujos saturados por acceso
+17:00-18:00,vehiculos_llegan_en_verde,Llegadas en Verde (veh/min),61.0,22.5,-38.5,-63.11,,Comparado,Total 3 accesos
+17:00-18:00,tiempo_detencion_promedio_seg,Detención Prom. en Rojo (s),17.03,13.26,-3.77,-22.14,,Comparado,Solo vel < 0.5 m/s en rojo/amarillo (>=1 s)
+17:00-18:00,flujo_veh_min,Flujo Total Descarga (veh/min),45.5,33.0,-12.5,-27.47,,Comparado,Suma de los 3 accesos mapeados
+17:00-18:00,flujo_veh_hora,Flujo Total Descarga (veh/h),2730.0,1980.0,-750.0,-27.47,15.45,DESCALIBRADO,Suma horaria de los 3 accesos mapeados
+17:00-18:00,demanda_veh_min,Demanda Total (veh/min),47.0,43.0,-4.0,-8.51,,Comparado,Descarga + retenidos fin de ventana
+17:00-18:00,demanda_veh_hora,Demanda Total (veh/h),2820.0,2580.0,-240.0,-8.51,4.62,CALIBRADO,Demanda horaria total
+17:00-18:00,flujo_saturacion_veh_h_verde,Flujo Saturación HCM (veh/h verde),9224.51,11761.81,2537.3,27.51,,Comparado,Suma de flujos saturados por acceso
 17:00-18:00,tiempo_verde_efectivo_seg,Verde Efectivo HCM Prom. (s/min),26.75,24.5,-2.25,-8.41,,Comparado,G - 2.0s arranque - 1.5s despeje
-18:00-19:00,vehiculos_totales,Vehículos Activos/Vistos (unid/min),181.17,22.83,-158.34,-87.4,,Comparado,Accesos observados en ventana 60 s
-18:00-19:00,autos,Autos (unid/min),146.83,18.33,-128.5,-87.52,,Comparado,Desglose por tipo vehicular
-18:00-19:00,buses,Buses (unid/min),29.83,3.5,-26.33,-88.27,,Comparado,Desglose por tipo vehicular
-18:00-19:00,camiones,Camiones (unid/min),4.5,0.67,-3.83,-85.11,,Comparado,Desglose por tipo vehicular
-18:00-19:00,motos,Motos (unid/min),0.0,0.33,0.33,,,Comparado,Desglose por tipo vehicular
-18:00-19:00,apoquindo_in_flujo_h,Apoquindo In — Flujo (veh/h),250.0,550.0,300.0,120.0,15.0,DESCALIBRADO,Entrada Oriente (3 pistas)
-18:00-19:00,apoquindo_in_demanda_h,Apoquindo In — Demanda (veh/h),270.0,620.0,350.0,129.63,16.59,DESCALIBRADO,Descargados + retenidos en cola
-18:00-19:00,tobalaba_in_flujo_h,Tobalaba In — Flujo (veh/h),170.0,110.0,-60.0,-35.29,5.07,ACEPTABLE,Entrada Sur->Norte (2 pistas Norte)
-18:00-19:00,tobalaba_in_demanda_h,Tobalaba In — Demanda (veh/h),210.0,160.0,-50.0,-23.81,3.68,CALIBRADO,Descargados + retenidos en cola
-18:00-19:00,nueva_providencia_in_flujo_h,N. Providencia In — Flujo (veh/h),370.0,440.0,70.0,18.92,3.48,CALIBRADO,Entrada SO->NE (3 pistas)
-18:00-19:00,nueva_providencia_in_demanda_h,N. Providencia In — Demanda (veh/h),400.0,480.0,80.0,20.0,3.81,CALIBRADO,Descargados + retenidos en cola
+18:00-19:00,vehiculos_totales,Vehículos Activos/Vistos (unid/min),181.17,22.67,-158.5,-87.49,,Comparado,Accesos observados en ventana 60 s
+18:00-19:00,autos,Autos (unid/min),146.83,19.5,-127.33,-86.72,,Comparado,Desglose por tipo vehicular
+18:00-19:00,buses,Buses (unid/min),29.83,2.33,-27.5,-92.19,,Comparado,Desglose por tipo vehicular
+18:00-19:00,camiones,Camiones (unid/min),4.5,0.83,-3.67,-81.56,,Comparado,Desglose por tipo vehicular
+18:00-19:00,motos,Motos (unid/min),0.0,0.0,0.0,,,Comparado,Desglose por tipo vehicular
+18:00-19:00,apoquindo_in_flujo_h,Apoquindo In — Flujo (veh/h),250.0,460.0,210.0,84.0,11.15,DESCALIBRADO,Entrada Oriente (3 pistas)
+18:00-19:00,apoquindo_in_demanda_h,Apoquindo In — Demanda (veh/h),270.0,460.0,190.0,70.37,9.95,ACEPTABLE,Descargados + retenidos en cola
+18:00-19:00,tobalaba_in_flujo_h,Tobalaba In — Flujo (veh/h),170.0,130.0,-40.0,-23.53,3.27,CALIBRADO,Entrada Sur->Norte (2 pistas Norte)
+18:00-19:00,tobalaba_in_demanda_h,Tobalaba In — Demanda (veh/h),210.0,170.0,-40.0,-19.05,2.9,CALIBRADO,Descargados + retenidos en cola
+18:00-19:00,nueva_providencia_in_flujo_h,N. Providencia In — Flujo (veh/h),370.0,530.0,160.0,43.24,7.54,ACEPTABLE,Entrada SO->NE (3 pistas)
+18:00-19:00,nueva_providencia_in_demanda_h,N. Providencia In — Demanda (veh/h),400.0,600.0,200.0,50.0,8.94,ACEPTABLE,Descargados + retenidos en cola
 18:00-19:00,luz_verde_seg,Luz Verde Prom. (s/min),41.84,29.61,-12.23,-29.23,,Comparado,Promedio entre los 3 accesos
 18:00-19:00,luz_amarilla_seg,Luz Amarilla Prom. (s/min),2.0,2.33,0.33,16.5,,Comparado,Transición verde->rojo
 18:00-19:00,luz_roja_seg,Luz Roja + Todo-Rojo Prom. (s/min),16.15,28.05,11.9,73.68,,Comparado,Promedio entre los 3 accesos
-18:00-19:00,vehiculos_llegan_en_verde,Llegadas en Verde (veh/min),17.67,9.0,-8.67,-49.07,,Comparado,Total 3 accesos
-18:00-19:00,tiempo_detencion_promedio_seg,Detención Prom. en Rojo (s),5.35,14.31,8.96,167.48,,Comparado,Solo vel < 0.5 m/s en rojo/amarillo (>=1 s)
-18:00-19:00,flujo_veh_min,Flujo Total Descarga (veh/min),13.17,18.33,5.16,39.18,,Comparado,Suma de los 3 accesos mapeados
-18:00-19:00,flujo_veh_hora,Flujo Total Descarga (veh/h),790.0,1100.0,310.0,39.24,10.08,DESCALIBRADO,Suma horaria de los 3 accesos mapeados
-18:00-19:00,demanda_veh_min,Demanda Total (veh/min),14.67,21.0,6.33,43.15,,Comparado,Descarga + retenidos fin de ventana
-18:00-19:00,demanda_veh_hora,Demanda Total (veh/h),880.0,1260.0,380.0,43.18,11.62,DESCALIBRADO,Demanda horaria total
-18:00-19:00,flujo_saturacion_veh_h_verde,Flujo Saturación HCM (veh/h verde),7988.13,9841.79,1853.66,23.21,,Comparado,Suma de flujos saturados por acceso
+18:00-19:00,vehiculos_llegan_en_verde,Llegadas en Verde (veh/min),17.67,10.33,-7.34,-41.54,,Comparado,Total 3 accesos
+18:00-19:00,tiempo_detencion_promedio_seg,Detención Prom. en Rojo (s),5.35,13.97,8.62,161.12,,Comparado,Solo vel < 0.5 m/s en rojo/amarillo (>=1 s)
+18:00-19:00,flujo_veh_min,Flujo Total Descarga (veh/min),13.17,18.67,5.5,41.76,,Comparado,Suma de los 3 accesos mapeados
+18:00-19:00,flujo_veh_hora,Flujo Total Descarga (veh/h),790.0,1120.0,330.0,41.77,10.68,DESCALIBRADO,Suma horaria de los 3 accesos mapeados
+18:00-19:00,demanda_veh_min,Demanda Total (veh/min),14.67,20.5,5.83,39.74,,Comparado,Descarga + retenidos fin de ventana
+18:00-19:00,demanda_veh_hora,Demanda Total (veh/h),880.0,1230.0,350.0,39.77,10.78,DESCALIBRADO,Demanda horaria total
+18:00-19:00,flujo_saturacion_veh_h_verde,Flujo Saturación HCM (veh/h verde),7988.13,8422.25,434.12,5.43,,Comparado,Suma de flujos saturados por acceso
 18:00-19:00,tiempo_verde_efectivo_seg,Verde Efectivo HCM Prom. (s/min),39.57,26.95,-12.62,-31.89,,Comparado,G - 2.0s arranque - 1.5s despeje
-19:00-20:00,vehiculos_totales,Vehículos Activos/Vistos (unid/min),209.0,22.0,-187.0,-89.47,,Comparado,Accesos observados en ventana 60 s
-19:00-20:00,autos,Autos (unid/min),176.5,19.0,-157.5,-89.24,,Comparado,Desglose por tipo vehicular
-19:00-20:00,buses,Buses (unid/min),25.0,1.0,-24.0,-96.0,,Comparado,Desglose por tipo vehicular
+19:00-20:00,vehiculos_totales,Vehículos Activos/Vistos (unid/min),209.0,17.5,-191.5,-91.63,,Comparado,Accesos observados en ventana 60 s
+19:00-20:00,autos,Autos (unid/min),176.5,13.5,-163.0,-92.35,,Comparado,Desglose por tipo vehicular
+19:00-20:00,buses,Buses (unid/min),25.0,3.0,-22.0,-88.0,,Comparado,Desglose por tipo vehicular
 19:00-20:00,camiones,Camiones (unid/min),7.5,1.0,-6.5,-86.67,,Comparado,Desglose por tipo vehicular
-19:00-20:00,motos,Motos (unid/min),0.0,1.0,1.0,,,Comparado,Desglose por tipo vehicular
-19:00-20:00,apoquindo_in_flujo_h,Apoquindo In — Flujo (veh/h),120.0,120.0,0.0,0.0,0.0,CALIBRADO,Entrada Oriente (3 pistas)
-19:00-20:00,apoquindo_in_demanda_h,Apoquindo In — Demanda (veh/h),150.0,120.0,-30.0,-20.0,2.58,CALIBRADO,Descargados + retenidos en cola
-19:00-20:00,tobalaba_in_flujo_h,Tobalaba In — Flujo (veh/h),330.0,330.0,0.0,0.0,0.0,CALIBRADO,Entrada Sur->Norte (2 pistas Norte)
-19:00-20:00,tobalaba_in_demanda_h,Tobalaba In — Demanda (veh/h),390.0,660.0,270.0,69.23,11.78,DESCALIBRADO,Descargados + retenidos en cola
-19:00-20:00,nueva_providencia_in_flujo_h,N. Providencia In — Flujo (veh/h),360.0,390.0,30.0,8.33,1.55,CALIBRADO,Entrada SO->NE (3 pistas)
-19:00-20:00,nueva_providencia_in_demanda_h,N. Providencia In — Demanda (veh/h),390.0,420.0,30.0,7.69,1.49,CALIBRADO,Descargados + retenidos en cola
+19:00-20:00,motos,Motos (unid/min),0.0,0.0,0.0,,,Comparado,Desglose por tipo vehicular
+19:00-20:00,apoquindo_in_flujo_h,Apoquindo In — Flujo (veh/h),120.0,210.0,90.0,75.0,7.01,ACEPTABLE,Entrada Oriente (3 pistas)
+19:00-20:00,apoquindo_in_demanda_h,Apoquindo In — Demanda (veh/h),150.0,240.0,90.0,60.0,6.45,ACEPTABLE,Descargados + retenidos en cola
+19:00-20:00,tobalaba_in_flujo_h,Tobalaba In — Flujo (veh/h),330.0,240.0,-90.0,-27.27,5.33,ACEPTABLE,Entrada Sur->Norte (2 pistas Norte)
+19:00-20:00,tobalaba_in_demanda_h,Tobalaba In — Demanda (veh/h),390.0,510.0,120.0,30.77,5.66,ACEPTABLE,Descargados + retenidos en cola
+19:00-20:00,nueva_providencia_in_flujo_h,N. Providencia In — Flujo (veh/h),360.0,270.0,-90.0,-25.0,5.07,ACEPTABLE,Entrada SO->NE (3 pistas)
+19:00-20:00,nueva_providencia_in_demanda_h,N. Providencia In — Demanda (veh/h),390.0,270.0,-120.0,-30.77,6.61,ACEPTABLE,Descargados + retenidos en cola
 19:00-20:00,luz_verde_seg,Luz Verde Prom. (s/min),44.81,30.5,-14.31,-31.93,,Comparado,Promedio entre los 3 accesos
 19:00-20:00,luz_amarilla_seg,Luz Amarilla Prom. (s/min),2.5,2.0,-0.5,-20.0,,Comparado,Transición verde->rojo
 19:00-20:00,luz_roja_seg,Luz Roja + Todo-Rojo Prom. (s/min),12.68,27.5,14.82,116.88,,Comparado,Promedio entre los 3 accesos
 19:00-20:00,vehiculos_llegan_en_verde,Llegadas en Verde (veh/min),18.0,6.0,-12.0,-66.67,,Comparado,Total 3 accesos
-19:00-20:00,tiempo_detencion_promedio_seg,Detención Prom. en Rojo (s),6.49,16.12,9.63,148.38,,Comparado,Solo vel < 0.5 m/s en rojo/amarillo (>=1 s)
-19:00-20:00,flujo_veh_min,Flujo Total Descarga (veh/min),13.5,14.0,0.5,3.7,,Comparado,Suma de los 3 accesos mapeados
-19:00-20:00,flujo_veh_hora,Flujo Total Descarga (veh/h),810.0,840.0,30.0,3.7,1.04,CALIBRADO,Suma horaria de los 3 accesos mapeados
-19:00-20:00,demanda_veh_min,Demanda Total (veh/min),15.5,20.0,4.5,29.03,,Comparado,Descarga + retenidos fin de ventana
-19:00-20:00,demanda_veh_hora,Demanda Total (veh/h),930.0,1200.0,270.0,29.03,8.27,ACEPTABLE,Demanda horaria total
-19:00-20:00,flujo_saturacion_veh_h_verde,Flujo Saturación HCM (veh/h verde),5719.47,6781.99,1062.52,18.58,,Comparado,Suma de flujos saturados por acceso
+19:00-20:00,tiempo_detencion_promedio_seg,Detención Prom. en Rojo (s),6.49,11.34,4.85,74.73,,Comparado,Solo vel < 0.5 m/s en rojo/amarillo (>=1 s)
+19:00-20:00,flujo_veh_min,Flujo Total Descarga (veh/min),13.5,12.0,-1.5,-11.11,,Comparado,Suma de los 3 accesos mapeados
+19:00-20:00,flujo_veh_hora,Flujo Total Descarga (veh/h),810.0,720.0,-90.0,-11.11,3.25,CALIBRADO,Suma horaria de los 3 accesos mapeados
+19:00-20:00,demanda_veh_min,Demanda Total (veh/min),15.5,17.0,1.5,9.68,,Comparado,Descarga + retenidos fin de ventana
+19:00-20:00,demanda_veh_hora,Demanda Total (veh/h),930.0,1020.0,90.0,9.68,2.88,CALIBRADO,Demanda horaria total
+19:00-20:00,flujo_saturacion_veh_h_verde,Flujo Saturación HCM (veh/h verde),5719.47,6887.47,1168.0,20.42,,Comparado,Suma de flujos saturados por acceso
 19:00-20:00,tiempo_verde_efectivo_seg,Verde Efectivo HCM Prom. (s/min),41.64,27.83,-13.81,-33.17,,Comparado,G - 2.0s arranque - 1.5s despeje
-20:00-21:00,vehiculos_totales,Vehículos Activos/Vistos (unid/min),138.0,23.5,-114.5,-82.97,,Comparado,Accesos observados en ventana 60 s
-20:00-21:00,autos,Autos (unid/min),121.5,18.0,-103.5,-85.19,,Comparado,Desglose por tipo vehicular
-20:00-21:00,buses,Buses (unid/min),13.5,3.5,-10.0,-74.07,,Comparado,Desglose por tipo vehicular
-20:00-21:00,camiones,Camiones (unid/min),3.0,1.0,-2.0,-66.67,,Comparado,Desglose por tipo vehicular
-20:00-21:00,motos,Motos (unid/min),0.0,1.0,1.0,,,Comparado,Desglose por tipo vehicular
-20:00-21:00,apoquindo_in_flujo_h,Apoquindo In — Flujo (veh/h),150.0,270.0,120.0,80.0,8.28,ACEPTABLE,Entrada Oriente (3 pistas)
-20:00-21:00,apoquindo_in_demanda_h,Apoquindo In — Demanda (veh/h),210.0,330.0,120.0,57.14,7.3,ACEPTABLE,Descargados + retenidos en cola
-20:00-21:00,tobalaba_in_flujo_h,Tobalaba In — Flujo (veh/h),300.0,330.0,30.0,10.0,1.69,CALIBRADO,Entrada Sur->Norte (2 pistas Norte)
-20:00-21:00,tobalaba_in_demanda_h,Tobalaba In — Demanda (veh/h),300.0,510.0,210.0,70.0,10.43,DESCALIBRADO,Descargados + retenidos en cola
-20:00-21:00,nueva_providencia_in_flujo_h,N. Providencia In — Flujo (veh/h),390.0,360.0,-30.0,-7.69,1.55,CALIBRADO,Entrada SO->NE (3 pistas)
+20:00-21:00,vehiculos_totales,Vehículos Activos/Vistos (unid/min),138.0,17.5,-120.5,-87.32,,Comparado,Accesos observados en ventana 60 s
+20:00-21:00,autos,Autos (unid/min),121.5,15.5,-106.0,-87.24,,Comparado,Desglose por tipo vehicular
+20:00-21:00,buses,Buses (unid/min),13.5,1.5,-12.0,-88.89,,Comparado,Desglose por tipo vehicular
+20:00-21:00,camiones,Camiones (unid/min),3.0,0.0,-3.0,-100.0,,Comparado,Desglose por tipo vehicular
+20:00-21:00,motos,Motos (unid/min),0.0,0.5,0.5,,,Comparado,Desglose por tipo vehicular
+20:00-21:00,apoquindo_in_flujo_h,Apoquindo In — Flujo (veh/h),150.0,180.0,30.0,20.0,2.34,CALIBRADO,Entrada Oriente (3 pistas)
+20:00-21:00,apoquindo_in_demanda_h,Apoquindo In — Demanda (veh/h),210.0,180.0,-30.0,-14.29,2.15,CALIBRADO,Descargados + retenidos en cola
+20:00-21:00,tobalaba_in_flujo_h,Tobalaba In — Flujo (veh/h),300.0,210.0,-90.0,-30.0,5.64,ACEPTABLE,Entrada Sur->Norte (2 pistas Norte)
+20:00-21:00,tobalaba_in_demanda_h,Tobalaba In — Demanda (veh/h),300.0,330.0,30.0,10.0,1.69,CALIBRADO,Descargados + retenidos en cola
+20:00-21:00,nueva_providencia_in_flujo_h,N. Providencia In — Flujo (veh/h),390.0,420.0,30.0,7.69,1.49,CALIBRADO,Entrada SO->NE (3 pistas)
 20:00-21:00,nueva_providencia_in_demanda_h,N. Providencia In — Demanda (veh/h),420.0,450.0,30.0,7.14,1.44,CALIBRADO,Descargados + retenidos en cola
 20:00-21:00,luz_verde_seg,Luz Verde Prom. (s/min),37.03,26.67,-10.36,-27.98,,Comparado,Promedio entre los 3 accesos
 20:00-21:00,luz_amarilla_seg,Luz Amarilla Prom. (s/min),2.0,3.0,1.0,50.0,,Comparado,Transición verde->rojo
 20:00-21:00,luz_roja_seg,Luz Roja + Todo-Rojo Prom. (s/min),20.97,30.33,9.36,44.64,,Comparado,Promedio entre los 3 accesos
-20:00-21:00,vehiculos_llegan_en_verde,Llegadas en Verde (veh/min),21.0,7.5,-13.5,-64.29,,Comparado,Total 3 accesos
-20:00-21:00,tiempo_detencion_promedio_seg,Detención Prom. en Rojo (s),5.74,16.55,10.81,188.33,,Comparado,Solo vel < 0.5 m/s en rojo/amarillo (>=1 s)
-20:00-21:00,flujo_veh_min,Flujo Total Descarga (veh/min),14.0,16.0,2.0,14.29,,Comparado,Suma de los 3 accesos mapeados
-20:00-21:00,flujo_veh_hora,Flujo Total Descarga (veh/h),840.0,960.0,120.0,14.29,4.0,CALIBRADO,Suma horaria de los 3 accesos mapeados
-20:00-21:00,demanda_veh_min,Demanda Total (veh/min),15.5,21.5,6.0,38.71,,Comparado,Descarga + retenidos fin de ventana
-20:00-21:00,demanda_veh_hora,Demanda Total (veh/h),930.0,1290.0,360.0,38.71,10.81,DESCALIBRADO,Demanda horaria total
-20:00-21:00,flujo_saturacion_veh_h_verde,Flujo Saturación HCM (veh/h verde),2805.69,8879.19,6073.5,216.47,,Comparado,Suma de flujos saturados por acceso
+20:00-21:00,vehiculos_llegan_en_verde,Llegadas en Verde (veh/min),21.0,5.5,-15.5,-73.81,,Comparado,Total 3 accesos
+20:00-21:00,tiempo_detencion_promedio_seg,Detención Prom. en Rojo (s),5.74,15.21,9.47,164.98,,Comparado,Solo vel < 0.5 m/s en rojo/amarillo (>=1 s)
+20:00-21:00,flujo_veh_min,Flujo Total Descarga (veh/min),14.0,13.5,-0.5,-3.57,,Comparado,Suma de los 3 accesos mapeados
+20:00-21:00,flujo_veh_hora,Flujo Total Descarga (veh/h),840.0,810.0,-30.0,-3.57,1.04,CALIBRADO,Suma horaria de los 3 accesos mapeados
+20:00-21:00,demanda_veh_min,Demanda Total (veh/min),15.5,16.0,0.5,3.23,,Comparado,Descarga + retenidos fin de ventana
+20:00-21:00,demanda_veh_hora,Demanda Total (veh/h),930.0,960.0,30.0,3.23,0.98,CALIBRADO,Demanda horaria total
+20:00-21:00,flujo_saturacion_veh_h_verde,Flujo Saturación HCM (veh/h verde),2805.69,12811.76,10006.07,356.63,,Comparado,Suma de flujos saturados por acceso
 20:00-21:00,tiempo_verde_efectivo_seg,Verde Efectivo HCM Prom. (s/min),34.48,23.17,-11.31,-32.8,,Comparado,G - 2.0s arranque - 1.5s despeje
-21:00-22:00,vehiculos_totales,Vehículos Activos/Vistos (unid/min),124.0,24.5,-99.5,-80.24,,Comparado,Accesos observados en ventana 60 s
-21:00-22:00,autos,Autos (unid/min),104.0,19.0,-85.0,-81.73,,Comparado,Desglose por tipo vehicular
-21:00-22:00,buses,Buses (unid/min),18.0,3.5,-14.5,-80.56,,Comparado,Desglose por tipo vehicular
-21:00-22:00,camiones,Camiones (unid/min),1.5,2.0,0.5,33.33,,Comparado,Desglose por tipo vehicular
+21:00-22:00,vehiculos_totales,Vehículos Activos/Vistos (unid/min),124.0,15.5,-108.5,-87.5,,Comparado,Accesos observados en ventana 60 s
+21:00-22:00,autos,Autos (unid/min),104.0,12.5,-91.5,-87.98,,Comparado,Desglose por tipo vehicular
+21:00-22:00,buses,Buses (unid/min),18.0,2.0,-16.0,-88.89,,Comparado,Desglose por tipo vehicular
+21:00-22:00,camiones,Camiones (unid/min),1.5,1.0,-0.5,-33.33,,Comparado,Desglose por tipo vehicular
 21:00-22:00,motos,Motos (unid/min),0.5,0.0,-0.5,-100.0,,Comparado,Desglose por tipo vehicular
-21:00-22:00,apoquindo_in_flujo_h,Apoquindo In — Flujo (veh/h),150.0,210.0,60.0,40.0,4.47,CALIBRADO,Entrada Oriente (3 pistas)
-21:00-22:00,apoquindo_in_demanda_h,Apoquindo In — Demanda (veh/h),180.0,270.0,90.0,50.0,6.0,ACEPTABLE,Descargados + retenidos en cola
+21:00-22:00,apoquindo_in_flujo_h,Apoquindo In — Flujo (veh/h),150.0,150.0,0.0,0.0,0.0,CALIBRADO,Entrada Oriente (3 pistas)
+21:00-22:00,apoquindo_in_demanda_h,Apoquindo In — Demanda (veh/h),180.0,180.0,0.0,0.0,0.0,CALIBRADO,Descargados + retenidos en cola
 21:00-22:00,tobalaba_in_flujo_h,Tobalaba In — Flujo (veh/h),150.0,90.0,-60.0,-40.0,5.48,ACEPTABLE,Entrada Sur->Norte (2 pistas Norte)
-21:00-22:00,tobalaba_in_demanda_h,Tobalaba In — Demanda (veh/h),150.0,150.0,0.0,0.0,0.0,CALIBRADO,Descargados + retenidos en cola
-21:00-22:00,nueva_providencia_in_flujo_h,N. Providencia In — Flujo (veh/h),540.0,690.0,150.0,27.78,6.05,ACEPTABLE,Entrada SO->NE (3 pistas)
-21:00-22:00,nueva_providencia_in_demanda_h,N. Providencia In — Demanda (veh/h),540.0,870.0,330.0,61.11,12.43,DESCALIBRADO,Descargados + retenidos en cola
+21:00-22:00,tobalaba_in_demanda_h,Tobalaba In — Demanda (veh/h),150.0,210.0,60.0,40.0,4.47,CALIBRADO,Descargados + retenidos en cola
+21:00-22:00,nueva_providencia_in_flujo_h,N. Providencia In — Flujo (veh/h),540.0,360.0,-180.0,-33.33,8.49,ACEPTABLE,Entrada SO->NE (3 pistas)
+21:00-22:00,nueva_providencia_in_demanda_h,N. Providencia In — Demanda (veh/h),540.0,450.0,-90.0,-16.67,4.05,CALIBRADO,Descargados + retenidos en cola
 21:00-22:00,luz_verde_seg,Luz Verde Prom. (s/min),43.2,31.16,-12.04,-27.87,,Comparado,Promedio entre los 3 accesos
 21:00-22:00,luz_amarilla_seg,Luz Amarilla Prom. (s/min),1.5,2.5,1.0,66.67,,Comparado,Transición verde->rojo
 21:00-22:00,luz_roja_seg,Luz Roja + Todo-Rojo Prom. (s/min),15.3,26.34,11.04,72.16,,Comparado,Promedio entre los 3 accesos
-21:00-22:00,vehiculos_llegan_en_verde,Llegadas en Verde (veh/min),18.5,8.5,-10.0,-54.05,,Comparado,Total 3 accesos
-21:00-22:00,tiempo_detencion_promedio_seg,Detención Prom. en Rojo (s),3.37,10.24,6.87,203.86,,Comparado,Solo vel < 0.5 m/s en rojo/amarillo (>=1 s)
-21:00-22:00,flujo_veh_min,Flujo Total Descarga (veh/min),14.0,16.5,2.5,17.86,,Comparado,Suma de los 3 accesos mapeados
-21:00-22:00,flujo_veh_hora,Flujo Total Descarga (veh/h),840.0,990.0,150.0,17.86,4.96,CALIBRADO,Suma horaria de los 3 accesos mapeados
-21:00-22:00,demanda_veh_min,Demanda Total (veh/min),14.5,21.5,7.0,48.28,,Comparado,Descarga + retenidos fin de ventana
-21:00-22:00,demanda_veh_hora,Demanda Total (veh/h),870.0,1290.0,420.0,48.28,12.78,DESCALIBRADO,Demanda horaria total
-21:00-22:00,flujo_saturacion_veh_h_verde,Flujo Saturación HCM (veh/h verde),4472.92,8264.37,3791.45,84.76,,Comparado,Suma de flujos saturados por acceso
+21:00-22:00,vehiculos_llegan_en_verde,Llegadas en Verde (veh/min),18.5,6.5,-12.0,-64.86,,Comparado,Total 3 accesos
+21:00-22:00,tiempo_detencion_promedio_seg,Detención Prom. en Rojo (s),3.37,11.25,7.88,233.83,,Comparado,Solo vel < 0.5 m/s en rojo/amarillo (>=1 s)
+21:00-22:00,flujo_veh_min,Flujo Total Descarga (veh/min),14.0,10.0,-4.0,-28.57,,Comparado,Suma de los 3 accesos mapeados
+21:00-22:00,flujo_veh_hora,Flujo Total Descarga (veh/h),840.0,600.0,-240.0,-28.57,8.94,ACEPTABLE,Suma horaria de los 3 accesos mapeados
+21:00-22:00,demanda_veh_min,Demanda Total (veh/min),14.5,14.0,-0.5,-3.45,,Comparado,Descarga + retenidos fin de ventana
+21:00-22:00,demanda_veh_hora,Demanda Total (veh/h),870.0,840.0,-30.0,-3.45,1.03,CALIBRADO,Demanda horaria total
+21:00-22:00,flujo_saturacion_veh_h_verde,Flujo Saturación HCM (veh/h verde),4472.92,17994.88,13521.96,302.31,,Comparado,Suma de flujos saturados por acceso
 21:00-22:00,tiempo_verde_efectivo_seg,Verde Efectivo HCM Prom. (s/min),40.87,28.58,-12.29,-30.07,,Comparado,G - 2.0s arranque - 1.5s despeje
-22:00-23:00,vehiculos_totales,Vehículos Activos/Vistos (unid/min),72.5,13.0,-59.5,-82.07,,Comparado,Accesos observados en ventana 60 s
-22:00-23:00,autos,Autos (unid/min),68.0,9.5,-58.5,-86.03,,Comparado,Desglose por tipo vehicular
-22:00-23:00,buses,Buses (unid/min),3.5,0.5,-3.0,-85.71,,Comparado,Desglose por tipo vehicular
+22:00-23:00,vehiculos_totales,Vehículos Activos/Vistos (unid/min),72.5,19.5,-53.0,-73.1,,Comparado,Accesos observados en ventana 60 s
+22:00-23:00,autos,Autos (unid/min),68.0,16.5,-51.5,-75.74,,Comparado,Desglose por tipo vehicular
+22:00-23:00,buses,Buses (unid/min),3.5,0.0,-3.5,-100.0,,Comparado,Desglose por tipo vehicular
 22:00-23:00,camiones,Camiones (unid/min),1.0,3.0,2.0,200.0,,Comparado,Desglose por tipo vehicular
 22:00-23:00,motos,Motos (unid/min),0.0,0.0,0.0,,,Comparado,Desglose por tipo vehicular
-22:00-23:00,apoquindo_in_flujo_h,Apoquindo In — Flujo (veh/h),30.0,30.0,0.0,0.0,0.0,CALIBRADO,Entrada Oriente (3 pistas)
-22:00-23:00,apoquindo_in_demanda_h,Apoquindo In — Demanda (veh/h),30.0,30.0,0.0,0.0,0.0,CALIBRADO,Descargados + retenidos en cola
-22:00-23:00,tobalaba_in_flujo_h,Tobalaba In — Flujo (veh/h),240.0,180.0,-60.0,-25.0,4.14,CALIBRADO,Entrada Sur->Norte (2 pistas Norte)
-22:00-23:00,tobalaba_in_demanda_h,Tobalaba In — Demanda (veh/h),300.0,270.0,-30.0,-10.0,1.78,CALIBRADO,Descargados + retenidos en cola
-22:00-23:00,nueva_providencia_in_flujo_h,N. Providencia In — Flujo (veh/h),570.0,360.0,-210.0,-36.84,9.74,ACEPTABLE,Entrada SO->NE (3 pistas)
-22:00-23:00,nueva_providencia_in_demanda_h,N. Providencia In — Demanda (veh/h),600.0,480.0,-120.0,-20.0,5.16,ACEPTABLE,Descargados + retenidos en cola
+22:00-23:00,apoquindo_in_flujo_h,Apoquindo In — Flujo (veh/h),30.0,0.0,-30.0,-100.0,7.75,ACEPTABLE,Entrada Oriente (3 pistas)
+22:00-23:00,apoquindo_in_demanda_h,Apoquindo In — Demanda (veh/h),30.0,0.0,-30.0,-100.0,7.75,ACEPTABLE,Descargados + retenidos en cola
+22:00-23:00,tobalaba_in_flujo_h,Tobalaba In — Flujo (veh/h),240.0,360.0,120.0,50.0,6.93,ACEPTABLE,Entrada Sur->Norte (2 pistas Norte)
+22:00-23:00,tobalaba_in_demanda_h,Tobalaba In — Demanda (veh/h),300.0,480.0,180.0,60.0,9.11,ACEPTABLE,Descargados + retenidos en cola
+22:00-23:00,nueva_providencia_in_flujo_h,N. Providencia In — Flujo (veh/h),570.0,540.0,-30.0,-5.26,1.27,CALIBRADO,Entrada SO->NE (3 pistas)
+22:00-23:00,nueva_providencia_in_demanda_h,N. Providencia In — Demanda (veh/h),600.0,570.0,-30.0,-5.0,1.24,CALIBRADO,Descargados + retenidos en cola
 22:00-23:00,luz_verde_seg,Luz Verde Prom. (s/min),46.79,28.84,-17.95,-38.36,,Comparado,Promedio entre los 3 accesos
 22:00-23:00,luz_amarilla_seg,Luz Amarilla Prom. (s/min),1.5,2.0,0.5,33.33,,Comparado,Transición verde->rojo
 22:00-23:00,luz_roja_seg,Luz Roja + Todo-Rojo Prom. (s/min),11.71,29.16,17.45,149.02,,Comparado,Promedio entre los 3 accesos
-22:00-23:00,vehiculos_llegan_en_verde,Llegadas en Verde (veh/min),19.0,7.0,-12.0,-63.16,,Comparado,Total 3 accesos
-22:00-23:00,tiempo_detencion_promedio_seg,Detención Prom. en Rojo (s),1.75,14.0,12.25,700.0,,Comparado,Solo vel < 0.5 m/s en rojo/amarillo (>=1 s)
-22:00-23:00,flujo_veh_min,Flujo Total Descarga (veh/min),14.0,9.5,-4.5,-32.14,,Comparado,Suma de los 3 accesos mapeados
-22:00-23:00,flujo_veh_hora,Flujo Total Descarga (veh/h),840.0,570.0,-270.0,-32.14,10.17,DESCALIBRADO,Suma horaria de los 3 accesos mapeados
-22:00-23:00,demanda_veh_min,Demanda Total (veh/min),15.5,13.0,-2.5,-16.13,,Comparado,Descarga + retenidos fin de ventana
-22:00-23:00,demanda_veh_hora,Demanda Total (veh/h),930.0,780.0,-150.0,-16.13,5.13,ACEPTABLE,Demanda horaria total
-22:00-23:00,flujo_saturacion_veh_h_verde,Flujo Saturación HCM (veh/h verde),5489.55,4408.47,-1081.08,-19.69,,Comparado,Suma de flujos saturados por acceso
+22:00-23:00,vehiculos_llegan_en_verde,Llegadas en Verde (veh/min),19.0,8.0,-11.0,-57.89,,Comparado,Total 3 accesos
+22:00-23:00,tiempo_detencion_promedio_seg,Detención Prom. en Rojo (s),1.75,12.5,10.75,614.29,,Comparado,Solo vel < 0.5 m/s en rojo/amarillo (>=1 s)
+22:00-23:00,flujo_veh_min,Flujo Total Descarga (veh/min),14.0,15.0,1.0,7.14,,Comparado,Suma de los 3 accesos mapeados
+22:00-23:00,flujo_veh_hora,Flujo Total Descarga (veh/h),840.0,900.0,60.0,7.14,2.03,CALIBRADO,Suma horaria de los 3 accesos mapeados
+22:00-23:00,demanda_veh_min,Demanda Total (veh/min),15.5,17.5,2.0,12.9,,Comparado,Descarga + retenidos fin de ventana
+22:00-23:00,demanda_veh_hora,Demanda Total (veh/h),930.0,1050.0,120.0,12.9,3.81,CALIBRADO,Demanda horaria total
+22:00-23:00,flujo_saturacion_veh_h_verde,Flujo Saturación HCM (veh/h verde),5489.55,7666.78,2177.23,39.66,,Comparado,Suma de flujos saturados por acceso
 22:00-23:00,tiempo_verde_efectivo_seg,Verde Efectivo HCM Prom. (s/min),45.04,26.17,-18.87,-41.9,,Comparado,G - 2.0s arranque - 1.5s despeje
-23:00-00:00,vehiculos_totales,Vehículos Activos/Vistos (unid/min),69.0,11.0,-58.0,-84.06,,Comparado,Accesos observados en ventana 60 s
-23:00-00:00,autos,Autos (unid/min),57.0,10.0,-47.0,-82.46,,Comparado,Desglose por tipo vehicular
-23:00-00:00,buses,Buses (unid/min),4.5,0.5,-4.0,-88.89,,Comparado,Desglose por tipo vehicular
-23:00-00:00,camiones,Camiones (unid/min),7.5,0.5,-7.0,-93.33,,Comparado,Desglose por tipo vehicular
+23:00-00:00,vehiculos_totales,Vehículos Activos/Vistos (unid/min),69.0,9.0,-60.0,-86.96,,Comparado,Accesos observados en ventana 60 s
+23:00-00:00,autos,Autos (unid/min),57.0,7.0,-50.0,-87.72,,Comparado,Desglose por tipo vehicular
+23:00-00:00,buses,Buses (unid/min),4.5,2.0,-2.5,-55.56,,Comparado,Desglose por tipo vehicular
+23:00-00:00,camiones,Camiones (unid/min),7.5,0.0,-7.5,-100.0,,Comparado,Desglose por tipo vehicular
 23:00-00:00,motos,Motos (unid/min),0.0,0.0,0.0,,,Comparado,Desglose por tipo vehicular
 23:00-00:00,apoquindo_in_flujo_h,Apoquindo In — Flujo (veh/h),0.0,0.0,0.0,,0.0,CALIBRADO,Entrada Oriente (3 pistas)
 23:00-00:00,apoquindo_in_demanda_h,Apoquindo In — Demanda (veh/h),30.0,0.0,-30.0,-100.0,7.75,ACEPTABLE,Descargados + retenidos en cola
 23:00-00:00,tobalaba_in_flujo_h,Tobalaba In — Flujo (veh/h),270.0,270.0,0.0,0.0,0.0,CALIBRADO,Entrada Sur->Norte (2 pistas Norte)
 23:00-00:00,tobalaba_in_demanda_h,Tobalaba In — Demanda (veh/h),270.0,330.0,60.0,22.22,3.46,CALIBRADO,Descargados + retenidos en cola
-23:00-00:00,nueva_providencia_in_flujo_h,N. Providencia In — Flujo (veh/h),180.0,180.0,0.0,0.0,0.0,CALIBRADO,Entrada SO->NE (3 pistas)
-23:00-00:00,nueva_providencia_in_demanda_h,N. Providencia In — Demanda (veh/h),210.0,270.0,60.0,28.57,3.87,CALIBRADO,Descargados + retenidos en cola
+23:00-00:00,nueva_providencia_in_flujo_h,N. Providencia In — Flujo (veh/h),180.0,90.0,-90.0,-50.0,7.75,ACEPTABLE,Entrada SO->NE (3 pistas)
+23:00-00:00,nueva_providencia_in_demanda_h,N. Providencia In — Demanda (veh/h),210.0,180.0,-30.0,-14.29,2.15,CALIBRADO,Descargados + retenidos en cola
 23:00-00:00,luz_verde_seg,Luz Verde Prom. (s/min),37.47,28.0,-9.47,-25.27,,Comparado,Promedio entre los 3 accesos
 23:00-00:00,luz_amarilla_seg,Luz Amarilla Prom. (s/min),2.5,2.67,0.17,6.8,,Comparado,Transición verde->rojo
 23:00-00:00,luz_roja_seg,Luz Roja + Todo-Rojo Prom. (s/min),20.04,29.33,9.29,46.36,,Comparado,Promedio entre los 3 accesos
 23:00-00:00,vehiculos_llegan_en_verde,Llegadas en Verde (veh/min),10.5,3.0,-7.5,-71.43,,Comparado,Total 3 accesos
-23:00-00:00,tiempo_detencion_promedio_seg,Detención Prom. en Rojo (s),6.12,13.9,7.78,127.12,,Comparado,Solo vel < 0.5 m/s en rojo/amarillo (>=1 s)
-23:00-00:00,flujo_veh_min,Flujo Total Descarga (veh/min),7.5,7.5,0.0,0.0,,Comparado,Suma de los 3 accesos mapeados
-23:00-00:00,flujo_veh_hora,Flujo Total Descarga (veh/h),450.0,450.0,0.0,0.0,0.0,CALIBRADO,Suma horaria de los 3 accesos mapeados
-23:00-00:00,demanda_veh_min,Demanda Total (veh/min),8.5,10.0,1.5,17.65,,Comparado,Descarga + retenidos fin de ventana
-23:00-00:00,demanda_veh_hora,Demanda Total (veh/h),510.0,600.0,90.0,17.65,3.82,CALIBRADO,Demanda horaria total
-23:00-00:00,flujo_saturacion_veh_h_verde,Flujo Saturación HCM (veh/h verde),2713.23,2917.49,204.26,7.53,,Comparado,Suma de flujos saturados por acceso
+23:00-00:00,tiempo_detencion_promedio_seg,Detención Prom. en Rojo (s),6.12,11.67,5.55,90.69,,Comparado,Solo vel < 0.5 m/s en rojo/amarillo (>=1 s)
+23:00-00:00,flujo_veh_min,Flujo Total Descarga (veh/min),7.5,6.0,-1.5,-20.0,,Comparado,Suma de los 3 accesos mapeados
+23:00-00:00,flujo_veh_hora,Flujo Total Descarga (veh/h),450.0,360.0,-90.0,-20.0,4.47,CALIBRADO,Suma horaria de los 3 accesos mapeados
+23:00-00:00,demanda_veh_min,Demanda Total (veh/min),8.5,8.5,0.0,0.0,,Comparado,Descarga + retenidos fin de ventana
+23:00-00:00,demanda_veh_hora,Demanda Total (veh/h),510.0,510.0,0.0,0.0,0.0,CALIBRADO,Demanda horaria total
+23:00-00:00,flujo_saturacion_veh_h_verde,Flujo Saturación HCM (veh/h verde),2713.23,2416.66,-296.57,-10.93,,Comparado,Suma de flujos saturados por acceso
 23:00-00:00,tiempo_verde_efectivo_seg,Verde Efectivo HCM Prom. (s/min),35.22,25.17,-10.05,-28.53,,Comparado,G - 2.0s arranque - 1.5s despeje
-GLOBAL,vehiculos_totales,Vehículos Activos/Vistos (unid/min),170.33,33.27,-137.06,-80.47,,Comparado,Accesos observados en ventana 60 s
-GLOBAL,autos,Autos (unid/min),140.97,27.2,-113.77,-80.71,,Comparado,Desglose por tipo vehicular
-GLOBAL,buses,Buses (unid/min),18.2,3.5,-14.7,-80.77,,Comparado,Desglose por tipo vehicular
-GLOBAL,camiones,Camiones (unid/min),10.07,2.17,-7.9,-78.45,,Comparado,Desglose por tipo vehicular
-GLOBAL,motos,Motos (unid/min),1.1,0.4,-0.7,-63.64,,Comparado,Desglose por tipo vehicular
-GLOBAL,apoquindo_in_flujo_h,Apoquindo In — Flujo (veh/h),714.0,738.0,24.0,3.36,0.89,CALIBRADO,Entrada Oriente (3 pistas)
-GLOBAL,apoquindo_in_demanda_h,Apoquindo In — Demanda (veh/h),780.0,858.0,78.0,10.0,2.73,CALIBRADO,Descargados + retenidos en cola
-GLOBAL,tobalaba_in_flujo_h,Tobalaba In — Flujo (veh/h),254.0,216.0,-38.0,-14.96,2.48,CALIBRADO,Entrada Sur->Norte (2 pistas Norte)
-GLOBAL,tobalaba_in_demanda_h,Tobalaba In — Demanda (veh/h),310.0,312.0,2.0,0.65,0.11,CALIBRADO,Descargados + retenidos en cola
-GLOBAL,nueva_providencia_in_flujo_h,N. Providencia In — Flujo (veh/h),582.0,548.0,-34.0,-5.84,1.43,CALIBRADO,Entrada SO->NE (3 pistas)
-GLOBAL,nueva_providencia_in_demanda_h,N. Providencia In — Demanda (veh/h),622.0,640.0,18.0,2.89,0.72,CALIBRADO,Descargados + retenidos en cola
+GLOBAL,vehiculos_totales,Vehículos Activos/Vistos (unid/min),170.33,33.2,-137.13,-80.51,,Comparado,Accesos observados en ventana 60 s
+GLOBAL,autos,Autos (unid/min),140.97,27.7,-113.27,-80.35,,Comparado,Desglose por tipo vehicular
+GLOBAL,buses,Buses (unid/min),18.2,3.4,-14.8,-81.32,,Comparado,Desglose por tipo vehicular
+GLOBAL,camiones,Camiones (unid/min),10.07,1.93,-8.14,-80.83,,Comparado,Desglose por tipo vehicular
+GLOBAL,motos,Motos (unid/min),1.1,0.17,-0.93,-84.55,,Comparado,Desglose por tipo vehicular
+GLOBAL,apoquindo_in_flujo_h,Apoquindo In — Flujo (veh/h),714.0,706.0,-8.0,-1.12,0.3,CALIBRADO,Entrada Oriente (3 pistas)
+GLOBAL,apoquindo_in_demanda_h,Apoquindo In — Demanda (veh/h),780.0,806.0,26.0,3.33,0.92,CALIBRADO,Descargados + retenidos en cola
+GLOBAL,tobalaba_in_flujo_h,Tobalaba In — Flujo (veh/h),254.0,252.0,-2.0,-0.79,0.13,CALIBRADO,Entrada Sur->Norte (2 pistas Norte)
+GLOBAL,tobalaba_in_demanda_h,Tobalaba In — Demanda (veh/h),310.0,340.0,30.0,9.68,1.66,CALIBRADO,Descargados + retenidos en cola
+GLOBAL,nueva_providencia_in_flujo_h,N. Providencia In — Flujo (veh/h),582.0,576.0,-6.0,-1.03,0.25,CALIBRADO,Entrada SO->NE (3 pistas)
+GLOBAL,nueva_providencia_in_demanda_h,N. Providencia In — Demanda (veh/h),622.0,666.0,44.0,7.07,1.73,CALIBRADO,Descargados + retenidos en cola
 GLOBAL,luz_verde_seg,Luz Verde Prom. (s/min),36.53,29.02,-7.51,-20.56,,Comparado,Promedio entre los 3 accesos
 GLOBAL,luz_amarilla_seg,Luz Amarilla Prom. (s/min),2.03,2.43,0.4,19.7,,Comparado,Transición verde->rojo
 GLOBAL,luz_roja_seg,Luz Roja + Todo-Rojo Prom. (s/min),21.44,28.54,7.1,33.12,,Comparado,Promedio entre los 3 accesos
-GLOBAL,vehiculos_llegan_en_verde,Llegadas en Verde (veh/min),34.7,14.83,-19.87,-57.26,,Comparado,Total 3 accesos
-GLOBAL,tiempo_detencion_promedio_seg,Detención Prom. en Rojo (s),8.02,13.39,5.37,66.96,,Comparado,Solo vel < 0.5 m/s en rojo/amarillo (>=1 s)
-GLOBAL,flujo_veh_min,Flujo Total Descarga (veh/min),25.83,25.03,-0.8,-3.1,,Comparado,Suma de los 3 accesos mapeados
-GLOBAL,flujo_veh_hora,Flujo Total Descarga (veh/h),1550.0,1502.0,-48.0,-3.1,1.23,CALIBRADO,Suma horaria de los 3 accesos mapeados
-GLOBAL,demanda_veh_min,Demanda Total (veh/min),28.53,30.17,1.64,5.75,,Comparado,Descarga + retenidos fin de ventana
-GLOBAL,demanda_veh_hora,Demanda Total (veh/h),1712.0,1810.0,98.0,5.72,2.34,CALIBRADO,Demanda horaria total
-GLOBAL,flujo_saturacion_veh_h_verde,Flujo Saturación HCM (veh/h verde),7754.67,9368.14,1613.47,20.81,,Comparado,Suma de flujos saturados por acceso
+GLOBAL,vehiculos_llegan_en_verde,Llegadas en Verde (veh/min),34.7,14.6,-20.1,-57.93,,Comparado,Total 3 accesos
+GLOBAL,tiempo_detencion_promedio_seg,Detención Prom. en Rojo (s),8.02,12.64,4.62,57.61,,Comparado,Solo vel < 0.5 m/s en rojo/amarillo (>=1 s)
+GLOBAL,flujo_veh_min,Flujo Total Descarga (veh/min),25.83,25.57,-0.26,-1.01,,Comparado,Suma de los 3 accesos mapeados
+GLOBAL,flujo_veh_hora,Flujo Total Descarga (veh/h),1550.0,1534.0,-16.0,-1.03,0.41,CALIBRADO,Suma horaria de los 3 accesos mapeados
+GLOBAL,demanda_veh_min,Demanda Total (veh/min),28.53,30.2,1.67,5.85,,Comparado,Descarga + retenidos fin de ventana
+GLOBAL,demanda_veh_hora,Demanda Total (veh/h),1712.0,1812.0,100.0,5.84,2.38,CALIBRADO,Demanda horaria total
+GLOBAL,flujo_saturacion_veh_h_verde,Flujo Saturación HCM (veh/h verde),7754.67,10950.32,3195.65,41.21,,Comparado,Suma de flujos saturados por acceso
 GLOBAL,tiempo_verde_efectivo_seg,Verde Efectivo HCM Prom. (s/min),33.79,26.23,-7.56,-22.37,,Comparado,G - 2.0s arranque - 1.5s despeje

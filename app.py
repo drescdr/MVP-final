@@ -26,9 +26,11 @@ import io
 import json
 import math
 import mimetypes
+import os
 import sys
 import threading
 import webbrowser
+from collections import OrderedDict
 from http import HTTPStatus
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -66,11 +68,11 @@ PROPUESTAS_DEMO = {
                             "etiqueta": "Av. Apoquindo ↔ Av. Nueva Providencia",
                         },
                         {
-                            "ejes_in": ["Tobalaba_N_in", "Tobalaba_S_in"],
+                            "ejes_in": ["Tobalaba_S_in"],
                             "dur_verde": 16,
                             "dur_amarillo": 3,
                             "dur_todo_rojo": 2,
-                            "etiqueta": "Av. Tobalaba N ↔ S",
+                            "etiqueta": "Av. Tobalaba (Sur → Norte)",
                         },
                     ],
                 }
@@ -105,11 +107,11 @@ PROPUESTAS_DEMO = {
                             "etiqueta": "Av. Apoquindo ↔ Av. Nueva Providencia",
                         },
                         {
-                            "ejes_in": ["Tobalaba_N_in", "Tobalaba_S_in"],
+                            "ejes_in": ["Tobalaba_S_in"],
                             "dur_verde": 10,
                             "dur_amarillo": 3,
                             "dur_todo_rojo": 2,
-                            "etiqueta": "Av. Tobalaba N ↔ S",
+                            "etiqueta": "Av. Tobalaba (Sur → Norte)",
                         },
                     ],
                 }
@@ -125,7 +127,7 @@ PROPUESTAS_DEMO = {
                 "Tobalaba_S_in": {
                     "Providencia_out": 0.50,
                     "Vitacura_out": 0.40,
-                    "Tobalaba_N_out": 0.10,
+                    "Encomenderos_out": 0.10,
                     "Apoquindo_out": 0.0,
                 }
             }
@@ -748,9 +750,40 @@ class ControladorDual:
         }
 
 
-def crear_handler(ctrl: ControladorDual):
+class GestorSesiones:
+    """Mantiene una instancia independiente de `ControladorDual` por navegador (`X-Session-Id`),
+    para que varios integrantes del grupo o jurados puedan usar la URL pública sin pisarse."""
+
+    def __init__(self, config: dict, seed: int = 42, max_sesiones: int = 24):
+        self.base_config = copy.deepcopy(config)
+        self.seed = int(seed)
+        self.max_sesiones = max_sesiones
+        self.lock = threading.Lock()
+        self.sesiones: OrderedDict[str, ControladorDual] = OrderedDict()
+
+    def obtener(self, sid: str | None) -> ControladorDual:
+        clave = (sid or "default").strip()[:64] or "default"
+        with self.lock:
+            ctrl = self.sesiones.get(clave)
+            if ctrl is not None:
+                self.sesiones.move_to_end(clave)
+                return ctrl
+            ctrl = ControladorDual(config=self.base_config, seed=self.seed)
+            self.sesiones[clave] = ctrl
+            while len(self.sesiones) > self.max_sesiones:
+                self.sesiones.popitem(last=False)
+            return ctrl
+
+
+def crear_handler(gestor: GestorSesiones | ControladorDual):
     class Handler(BaseHTTPRequestHandler):
         protocol_version = "HTTP/1.1"
+
+        def _ctrl(self) -> ControladorDual:
+            if isinstance(gestor, ControladorDual):
+                return gestor
+            sid = self.headers.get("X-Session-Id")
+            return gestor.obtener(sid)
 
         def log_message(self, format, *args):
             pass
@@ -758,7 +791,7 @@ def crear_handler(ctrl: ControladorDual):
         def _cors_headers(self):
             self.send_header("Access-Control-Allow-Origin", "*")
             self.send_header("Access-Control-Allow-Methods", "GET, POST, OPTIONS")
-            self.send_header("Access-Control-Allow-Headers", "Content-Type")
+            self.send_header("Access-Control-Allow-Headers", "Content-Type, X-Session-Id")
 
         def do_OPTIONS(self):
             self.send_response(204)
@@ -833,6 +866,7 @@ def crear_handler(ctrl: ControladorDual):
                 self._send_file(target)
                 return
 
+            ctrl = self._ctrl()
             if path == "/api/config":
                 self._send_json(ctrl.config_publica())
                 return
@@ -870,6 +904,7 @@ def crear_handler(ctrl: ControladorDual):
                 self._send_json({"error": f"JSON inválido: {exc}"}, status=400)
                 return
 
+            ctrl = self._ctrl()
             try:
                 if path == "/api/step":
                     self._send_json(ctrl.step(pasos=body.get("pasos", 1)))
@@ -907,9 +942,13 @@ def crear_handler(ctrl: ControladorDual):
 
 
 def main(argv=None) -> int:
+    env_port = os.environ.get("PORT")
+    default_port = int(env_port) if env_port else 8000
+    default_host = os.environ.get("HOST", "0.0.0.0" if env_port else "127.0.0.1")
+
     ap = argparse.ArgumentParser(description="Gemelo Digital Urbano — App Dual A0 vs. Simulado")
-    ap.add_argument("--host", default="127.0.0.1", help="Host HTTP (default: 127.0.0.1)")
-    ap.add_argument("--port", type=int, default=8000, help="Puerto HTTP (default: 8000)")
+    ap.add_argument("--host", default=default_host, help=f"Host HTTP (default: {default_host})")
+    ap.add_argument("--port", type=int, default=default_port, help=f"Puerto HTTP (default: {default_port})")
     ap.add_argument(
         "--escenario",
         default=str(A0_ESCENARIO_PATH if A0_ESCENARIO_PATH.exists() else FALLBACK_ESCENARIO_PATH),
@@ -922,12 +961,12 @@ def main(argv=None) -> int:
     with open(args.escenario, encoding="utf-8") as fh:
         config = json.load(fh)
 
-    ctrl = ControladorDual(config=config, seed=args.seed)
-    server = ThreadingHTTPServer((args.host, args.port), crear_handler(ctrl))
+    gestor = GestorSesiones(config=config, seed=args.seed)
+    server = ThreadingHTTPServer((args.host, args.port), crear_handler(gestor))
     url = f"http://{args.host}:{args.port}"
     print(f"Gemelo Digital Urbano (MVP Dual A0 vs. Simulado) corriendo en {url}", flush=True)
 
-    if not args.no_browser:
+    if not args.no_browser and not env_port and args.host in ("127.0.0.1", "localhost"):
         threading.Timer(0.6, lambda: webbrowser.open(url)).start()
 
     try:

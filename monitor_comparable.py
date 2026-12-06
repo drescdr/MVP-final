@@ -82,8 +82,8 @@ APPROACH_SIM_MAP: dict[str, str] = {
 }
 
 EXIT_SIM_MAP: dict[str, str] = {
-    "encomenderos_out": "Vitacura_out",
-    "tajamar_out": "Tobalaba_N_out",
+    "encomenderos_out": "Encomenderos_out",
+    "tajamar_out": "Vitacura_out",
     "nueva_providencia_out": "Providencia_out",
     "apoquindo_out": "Apoquindo_out",
     "tobalaba_sur_out": "Tobalaba_S_out",

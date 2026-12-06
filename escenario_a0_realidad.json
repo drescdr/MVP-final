@@ -38,16 +38,7 @@
       "carriles": 2,
       "sentido": "normal",
       "hasta": "CRUCE_TOBALABA",
-      "etiqueta": "Encomenderos (Inactivo en A0 — sentido salida)"
-    },
-    "Tobalaba_N_in": {
-      "largo": 145,
-      "vel_kmh": 40,
-      "ocupacion_maxima": 135,
-      "carriles": 2,
-      "sentido": "normal",
-      "hasta": "CRUCE_TOBALABA",
-      "etiqueta": "Av. Tobalaba Norte (Secundario N→S — 2p)"
+      "etiqueta": "Encomenderos Lateral (Inactivo en A0)"
     },
     "Tobalaba_S_in": {
       "largo": 175,
@@ -84,15 +75,6 @@
       "sentido": "normal",
       "hasta": "SALIDA_VITACURA",
       "etiqueta": "Tajamar / Vitacura (Salida Poniente — 3p)"
-    },
-    "Tobalaba_N_out": {
-      "largo": 145,
-      "vel_kmh": 45,
-      "ocupacion_maxima": 135,
-      "carriles": 2,
-      "sentido": "normal",
-      "hasta": "SALIDA_TOBALABA_N",
-      "etiqueta": "Encomenderos / Tobalaba N (Salida — 2p)"
     },
     "Tobalaba_S_out": {
       "largo": 175,
@@ -136,17 +118,6 @@
       "carriles": 1,
       "sentido": "normal"
     },
-    "cruce_Apoquindo_in_Tobalaba_N_out": {
-      "largo": 25,
-      "vel_kmh": 30,
-      "ocupacion_maxima": 50,
-      "hasta": "Tobalaba_N_out",
-      "etiqueta": "Cruce Apoquindo_in → Tobalaba_N_out",
-      "ruta_de": "Apoquindo_in",
-      "ruta_hacia": "Tobalaba_N_out",
-      "carriles": 2,
-      "sentido": "normal"
-    },
     "cruce_Providencia_in_Apoquindo_out": {
       "largo": 25,
       "vel_kmh": 30,
@@ -167,17 +138,6 @@
       "ruta_de": "Providencia_in",
       "ruta_hacia": "Tobalaba_S_out",
       "carriles": 1,
-      "sentido": "normal"
-    },
-    "cruce_Providencia_in_Tobalaba_N_out": {
-      "largo": 25,
-      "vel_kmh": 30,
-      "ocupacion_maxima": 50,
-      "hasta": "Tobalaba_N_out",
-      "etiqueta": "Cruce Providencia_in → Tobalaba_N_out",
-      "ruta_de": "Providencia_in",
-      "ruta_hacia": "Tobalaba_N_out",
-      "carriles": 2,
       "sentido": "normal"
     },
     "cruce_Vitacura_in_Apoquindo_out": {
@@ -235,61 +195,6 @@
       "carriles": 1,
       "sentido": "normal"
     },
-    "cruce_Tajamar_in_Tobalaba_N_out": {
-      "largo": 25,
-      "vel_kmh": 30,
-      "ocupacion_maxima": 50,
-      "hasta": "Tobalaba_N_out",
-      "etiqueta": "Cruce Tajamar_in → Tobalaba_N_out",
-      "ruta_de": "Tajamar_in",
-      "ruta_hacia": "Tobalaba_N_out",
-      "carriles": 2,
-      "sentido": "normal"
-    },
-    "cruce_Tobalaba_N_in_Tobalaba_S_out": {
-      "largo": 25,
-      "vel_kmh": 30,
-      "ocupacion_maxima": 50,
-      "hasta": "Tobalaba_S_out",
-      "etiqueta": "Cruce Tobalaba_N_in → Tobalaba_S_out",
-      "ruta_de": "Tobalaba_N_in",
-      "ruta_hacia": "Tobalaba_S_out",
-      "carriles": 1,
-      "sentido": "normal"
-    },
-    "cruce_Tobalaba_N_in_Apoquindo_out": {
-      "largo": 25,
-      "vel_kmh": 30,
-      "ocupacion_maxima": 50,
-      "hasta": "Apoquindo_out",
-      "etiqueta": "Cruce Tobalaba_N_in → Apoquindo_out",
-      "ruta_de": "Tobalaba_N_in",
-      "ruta_hacia": "Apoquindo_out",
-      "carriles": 2,
-      "sentido": "normal"
-    },
-    "cruce_Tobalaba_N_in_Providencia_out": {
-      "largo": 25,
-      "vel_kmh": 30,
-      "ocupacion_maxima": 50,
-      "hasta": "Providencia_out",
-      "etiqueta": "Cruce Tobalaba_N_in → Providencia_out",
-      "ruta_de": "Tobalaba_N_in",
-      "ruta_hacia": "Providencia_out",
-      "carriles": 2,
-      "sentido": "normal"
-    },
-    "cruce_Tobalaba_S_in_Tobalaba_N_out": {
-      "largo": 25,
-      "vel_kmh": 30,
-      "ocupacion_maxima": 50,
-      "hasta": "Tobalaba_N_out",
-      "etiqueta": "Cruce Tobalaba_S_in → Tobalaba_N_out",
-      "ruta_de": "Tobalaba_S_in",
-      "ruta_hacia": "Tobalaba_N_out",
-      "carriles": 2,
-      "sentido": "normal"
-    },
     "cruce_Tobalaba_S_in_Vitacura_out": {
       "largo": 25,
       "vel_kmh": 30,
@@ -322,6 +227,59 @@
       "ruta_hacia": "Providencia_out",
       "carriles": 2,
       "sentido": "normal"
+    },
+    "Encomenderos_out": {
+      "largo": 145,
+      "vel_kmh": 45,
+      "ocupacion_maxima": 135,
+      "carriles": 2,
+      "sentido": "normal",
+      "hasta": "SALIDA_ENCOMENDEROS",
+      "etiqueta": "Av. Encomenderos (Salida Norte — 2p al Norte)"
+    },
+    "cruce_Apoquindo_in_Encomenderos_out": {
+      "largo": 25,
+      "vel_kmh": 30,
+      "ocupacion_maxima": 50,
+      "hasta": "Encomenderos_out",
+      "etiqueta": "Cruce Apoquindo_in → Encomenderos_out",
+      "ruta_de": "Apoquindo_in",
+      "ruta_hacia": "Encomenderos_out",
+      "carriles": 2,
+      "sentido": "normal"
+    },
+    "cruce_Providencia_in_Encomenderos_out": {
+      "largo": 25,
+      "vel_kmh": 30,
+      "ocupacion_maxima": 50,
+      "hasta": "Encomenderos_out",
+      "etiqueta": "Cruce Providencia_in → Encomenderos_out",
+      "ruta_de": "Providencia_in",
+      "ruta_hacia": "Encomenderos_out",
+      "carriles": 2,
+      "sentido": "normal"
+    },
+    "cruce_Tajamar_in_Encomenderos_out": {
+      "largo": 25,
+      "vel_kmh": 30,
+      "ocupacion_maxima": 50,
+      "hasta": "Encomenderos_out",
+      "etiqueta": "Cruce Tajamar_in → Encomenderos_out",
+      "ruta_de": "Tajamar_in",
+      "ruta_hacia": "Encomenderos_out",
+      "carriles": 2,
+      "sentido": "normal"
+    },
+    "cruce_Tobalaba_S_in_Encomenderos_out": {
+      "largo": 25,
+      "vel_kmh": 30,
+      "ocupacion_maxima": 50,
+      "hasta": "Encomenderos_out",
+      "etiqueta": "Cruce Tobalaba_S_in → Encomenderos_out",
+      "ruta_de": "Tobalaba_S_in",
+      "ruta_hacia": "Encomenderos_out",
+      "carriles": 2,
+      "sentido": "normal"
     }
   },
   "semaforos": {
@@ -341,13 +299,12 @@
         },
         {
           "ejes_in": [
-            "Tobalaba_N_in",
             "Tobalaba_S_in"
           ],
           "dur_verde": 20,
           "dur_amarillo": 3,
           "dur_todo_rojo": 2,
-          "etiqueta": "Av. Tobalaba N ↔ S"
+          "etiqueta": "Av. Tobalaba (Sur → Norte)"
         }
       ]
     }
@@ -356,7 +313,6 @@
     "Apoquindo_in": 1610,
     "Providencia_in": 720,
     "Tobalaba_S_in": 300,
-    "Tobalaba_N_in": 180,
     "Vitacura_in": 0,
     "Tajamar_in": 0
   },
@@ -364,7 +320,7 @@
     "Apoquindo_in": {
       "cruce_Apoquindo_in_Providencia_out": 0.72,
       "cruce_Apoquindo_in_Vitacura_out": 0.2,
-      "cruce_Apoquindo_in_Tobalaba_N_out": 0.08,
+      "cruce_Apoquindo_in_Encomenderos_out": 0.08,
       "cruce_Apoquindo_in_Tobalaba_S_out": 0.0
     },
     "cruce_Apoquindo_in_Providencia_out": {
@@ -376,22 +332,16 @@
     "cruce_Apoquindo_in_Tobalaba_S_out": {
       "Tobalaba_S_out": 1.0
     },
-    "cruce_Apoquindo_in_Tobalaba_N_out": {
-      "Tobalaba_N_out": 1.0
-    },
     "Providencia_in": {
       "cruce_Providencia_in_Apoquindo_out": 0.71,
       "cruce_Providencia_in_Tobalaba_S_out": 0.29,
-      "cruce_Providencia_in_Tobalaba_N_out": 0.0
+      "cruce_Providencia_in_Encomenderos_out": 0.0
     },
     "cruce_Providencia_in_Apoquindo_out": {
       "Apoquindo_out": 1.0
     },
     "cruce_Providencia_in_Tobalaba_S_out": {
       "Tobalaba_S_out": 1.0
-    },
-    "cruce_Providencia_in_Tobalaba_N_out": {
-      "Tobalaba_N_out": 1.0
     },
     "Vitacura_in": {
       "cruce_Vitacura_in_Apoquindo_out": 0.55,
@@ -410,7 +360,7 @@
     "Tajamar_in": {
       "cruce_Tajamar_in_Apoquindo_out": 0.5,
       "cruce_Tajamar_in_Tobalaba_S_out": 0.35,
-      "cruce_Tajamar_in_Tobalaba_N_out": 0.15
+      "cruce_Tajamar_in_Encomenderos_out": 0.15
     },
     "cruce_Tajamar_in_Apoquindo_out": {
       "Apoquindo_out": 1.0
@@ -418,31 +368,11 @@
     "cruce_Tajamar_in_Tobalaba_S_out": {
       "Tobalaba_S_out": 1.0
     },
-    "cruce_Tajamar_in_Tobalaba_N_out": {
-      "Tobalaba_N_out": 1.0
-    },
-    "Tobalaba_N_in": {
-      "cruce_Tobalaba_N_in_Tobalaba_S_out": 0.55,
-      "cruce_Tobalaba_N_in_Apoquindo_out": 0.2,
-      "cruce_Tobalaba_N_in_Providencia_out": 0.25
-    },
-    "cruce_Tobalaba_N_in_Tobalaba_S_out": {
-      "Tobalaba_S_out": 1.0
-    },
-    "cruce_Tobalaba_N_in_Apoquindo_out": {
-      "Apoquindo_out": 1.0
-    },
-    "cruce_Tobalaba_N_in_Providencia_out": {
-      "Providencia_out": 1.0
-    },
     "Tobalaba_S_in": {
       "cruce_Tobalaba_S_in_Providencia_out": 0.43,
       "cruce_Tobalaba_S_in_Vitacura_out": 0.37,
       "cruce_Tobalaba_S_in_Apoquindo_out": 0.12,
-      "cruce_Tobalaba_S_in_Tobalaba_N_out": 0.08
-    },
-    "cruce_Tobalaba_S_in_Tobalaba_N_out": {
-      "Tobalaba_N_out": 1.0
+      "cruce_Tobalaba_S_in_Encomenderos_out": 0.08
     },
     "cruce_Tobalaba_S_in_Vitacura_out": {
       "Vitacura_out": 1.0
@@ -452,6 +382,18 @@
     },
     "cruce_Tobalaba_S_in_Providencia_out": {
       "Providencia_out": 1.0
+    },
+    "cruce_Apoquindo_in_Encomenderos_out": {
+      "Encomenderos_out": 1.0
+    },
+    "cruce_Providencia_in_Encomenderos_out": {
+      "Encomenderos_out": 1.0
+    },
+    "cruce_Tajamar_in_Encomenderos_out": {
+      "Encomenderos_out": 1.0
+    },
+    "cruce_Tobalaba_S_in_Encomenderos_out": {
+      "Encomenderos_out": 1.0
     }
   },
   "geometria": {
@@ -586,34 +528,6 @@
         [
           0.0,
           0.788
-        ]
-      ],
-      "Tobalaba_N_in": [
-        [
-          0.338,
-          0.0
-        ],
-        [
-          0.405,
-          0.23
-        ],
-        [
-          0.465,
-          0.415
-        ]
-      ],
-      "Tobalaba_N_out": [
-        [
-          0.492,
-          0.415
-        ],
-        [
-          0.432,
-          0.23
-        ],
-        [
-          0.365,
-          0.0
         ]
       ],
       "Tobalaba_S_in": [
@@ -790,52 +704,6 @@
           0.56
         ]
       ],
-      "cruce_Apoquindo_in_Tobalaba_N_out": [
-        [
-          0.542,
-          0.452
-        ],
-        [
-          0.533,
-          0.4581
-        ],
-        [
-          0.525,
-          0.462
-        ],
-        [
-          0.5178,
-          0.4638
-        ],
-        [
-          0.5114,
-          0.4634
-        ],
-        [
-          0.506,
-          0.4607
-        ],
-        [
-          0.5014,
-          0.456
-        ],
-        [
-          0.4978,
-          0.449
-        ],
-        [
-          0.495,
-          0.4398
-        ],
-        [
-          0.493,
-          0.4285
-        ],
-        [
-          0.492,
-          0.415
-        ]
-      ],
       "cruce_Providencia_in_Apoquindo_out": [
         [
           0.465,
@@ -926,52 +794,6 @@
         [
           0.495,
           0.56
-        ]
-      ],
-      "cruce_Providencia_in_Tobalaba_N_out": [
-        [
-          0.465,
-          0.54
-        ],
-        [
-          0.4707,
-          0.5294
-        ],
-        [
-          0.4757,
-          0.5184
-        ],
-        [
-          0.48,
-          0.5069
-        ],
-        [
-          0.4837,
-          0.495
-        ],
-        [
-          0.4868,
-          0.4828
-        ],
-        [
-          0.4891,
-          0.47
-        ],
-        [
-          0.4908,
-          0.4569
-        ],
-        [
-          0.4919,
-          0.4434
-        ],
-        [
-          0.4923,
-          0.4294
-        ],
-        [
-          0.492,
-          0.415
         ]
       ],
       "cruce_Vitacura_in_Apoquindo_out": [
@@ -1204,236 +1026,6 @@
           0.56
         ]
       ],
-      "cruce_Tajamar_in_Tobalaba_N_out": [
-        [
-          0.458,
-          0.422
-        ],
-        [
-          0.465,
-          0.4338
-        ],
-        [
-          0.4712,
-          0.4428
-        ],
-        [
-          0.4766,
-          0.4491
-        ],
-        [
-          0.4812,
-          0.4526
-        ],
-        [
-          0.485,
-          0.4532
-        ],
-        [
-          0.488,
-          0.4512
-        ],
-        [
-          0.4902,
-          0.4463
-        ],
-        [
-          0.4916,
-          0.4386
-        ],
-        [
-          0.4922,
-          0.4282
-        ],
-        [
-          0.492,
-          0.415
-        ]
-      ],
-      "cruce_Tobalaba_N_in_Tobalaba_S_out": [
-        [
-          0.465,
-          0.415
-        ],
-        [
-          0.4707,
-          0.4296
-        ],
-        [
-          0.4758,
-          0.4442
-        ],
-        [
-          0.4803,
-          0.4587
-        ],
-        [
-          0.4842,
-          0.4732
-        ],
-        [
-          0.4875,
-          0.4878
-        ],
-        [
-          0.4902,
-          0.5022
-        ],
-        [
-          0.4923,
-          0.5167
-        ],
-        [
-          0.4938,
-          0.5312
-        ],
-        [
-          0.4947,
-          0.5456
-        ],
-        [
-          0.495,
-          0.56
-        ]
-      ],
-      "cruce_Tobalaba_N_in_Apoquindo_out": [
-        [
-          0.465,
-          0.415
-        ],
-        [
-          0.4712,
-          0.4289
-        ],
-        [
-          0.4777,
-          0.4416
-        ],
-        [
-          0.4845,
-          0.4529
-        ],
-        [
-          0.4917,
-          0.4628
-        ],
-        [
-          0.4993,
-          0.4715
-        ],
-        [
-          0.5071,
-          0.4788
-        ],
-        [
-          0.5153,
-          0.4849
-        ],
-        [
-          0.5239,
-          0.4896
-        ],
-        [
-          0.5328,
-          0.4929
-        ],
-        [
-          0.542,
-          0.495
-        ]
-      ],
-      "cruce_Tobalaba_N_in_Providencia_out": [
-        [
-          0.465,
-          0.415
-        ],
-        [
-          0.4703,
-          0.4291
-        ],
-        [
-          0.474,
-          0.4424
-        ],
-        [
-          0.4762,
-          0.4547
-        ],
-        [
-          0.477,
-          0.466
-        ],
-        [
-          0.4763,
-          0.4765
-        ],
-        [
-          0.474,
-          0.486
-        ],
-        [
-          0.4703,
-          0.4947
-        ],
-        [
-          0.465,
-          0.5024
-        ],
-        [
-          0.4583,
-          0.5091
-        ],
-        [
-          0.45,
-          0.515
-        ]
-      ],
-      "cruce_Tobalaba_S_in_Tobalaba_N_out": [
-        [
-          0.53,
-          0.545
-        ],
-        [
-          0.5233,
-          0.5334
-        ],
-        [
-          0.5173,
-          0.5216
-        ],
-        [
-          0.5119,
-          0.5094
-        ],
-        [
-          0.5071,
-          0.4968
-        ],
-        [
-          0.503,
-          0.484
-        ],
-        [
-          0.4995,
-          0.4708
-        ],
-        [
-          0.4967,
-          0.4574
-        ],
-        [
-          0.4945,
-          0.4436
-        ],
-        [
-          0.4929,
-          0.4294
-        ],
-        [
-          0.492,
-          0.415
-        ]
-      ],
       "cruce_Tobalaba_S_in_Vitacura_out": [
         [
           0.53,
@@ -1570,6 +1162,204 @@
         [
           0.45,
           0.515
+        ]
+      ],
+      "Encomenderos_out": [
+        [
+          0.478,
+          0.415
+        ],
+        [
+          0.418,
+          0.23
+        ],
+        [
+          0.351,
+          0.0
+        ]
+      ],
+      "cruce_Apoquindo_in_Encomenderos_out": [
+        [
+          0.542,
+          0.452
+        ],
+        [
+          0.533,
+          0.4581
+        ],
+        [
+          0.525,
+          0.462
+        ],
+        [
+          0.5178,
+          0.4638
+        ],
+        [
+          0.5114,
+          0.4634
+        ],
+        [
+          0.506,
+          0.4607
+        ],
+        [
+          0.5014,
+          0.456
+        ],
+        [
+          0.4978,
+          0.449
+        ],
+        [
+          0.495,
+          0.4398
+        ],
+        [
+          0.493,
+          0.4285
+        ],
+        [
+          0.478,
+          0.415
+        ]
+      ],
+      "cruce_Providencia_in_Encomenderos_out": [
+        [
+          0.465,
+          0.54
+        ],
+        [
+          0.4707,
+          0.5294
+        ],
+        [
+          0.4757,
+          0.5184
+        ],
+        [
+          0.48,
+          0.5069
+        ],
+        [
+          0.4837,
+          0.495
+        ],
+        [
+          0.4868,
+          0.4828
+        ],
+        [
+          0.4891,
+          0.47
+        ],
+        [
+          0.4908,
+          0.4569
+        ],
+        [
+          0.4919,
+          0.4434
+        ],
+        [
+          0.4923,
+          0.4294
+        ],
+        [
+          0.478,
+          0.415
+        ]
+      ],
+      "cruce_Tajamar_in_Encomenderos_out": [
+        [
+          0.458,
+          0.422
+        ],
+        [
+          0.465,
+          0.4338
+        ],
+        [
+          0.4712,
+          0.4428
+        ],
+        [
+          0.4766,
+          0.4491
+        ],
+        [
+          0.4812,
+          0.4526
+        ],
+        [
+          0.485,
+          0.4532
+        ],
+        [
+          0.488,
+          0.4512
+        ],
+        [
+          0.4902,
+          0.4463
+        ],
+        [
+          0.4916,
+          0.4386
+        ],
+        [
+          0.4922,
+          0.4282
+        ],
+        [
+          0.478,
+          0.415
+        ]
+      ],
+      "cruce_Tobalaba_S_in_Encomenderos_out": [
+        [
+          0.53,
+          0.545
+        ],
+        [
+          0.5233,
+          0.5334
+        ],
+        [
+          0.5173,
+          0.5216
+        ],
+        [
+          0.5119,
+          0.5094
+        ],
+        [
+          0.5071,
+          0.4968
+        ],
+        [
+          0.503,
+          0.484
+        ],
+        [
+          0.4995,
+          0.4708
+        ],
+        [
+          0.4967,
+          0.4574
+        ],
+        [
+          0.4945,
+          0.4436
+        ],
+        [
+          0.4929,
+          0.4294
+        ],
+        [
+          0.478,
+          0.415
         ]
       ]
     }

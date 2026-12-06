@@ -1176,10 +1176,11 @@ class Simulador:
         self._llegadas_tramo[tramo] = llegadas
         return len(llegadas) / ventana_s * 3600.0 if ventana_s > 0 else 0.0
 
-    def ondas(self) -> dict:
-        """Representación aproximada en ondas del sistema vial (modelo ondasinter.py)."""
-        from ondas import construir_ondas
-        return construir_ondas(self)
+    def ondas(self, modo_ajuste=None) -> dict:
+        """Representación en ondas del sistema vial con ajuste HCM (`ondas.py`)."""
+        from ondas import construir_ondas, MODO_AJUSTE
+        modo = modo_ajuste or MODO_AJUSTE
+        return construir_ondas(self, modo=modo)
 
     def tiempos_estimados_cruce(self) -> dict:
         """Estima el tiempo que le tomará a cada vehículo cruzar la intersección.

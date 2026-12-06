@@ -756,7 +756,7 @@
       <div>
         <h1>
           Gemelo Digital — Cruce Tobalaba (MUT)
-          <span class="cal-pill" id="calBadge" title="Ver tabla de calibración real CV vs A0">A0 Calibrado · GEH 0,57</span>
+          <span class="cal-pill" id="calBadge" title="Ver tabla de calibración real CV vs A0">A0 Calibrado · GEH 0,62</span>
         </h1>
         <small>Av. Apoquindo · Av. Nueva Providencia · Av. Tobalaba · Tajamar · Encomenderos</small>
       </div>
@@ -794,7 +794,7 @@
     <section class="stage-container">
       <div class="hint-banner" id="hintBanner">
         <div id="hintText">
-          <strong>Modo Realidad Calibrada (A0):</strong> cámara MUT 13:00–18:00 (GEH 0,57 · Error flujo 2,3%). Haz cualquier cambio vial a la derecha para dividir la pantalla y comparar en vivo.
+          <strong>Modo Realidad Calibrada (A0):</strong> cámara MUT 13:00–18:00 (GEH 0,62 · Error flujo 2,9% · Ondas HCM). Haz cualquier cambio vial a la derecha para dividir la pantalla y comparar en vivo.
         </div>
         <div class="changes-chips" id="dualActions" style="display:none;">
           <button id="btnRestartDualT0" title="Reinicia ambos escenarios desde t=0 con la misma demanda CRN">↺ Comparar desde t=0</button>
@@ -1039,8 +1039,15 @@
       showToast._t = setTimeout(() => el.classList.remove("show"), 2600);
     }
 
+    const SESSION_ID = (typeof crypto !== "undefined" && crypto.randomUUID)
+      ? crypto.randomUUID()
+      : `s-${Date.now()}-${Math.random().toString(36).slice(2, 8)}`;
+
     async function apiGet(url) {
-      const res = await fetch(url, { cache: "no-store" });
+      const res = await fetch(url, {
+        cache: "no-store",
+        headers: { "X-Session-Id": SESSION_ID },
+      });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       return res.json();
     }
@@ -1048,7 +1055,7 @@
     async function apiPost(url, body) {
       const res = await fetch(url, {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
+        headers: { "Content-Type": "application/json", "X-Session-Id": SESSION_ID },
         body: JSON.stringify(body || {}),
       });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
@@ -1536,7 +1543,7 @@
       }
 
       // Lane controls (key streets)
-      const keyStreets = ["Apoquindo_in", "Providencia_in", "Tobalaba_S_in", "Providencia_out", "Apoquindo_out"];
+      const keyStreets = ["Apoquindo_in", "Providencia_in", "Tobalaba_S_in", "Providencia_out", "Encomenderos_out", "Apoquindo_out"];
       const laneBox = document.getElementById("laneControls");
       laneBox.innerHTML = keyStreets.map((tr) => {
         const info = targetSnap.tramos_estado?.[tr];
@@ -1609,7 +1616,7 @@
       const comp = fijos.probabilidad_tipo || {};
       document.getElementById("contractDetails").innerHTML = `
         <strong>Flujos de entrada fijos (veh/h):</strong><br/>
-        • Apoquindo_in: <strong>${ent.Apoquindo_in}</strong> · Providencia_in: <strong>${ent.Providencia_in}</strong> · Tobalaba_S_in: <strong>${ent.Tobalaba_S_in}</strong> · Tobalaba_N_in: <strong>${ent.Tobalaba_N_in}</strong><br/>
+        • Apoquindo_in: <strong>${ent.Apoquindo_in}</strong> · Providencia_in: <strong>${ent.Providencia_in}</strong> · Tobalaba_S_in: <strong>${ent.Tobalaba_S_in}</strong> <span style="color:#86efac;">(Encomenderos: 2 pistas solo Norte)</span><br/>
         <strong>Composición real medida (13:00–18:00):</strong><br/>
         • Auto ${(comp.auto * 100).toFixed(1)}% · Bus Red ${(comp.bus * 100).toFixed(1)}% · Camión ${(comp.camion * 100).toFixed(1)}% · Moto ${(comp.moto * 100).toFixed(1)}%<br/>
         <strong>Protocolo CRN:</strong> <code>seed=${fijos.seed_estandar}</code>, <code>dt=${fijos.dt}s</code>, <code>margen=${fijos.margen_seguridad_m}m</code>, <code>entropia=${fijos.entropia}</code>.<br/>
@@ -1638,7 +1645,7 @@
           `<div class="changes-chips"><strong style="color:#86efac;">Vista Dual Sincronizada (t=${st.t}s):</strong> ${chips}</div>`;
       } else {
         document.getElementById("hintText").innerHTML =
-          `<strong>Modo Realidad Calibrada (A0):</strong> cámara MUT 13:00–18:00 (GEH 0,57 · Error flujo 2,3%). Haz cualquier cambio vial a la derecha para dividir la pantalla y comparar en vivo.`;
+          `<strong>Modo Realidad Calibrada (A0):</strong> cámara MUT 13:00–18:00 (GEH 0,62 · Error flujo 2,9% · Ondas HCM). Haz cualquier cambio vial a la derecha para dividir la pantalla y comparar en vivo.`;
       }
 
       // Mini KPIs in pane headers
@@ -1915,8 +1922,13 @@
       showToast(`Semilla CRN fijada en ${seed}`);
     });
 
-    document.getElementById("btnExportCsv").addEventListener("click", () => {
-      window.location.href = "/api/exportar_csv";
+    document.getElementById("btnExportCsv").addEventListener("click", async () => {
+      const res = await fetch("/api/exportar_csv", { headers: { "X-Session-Id": SESSION_ID } });
+      const blob = await res.blob();
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "comparacion_a0_vs_simulado.csv";
+      a.click();
     });
 
     // =========================================================================
