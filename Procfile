@@ -1,1 +1,1 @@
-web: python app.py --host 0.0.0.0 --no-browser
+web: python visualizador.py --host 0.0.0.0 --no-browser

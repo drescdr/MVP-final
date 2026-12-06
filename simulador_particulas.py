@@ -206,28 +206,14 @@ class Simulador:
 
     def __init__(self, config: dict, seed: int = 42):
         self.cfg = json.loads(json.dumps(config))   # copia profunda editable
-        self.rng = random.Random(seed)              # entropía de conducción y ruteo interno
-        self.rng_demanda = random.Random(seed + 10007)  # CRN: demanda idéntica bajo misma seed
+        self.rng = random.Random(seed)              # MISMA seed => misma demanda
         dt_val = float(self.cfg.get("dt", 1))
         if dt_val <= 0:
             raise ValueError(f"dt debe ser > 0 (recibido: {dt_val}).")
         self.dt = int(dt_val) if dt_val.is_integer() else dt_val
         self.margen = float(self.cfg.get("margen_seguridad", 2.5))   # m extra entre partículas
         self.entropia = min(1.0, max(0.0, float(self.cfg.get("entropia", 0.2))))
-        raw_probs = self.cfg.get("probabilidad_tipo")
-        if isinstance(raw_probs, dict):
-            pesos_init = {
-                t: max(0.0, float(raw_probs.get(t, 0.0)))
-                for t in RADIOS
-            }
-            suma_init = sum(pesos_init.values())
-            self.probabilidad_tipo: dict[str, float] = (
-                {t: round(w / suma_init, 4) for t, w in pesos_init.items()}
-                if suma_init > 0
-                else dict(PROBABILIDAD_TIPO)
-            )
-        else:
-            self.probabilidad_tipo: dict[str, float] = dict(PROBABILIDAD_TIPO)
+        self.probabilidad_tipo: dict[str, float] = dict(PROBABILIDAD_TIPO)
 
         # --- Red -----------------------------------------------------------
         self.semaforos = {
@@ -901,20 +887,19 @@ class Simulador:
 
     # ---------------------------------------------------------- demanda ----
 
-    def _muestrear_poisson(self, lam: float, rng: random.Random | None = None) -> int:
-        """Muestreo exacto de Poisson(lam) usando `rng` (algoritmo de Knuth)."""
-        gen = rng or self.rng
+    def _muestrear_poisson(self, lam: float) -> int:
+        """Muestreo exacto de Poisson(lam) usando `self.rng` (algoritmo de Knuth)."""
         if lam <= 0.0:
             return 0
         if lam > 30.0:
             # Aproximación normal segura para tasas extremas
-            return max(0, int(round(gen.gauss(lam, math.sqrt(lam)))))
+            return max(0, int(round(self.rng.gauss(lam, math.sqrt(lam)))))
         limite = math.exp(-lam)
         k = 0
         p = 1.0
         while p > limite:
             k += 1
-            p *= gen.random()
+            p *= self.rng.random()
         return k - 1
 
     def _generar(self):
@@ -933,37 +918,29 @@ class Simulador:
             if self.carriles_activos.get(tramo, 0) <= 0 or self.sentidos.get(tramo, "normal") != "normal":
                 continue
             lam = (float(tasa) / 3600.0) * self.dt
-            n_intentos = self._muestrear_poisson(lam, rng=self.rng_demanda)
+            n_intentos = self._muestrear_poisson(lam)
             if n_intentos <= 0:
                 continue
 
             en_tramo = self.vehiculos_en(tramo)
             espacio = sum(o.radio * 2 + self.margen for o in en_tramo)
-            bloqueado_boca = False
 
             for _ in range(n_intentos):
-                # CRN estricto: consumir siempre el mismo sorteo de tipo por intento
-                tipo = self.rng_demanda.choices(tipos_validos, weights=pesos_tipos)[0]
-                if bloqueado_boca:
-                    self.rechazados_entrada[tramo] += 1
-                    self.rechazados_ultimo_paso[tramo] += 1
-                    continue
+                tipo = self.rng.choices(tipos_validos, weights=pesos_tipos)[0]
                 r = RADIOS[tipo]
 
                 # 1) Capacidad total del tramo
                 if espacio + r * 2 + self.margen > self.ocupacion_maxima[tramo]:
                     self.rechazados_entrada[tramo] += 1
                     self.rechazados_ultimo_paso[tramo] += 1
-                    bloqueado_boca = True
-                    continue
+                    break
 
                 # 2) Carril abierto con despeje físico en pos = 0.0
                 carril = self._elegir_carril(tramo, r)
                 if carril is None:
                     self.rechazados_entrada[tramo] += 1
                     self.rechazados_ultimo_paso[tramo] += 1
-                    bloqueado_boca = True
-                    continue
+                    break
 
                 v = Vehiculo(
                     id=self.next_id,
@@ -1176,11 +1153,10 @@ class Simulador:
         self._llegadas_tramo[tramo] = llegadas
         return len(llegadas) / ventana_s * 3600.0 if ventana_s > 0 else 0.0
 
-    def ondas(self, modo_ajuste=None) -> dict:
-        """Representación en ondas del sistema vial con ajuste HCM (`ondas.py`)."""
-        from ondas import construir_ondas, MODO_AJUSTE
-        modo = modo_ajuste or MODO_AJUSTE
-        return construir_ondas(self, modo=modo)
+    def ondas(self) -> dict:
+        """Representación aproximada en ondas del sistema vial (modelo ondasinter.py)."""
+        from ondas import construir_ondas
+        return construir_ondas(self)
 
     def tiempos_estimados_cruce(self) -> dict:
         """Estima el tiempo que le tomará a cada vehículo cruzar la intersección.
