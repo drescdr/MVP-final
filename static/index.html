@@ -431,15 +431,6 @@
       flex-direction: column;
       gap: 8px;
     }
-    .wave-empty {
-      padding: 18px 12px;
-      text-align: center;
-      font-size: 11px;
-      color: var(--muted);
-      background: #0a0f1c;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-    }
     .wave-svg {
       width: 100%;
       height: auto;
@@ -904,6 +895,298 @@
       text-align: right;
       cursor: text;
     }
+
+    /* ==================== APPLE DESIGN SYSTEM POLISH (NON-DESTRUCTIVE) ==================== */
+    :root {
+      --bg: #000000;
+      --panel: rgba(28, 28, 30, 0.80);
+      --panel-2: rgba(44, 44, 46, 0.72);
+      --border: rgba(255, 255, 255, 0.10);
+      --text: #f5f5f7;
+      --muted: rgba(235, 235, 245, 0.60);
+      --accent: #0a84ff;
+      --green: #30d158;
+      --red: #ff453a;
+      --amber: #ff9f0a;
+      --purple: #bf5af2;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", Inter, "Segoe UI", system-ui, sans-serif;
+      background: radial-gradient(1200px 520px at 50% -8%, rgba(10, 132, 255, 0.08), transparent 62%), #000;
+      -webkit-font-smoothing: antialiased;
+      letter-spacing: -0.008em;
+    }
+
+    header {
+      position: relative;
+      z-index: 60;
+      background: rgba(24, 24, 27, 0.78);
+      backdrop-filter: saturate(180%) blur(24px);
+      -webkit-backdrop-filter: saturate(180%) blur(24px);
+      border: 1px solid rgba(255, 255, 255, 0.10);
+      border-radius: 16px;
+      margin: 10px 14px 0;
+      padding: 8px 14px;
+    }
+
+    .brand h1 {
+      font-size: 14.5px;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+    }
+
+    .brand small {
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .brand-dot {
+      width: 9px;
+      height: 9px;
+      background: var(--green);
+      box-shadow: 0 0 10px rgba(48, 209, 88, 0.75);
+    }
+
+    .clock-pill {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.10);
+      border-radius: 999px;
+      padding: 4px 11px;
+      font-size: 12px;
+      color: var(--text);
+    }
+
+    button, select, input[type="number"] {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.10);
+      border-radius: 999px;
+      padding: 5px 12px;
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--text);
+      transition: background 0.16s ease, border-color 0.16s ease, transform 0.12s ease;
+    }
+
+    input[type="number"] { border-radius: 10px; }
+    select { border-radius: 10px; padding-right: 10px; }
+    select option { background: #1c1c1e; color: #f5f5f7; }
+
+    button:hover, select:hover {
+      background: rgba(255, 255, 255, 0.14);
+      border-color: rgba(255, 255, 255, 0.22);
+    }
+    button:active { transform: scale(0.97); }
+
+    button.primary {
+      background: #0a84ff;
+      border-color: transparent;
+      color: #fff;
+      font-weight: 600;
+    }
+    button.primary:hover { background: #1e8fff; border-color: transparent; }
+
+    button.active {
+      background: rgba(255, 255, 255, 0.18);
+      border-color: rgba(255, 255, 255, 0.22);
+      color: #fff;
+      font-weight: 600;
+    }
+
+    .btn-group {
+      background: rgba(118, 118, 128, 0.24);
+      border: none;
+      border-radius: 10px;
+      padding: 2px;
+      gap: 2px;
+    }
+    .btn-group button {
+      background: transparent;
+      border: none;
+      border-radius: 8px;
+      padding: 4px 9px;
+      color: var(--muted);
+    }
+    .btn-group button.active {
+      background: rgba(255, 255, 255, 0.17);
+      color: #fff;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+    }
+
+    /* Capas popover in header (reduces visual noise without removing any checkbox) */
+    .layers-menu {
+      position: relative;
+    }
+    .layers-menu > summary {
+      list-style: none;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.10);
+      border-radius: 999px;
+      padding: 5px 12px;
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--text);
+      cursor: pointer;
+      user-select: none;
+      transition: background 0.16s ease;
+    }
+    .layers-menu > summary::-webkit-details-marker { display: none; }
+    .layers-menu > summary:hover { background: rgba(255, 255, 255, 0.14); }
+    .layers-menu[open] > summary {
+      background: rgba(10, 132, 255, 0.22);
+      border-color: rgba(10, 132, 255, 0.55);
+    }
+    .layers-menu .checks {
+      position: absolute;
+      right: 0;
+      top: calc(100% + 8px);
+      z-index: 45;
+      flex-direction: column;
+      align-items: stretch;
+      min-width: 168px;
+      padding: 10px 12px;
+      gap: 8px;
+      background: rgba(28, 28, 30, 0.94);
+      backdrop-filter: saturate(180%) blur(26px);
+      -webkit-backdrop-filter: saturate(180%) blur(26px);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 14px;
+      box-shadow: 0 18px 44px rgba(0, 0, 0, 0.6);
+    }
+    .layers-menu .checks label {
+      justify-content: space-between;
+      flex-direction: row-reverse;
+      font-size: 12.5px;
+      color: var(--text);
+    }
+
+    main {
+      padding: 12px 14px 16px;
+      gap: 12px;
+    }
+
+    .stage-card {
+      background: rgba(24, 24, 27, 0.72);
+      backdrop-filter: saturate(180%) blur(20px);
+      -webkit-backdrop-filter: saturate(180%) blur(20px);
+      border: 1px solid rgba(255, 255, 255, 0.10);
+      border-radius: 20px;
+      overflow: hidden;
+    }
+
+    .half-label {
+      background: rgba(20, 20, 22, 0.74) !important;
+      backdrop-filter: saturate(180%) blur(16px);
+      -webkit-backdrop-filter: saturate(180%) blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.14) !important;
+      border-radius: 999px !important;
+      padding: 4px 11px !important;
+      font-weight: 600 !important;
+    }
+
+    .inspector-banner {
+      background: rgba(28, 28, 30, 0.65);
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 7px 14px;
+      font-size: 12px;
+    }
+
+    .legend-bar {
+      background: rgba(20, 20, 22, 0.65);
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+      padding: 6px 14px;
+    }
+
+    /* Apple Segmented Navigation for Cards */
+    .panel-tabs-bar {
+      grid-column: 1 / -1;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 2px 2px 0;
+    }
+
+    .apple-segmented {
+      display: inline-flex;
+      padding: 3px;
+      background: rgba(118, 118, 128, 0.24);
+      border-radius: 12px;
+      gap: 2px;
+    }
+
+    .apple-segmented button {
+      background: transparent;
+      border: none;
+      border-radius: 9px;
+      padding: 6px 14px;
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--muted);
+    }
+
+    .apple-segmented button:hover {
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--text);
+    }
+
+    .apple-segmented button.active {
+      background: rgba(255, 255, 255, 0.16);
+      color: #fff;
+      font-weight: 600;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.35);
+    }
+
+    .panel-tabs-hint {
+      font-size: 11.5px;
+      color: var(--muted);
+    }
+
+    .card {
+      background: rgba(28, 28, 30, 0.78);
+      backdrop-filter: saturate(180%) blur(24px);
+      -webkit-backdrop-filter: saturate(180%) blur(24px);
+      border: 1px solid rgba(255, 255, 255, 0.10);
+      border-radius: 18px;
+      padding: 14px 16px;
+      box-shadow: 0 8px 28px rgba(0, 0, 0, 0.28);
+    }
+
+    .card.tab-hidden {
+      display: none !important;
+    }
+
+    .card h2 {
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      color: var(--muted);
+    }
+
+    .kpi, .subcard-muted, .street-row, .chart-panel {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.07);
+      border-radius: 12px;
+    }
+
+    .kpi .value {
+      font-variant-numeric: tabular-nums;
+      letter-spacing: -0.02em;
+    }
+
+    input[type="range"] {
+      accent-color: #0a84ff;
+    }
+
+    .light-tooltip {
+      background: rgba(28, 28, 30, 0.92);
+      backdrop-filter: saturate(180%) blur(28px);
+      -webkit-backdrop-filter: saturate(180%) blur(28px);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 16px;
+      box-shadow: 0 22px 54px rgba(0, 0, 0, 0.65);
+    }
   </style>
 </head>
 <body>
@@ -936,12 +1219,15 @@
         <option value="schematic">Esquemático</option>
       </select>
 
-      <div class="checks">
-        <label><input type="checkbox" id="chkLanes" checked /> Carriles</label>
-        <label><input type="checkbox" id="chkQueues" checked /> Colas</label>
-        <label><input type="checkbox" id="chkRadios" /> Radios</label>
-        <label><input type="checkbox" id="chkLabels" checked /> Etiquetas</label>
-      </div>
+      <details class="layers-menu" id="layersMenu">
+        <summary>Capas ▾</summary>
+        <div class="checks">
+          <label><input type="checkbox" id="chkLanes" checked /> Carriles</label>
+          <label><input type="checkbox" id="chkQueues" checked /> Colas</label>
+          <label><input type="checkbox" id="chkRadios" /> Radios</label>
+          <label><input type="checkbox" id="chkLabels" checked /> Etiquetas</label>
+        </div>
+      </details>
     </div>
   </header>
 
@@ -979,8 +1265,18 @@
       </div>
     </section>
 
-    <aside>
-      <div class="card">
+    <aside id="cardsContainer">
+      <div class="panel-tabs-bar">
+        <div class="apple-segmented" id="panelTabs">
+          <button type="button" data-tab="resumen" class="active">Resumen</button>
+          <button type="button" data-tab="intervenciones">Intervenciones</button>
+          <button type="button" data-tab="calibracion">Calibración y A/B</button>
+          <button type="button" data-tab="todo">Todo</button>
+        </div>
+        <span class="panel-tabs-hint">Toca cualquier auto, semáforo o calle directamente en el mapa</span>
+      </div>
+
+      <div class="card" data-group="resumen">
         <h2>
           <span>Telemetría en Vivo <span class="badge-pill los-A" id="losGlobalBadge">LOS A</span></span>
           <span class="phase-pill" id="phasePill">Fase 1 · --s</span>
@@ -1015,7 +1311,7 @@
         <div class="spillback-banner" id="spillbackBanner"></div>
       </div>
 
-      <div class="card">
+      <div class="card" data-group="resumen">
         <h2>Evolución (En Red vs Demora Prom.)</h2>
         <div class="chart-split" id="chartSplit">
           <div class="chart-panel" id="chartPanelSim">
@@ -1030,37 +1326,15 @@
         <div class="a0-info" id="a0Info" style="display:none;"></div>
       </div>
 
-      <div class="card">
-        <h2>Comparación A0 vs Simulado</h2>
-        <label for="compareMetricSelect" style="display:block;font-size:11px;color:var(--muted);margin-bottom:4px;">Métrica a comparar</label>
-        <select id="compareMetricSelect" style="width:100%;">
-          <option value="congestion">Congestión (%)</option>
-          <option value="flujo">Flujo vehicular (veh/h)</option>
-          <option value="tiempo">Tiempo estimado de viaje (s)</option>
-        </select>
-        <div id="a0CompareContainer" class="subcard-muted" style="color:var(--muted);">
-          Selecciona una métrica para comparar el caso A0 con el simulado.
-        </div>
-      </div>
-
-      <div class="card">
+      <div class="card" data-group="resumen">
         <h2>
           <span>Flujo de Ondas — Esquema de Calles</span>
           <small style="font-size:10px;color:var(--muted);text-transform:none;letter-spacing:0;">Una línea por sentido · color por congestión</small>
         </h2>
-        <div class="chart-split">
-          <div class="chart-panel">
-            <div class="chart-panel-title">Simulado</div>
-            <div id="waveList" class="wave-list"></div>
-          </div>
-          <div class="chart-panel">
-            <div class="chart-panel-title">A0 Realidad</div>
-            <div id="waveListA0" class="wave-list"></div>
-          </div>
-        </div>
+        <div id="waveList" class="wave-list"></div>
       </div>
 
-      <div class="card">
+      <div class="card" data-group="resumen">
         <h2>
           <span>Métricas por Calle (Carriles y Colas)</span>
           <small style="font-size:10px;color:var(--muted);text-transform:none;letter-spacing:0;">Clic p/ editar carriles</small>
@@ -1068,7 +1342,7 @@
         <div class="streets-list" id="streetsList"></div>
       </div>
 
-      <div class="card">
+      <div class="card" data-group="intervenciones">
         <h2>Cambios en Caliente (sim.aplicar_cambios)</h2>
         <div class="presets-grid" id="presetsGrid">
           <button data-preset="normal" class="active">Flujo Normal</button>
@@ -1123,7 +1397,7 @@
         </div>
       </div>
 
-      <div class="card">
+      <div class="card" data-group="intervenciones">
         <h2>Intervenciones Viales (Carriles, Virajes y Buses)</h2>
 
         <div class="control-block" style="margin-top:0;padding-top:0;border-top:none;">
@@ -1174,7 +1448,7 @@
         </div>
       </div>
 
-      <div class="card">
+      <div class="card" data-group="calibracion">
         <h2>Comparador A/B y Exportación CSV</h2>
         <div class="inline-actions" style="margin-top:0;flex-wrap:wrap;">
           <button id="btnSaveBase" class="primary" style="flex:1;">Guardar como Escenario Base</button>
@@ -1189,7 +1463,7 @@
         </div>
       </div>
 
-      <div class="card">
+      <div class="card" data-group="calibracion">
         <h2>Calibración Real (GEH) y KPIs de Ingeniería</h2>
 
         <div class="control-block" style="margin-top:0;padding-top:0;border-top:none;">
@@ -2447,18 +2721,19 @@
       return defs + line + arrow;
     }
 
-    function renderWaveFlowFor(containerId, data) {
-      const container = document.getElementById(containerId);
+    function renderWaveFlow() {
+      const container = document.getElementById("waveList");
       if (!container) return;
-      if (!data || !data.ondas || !data.geometria) { container.innerHTML = ""; return; }
+      const snap = state.snap;
+      const cfg = state.config;
+      if (!snap || !cfg) { container.innerHTML = ""; return; }
 
-      const gradPrefix = containerId === "waveListA0" ? "a0-" : "sim-";
-      const metricas = data.metricas || {};
-      const tramos = data.tramos || {};
-      const geom = data.geometria?.tramos || {};
-      const centro = data.geometria?.centro_cruce || [0.5, 0.5];
-      const ondasCorredores = data.ondas?.corredores || [];
-      const qMax = data.ondas?.q_sat || 1800;
+      const metricas = snap.metricas?.por_calle || {};
+      const tramos = cfg.tramos || {};
+      const geom = cfg.geometria?.tramos || {};
+      const centro = cfg.geometria?.centro_cruce || [0.5, 0.5];
+      const ondasCorredores = snap.ondas?.corredores || [];
+      const qMax = snap.ondas?.q_sat || 1800;
 
       // Agrupar tramos reales por (calle, sentido)
       const streets = {};
@@ -2556,7 +2831,7 @@
           }
           const pct = agg[d.dir] ?? 0;
           const label = `${meta.abbr} ${isIn ? "\u2192C" : "\u2192borde"}: ${pct.toFixed(0)}%`;
-          const gradId = `wg-${gradPrefix}${streetId}-${d.dir}`;
+          const gradId = `wg-${streetId}-${d.dir}`;
           parts.push(`<g><title>${label}</title>${waveLineGradient(x0, y0, x1, y1, d.muestras, qMax, 2.6, 3.4, gradId)}</g>`);
         });
 
@@ -2568,36 +2843,6 @@
       }
 
       container.innerHTML = `<svg viewBox="-8 -8 116 116" class="wave-svg" preserveAspectRatio="xMidYMid meet">${parts.join("")}</svg>`;
-    }
-
-    function renderWaveFlow() {
-      const snap = state.snap;
-      const cfg = state.config;
-      if (!snap || !cfg) return;
-      renderWaveFlowFor("waveList", {
-        ondas: snap.ondas,
-        geometria: cfg.geometria,
-        tramos: cfg.tramos,
-        metricas: snap.metricas?.por_calle || {},
-      });
-    }
-
-    function renderWaveFlowA0() {
-      const container = document.getElementById("waveListA0");
-      const snap = state.snap;
-      const ondasA0 = snap?.ondas_a0;
-      const geomA0 = snap?.a0_geometria;
-      const cfgA0 = snap?.a0_config;
-      if (!ondasA0 || !geomA0) {
-        if (container) container.innerHTML = '<div class="wave-empty">A0 no disponible — activa la comparación A0.</div>';
-        return;
-      }
-      renderWaveFlowFor("waveListA0", {
-        ondas: ondasA0,
-        geometria: geomA0,
-        tramos: cfgA0?.tramos || {},
-        metricas: snap?.metricas_a0?.por_calle || {},
-      });
     }
 
     function updateUI() {
@@ -2702,7 +2947,6 @@
       syncStreetFlowControls(entradasActuales);
       updateVehicleMixUI();
       renderABComparator();
-      renderA0Comparison();
       renderGEH();
       renderLOS();
       renderODTravelTimes();
@@ -2711,7 +2955,6 @@
       drawChart();
       drawChartA0();
       renderWaveFlow();
-      renderWaveFlowA0();
     }
 
     function updateInspectorBanner() {
@@ -3000,75 +3243,6 @@
             `).join("")}
           </tbody>
         </table>
-      `;
-    }
-
-    // --- Comparación A0 vs Simulado (menú desplegable) ---
-    const A0_COMPARE_METRICS = {
-      congestion: {
-        label: "Congestión",
-        unidad: "%",
-        dec: 1,
-        higherIsBetter: false,
-        getSim: (snap) => (snap?.ondas?.central?.congestion ?? 0) * 100,
-        getA0: (snap) => (snap?.ondas_a0?.central?.congestion ?? 0) * 100,
-      },
-      flujo: {
-        label: "Flujo vehicular",
-        unidad: "veh/h",
-        dec: 0,
-        higherIsBetter: null,
-        getSim: (snap) => snap?.ondas?.central?.flujo_medio ?? 0,
-        getA0: (snap) => snap?.ondas_a0?.central?.flujo_medio ?? 0,
-      },
-      tiempo: {
-        label: "Tiempo estimado de viaje",
-        unidad: "s",
-        dec: 1,
-        higherIsBetter: false,
-        getSim: (snap) => snap?.metricas?.tiempo_viaje_prom_s ?? 0,
-        getA0: (snap) => snap?.metricas_a0?.tiempo_viaje_prom_s ?? 0,
-      },
-    };
-
-    function renderA0Comparison() {
-      const cont = document.getElementById("a0CompareContainer");
-      if (!cont) return;
-      const snap = state.snap;
-      const key = document.getElementById("compareMetricSelect")?.value || "congestion";
-      const cfg = A0_COMPARE_METRICS[key] || A0_COMPARE_METRICS.congestion;
-      const a0Disponible = snap && (snap.ondas_a0 || snap.metricas_a0);
-      if (!snap || !a0Disponible) {
-        cont.innerHTML = "A0 no disponible — el panel A0 actúa como default (sin cambios).";
-        return;
-      }
-      const simVal = Number(cfg.getSim(snap)) || 0;
-      const a0Val = Number(cfg.getA0(snap)) || 0;
-      const delta = a0Val !== 0 ? ((simVal - a0Val) / Math.abs(a0Val)) * 100 : null;
-      const sign = delta != null && delta > 0 ? "+" : "";
-      let cls = "delta-neutral";
-      if (delta != null && Math.abs(delta) >= 0.5 && cfg.higherIsBetter !== null) {
-        const improved = cfg.higherIsBetter ? delta > 0 : delta < 0;
-        cls = improved ? "delta-good" : "delta-bad";
-      }
-      const deltaHtml = delta == null
-        ? '<span class="delta-neutral">—</span>'
-        : `<span class="${cls}">${sign}${delta.toFixed(1)}%</span>`;
-      cont.innerHTML = `
-        <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:4px;">
-          <strong>${cfg.label}</strong>
-          ${deltaHtml}
-        </div>
-        <table class="eng-table">
-          <thead>
-            <tr><th>Caso</th><th>Valor</th></tr>
-          </thead>
-          <tbody>
-            <tr><td>A0 Realidad</td><td>${a0Val.toFixed(cfg.dec)} ${cfg.unidad}</td></tr>
-            <tr><td>Simulado</td><td>${simVal.toFixed(cfg.dec)} ${cfg.unidad}</td></tr>
-          </tbody>
-        </table>
-        <div style="font-size:10px;color:var(--muted);margin-top:4px;">Δ = Simulado vs A0 (%)</div>
       `;
     }
 
@@ -3914,10 +4088,6 @@
     }
 
     // --- Bloque 3 & 4 bindings: A/B, CSV, GEH, O-D ---
-    document.getElementById("compareMetricSelect")?.addEventListener("change", () => {
-      renderA0Comparison();
-    });
-
     document.getElementById("btnSaveBase")?.addEventListener("click", async () => {
       state.snap = await apiPost("/api/guardar_base", { pasos: 0 });
       updateUI();
@@ -4009,6 +4179,28 @@
       showToast("Error conectando con visualizador.py");
       console.error(err);
     });
+
+    // Apple-style segmented card tabs & Capas popover auto-close
+    (function setupAppleChrome() {
+      const tabs = document.getElementById("panelTabs");
+      const cards = document.querySelectorAll("#cardsContainer > .card[data-group]");
+      function applyTab(tab) {
+        if (!tabs) return;
+        tabs.querySelectorAll("button").forEach((b) => b.classList.toggle("active", b.dataset.tab === tab));
+        cards.forEach((c) => c.classList.toggle("tab-hidden", tab !== "todo" && c.dataset.group !== tab));
+      }
+      if (tabs) {
+        tabs.addEventListener("click", (e) => {
+          const btn = e.target.closest("button[data-tab]");
+          if (btn) applyTab(btn.dataset.tab);
+        });
+        applyTab("resumen");
+      }
+      document.addEventListener("click", (e) => {
+        const lm = document.getElementById("layersMenu");
+        if (lm && lm.open && !lm.contains(e.target)) lm.open = false;
+      });
+    })();
   </script>
 </body>
 </html>
