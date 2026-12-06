@@ -10,26 +10,140 @@ Aplicación web interactiva con **Vista Dual Sincronizada (`A0` Realidad Calibra
 
 ---
 
-## 1. Ejecución en 1 comando (sin dependencias externas para correr la app)
+## 1. Instalación
 
-```powershell
+### 1.1 Requisitos
+
+| Requisito | Detalle |
+| :--- | :--- |
+| Python | **3.11 o superior** (recomendado 3.12). Verificar con `python --version`. |
+| Sistema operativo | Linux / macOS / Windows 10+ (la app es multiplataforma; usa `python` como comando de Python). |
+| Dependencias web | **Ninguna** — la app web (`app.py` + `visualizador.py` + `simulador_particulas.py` + `ondas.py` + `tiemposem.py`) usa solo la biblioteca estándar de Python. |
+| Dependencias CV (opcional) | `requirements.txt`: PyTorch (CUDA o CPU), Ultralytics/YOLO, supervision, OpenCV, numpy, scipy, openpyxl, yt-dlp. **Solo para el pipeline offline** `cv_pipeline/` y `monitor_comparable.py`. |
+
+### 1.2 Instalación rápida (recomendada)
+
+Desde la raíz del proyecto:
+
+```bash
+python install.py
+```
+
+El script hace automáticamente:
+
+1. Comprueba que la versión de Python es ≥ 3.11.
+2. Crea un entorno virtual `.venv/` (ignorado por git).
+3. Actualiza `pip` dentro del venv.
+4. Instala `requirements-web.txt` (stdlib puro; no descarga nada pesado).
+5. Ofrece arrancar la app (o usa `--run` para arrancarla directamente).
+
+Opciones de `install.py`:
+
+| Opción | Efecto |
+| :--- | :--- |
+| `python install.py` | Instala el entorno web y pregunta si arrancar la app. |
+| `python install.py --run` | Instala y arranca la app inmediatamente. |
+| `python install.py --no-run` | Instala sin arrancar la app. |
+| `python install.py --no-venv` | No crea venv; usa el Python actual. |
+| `python install.py --cv` | Además instala el pipeline CV offline con PyTorch CUDA (cu124) — **pesado** (~2–6 GB). |
+| `python install.py --cv-cpu` | Además instala el pipeline CV offline con PyTorch CPU (~200 MB). |
+
+> Si no tienes GPU NVIDIA, usa siempre `--cv-cpu` (o nada, si solo quieres la app web).
+
+### 1.3 Instalación manual (sin `install.py`)
+
+```bash
+# 1. Crear entorno virtual
+python -m venv .venv
+
+# 2. Activarlo
+#    Linux/macOS:
+source .venv/bin/activate
+#    Windows (PowerShell):
+#    .venv\Scripts\Activate.ps1
+#    Windows (cmd):
+#    .venv\Scripts\activate.bat
+
+# 3. Actualizar pip e instalar dependencias web (stdlib — no descarga paquetes)
+python -m pip install --upgrade pip
+python -m pip install -r requirements-web.txt
+```
+
+### 1.4 Pipeline de visión computacional offline (opcional)
+
+Solo si necesitas re-procesar los 30 clips reales (`cv_pipeline/`) o re-ejecutar el monitor comparable (`monitor_comparable.py`). **No es necesario para la app web.**
+
+```bash
+# Opción A — con GPU NVIDIA (CUDA cu124):
+python -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124
+python -m pip install -r requirements.txt
+
+# Opción B — solo CPU:
+python -m pip install torch torchvision
+python -m pip install -r requirements.txt
+```
+
+O directamente con el instalador:
+
+```bash
+python install.py --cv      # GPU NVIDIA (CUDA cu124)
+python install.py --cv-cpu  # CPU
+```
+
+> `torch` y `torchvision` están separados deliberadamente: instalar primero con el índice CUDA oficial evita que pip instale por error la compilación solo-CPU en Windows.
+
+---
+
+## 2. Ejecución
+
+### 2.1 App web (principal)
+
+```bash
 python app.py
 ```
 
-Abre automáticamente `http://127.0.0.1:8000` (o usa `python app.py --port 8000 --no-browser`).
+O con el venv creado por `install.py`:
 
-### Otros scripts útiles
-```powershell
+```bash
+.venv/bin/python app.py          # Linux/macOS
+.venv\Scripts\python.exe app.py  # Windows
+```
+
+La app:
+
+- Levanta el servidor HTTP en `http://127.0.0.1:8000` (o `$PORT` si está definido).
+- Abre automáticamente el navegador (se omite si `--no-browser` o si `$PORT` está definido).
+- Sirve `static/index.html` + API JSON; sesiones independientes por navegador (`X-Session-Id`).
+
+Opciones:
+
+```bash
+python app.py --host 127.0.0.1 --port 8000 --escenario escenario_tobalaba.json --seed 42
+python app.py --no-browser          # no abrir navegador automáticamente
+python app.py --help                # ayuda completa
+```
+
+Variables de entorno:
+
+| Variable | Efecto |
+| :--- | :--- |
+| `PORT` | Puerto de escucha (default `8000`). |
+| `HOST` | Host de escucha (default `127.0.0.1`; `0.0.0.0` si `PORT` está definido). |
+
+### 2.2 Otros scripts útiles
+
+```bash
 # Re-ejecutar calibración oficial A0 + pruebas Ceteris Paribus
 python calibracion_a0.py
 
 # Re-ejecutar Monitor Comparable v3 (30 ventanas de 60s contra data_final/)
+# Requiere dependencias CV (ver 1.4): numpy, openpyxl, cv2, etc.
 python monitor_comparable.py --perfil-real --warmup 120
 ```
 
 ---
 
-## 2. Arquitectura Integrada (4 Pilares)
+## 3. Arquitectura Integrada (4 Pilares)
 
 | Pilar | Archivos | Rol |
 | :--- | :--- | :--- |
@@ -40,7 +154,7 @@ python monitor_comparable.py --perfil-real --warmup 120
 
 ---
 
-## 3. Guion de Demo en Vivo (3 minutos)
+## 4. Guion de Demo en Vivo (3 minutos)
 
 1. **Problema y Realidad `A0` (30 s):**
    - Muestra la pantalla inicial única corriendo **`A0 · Realidad Calibrada`** (cruce Tobalaba–MUT, 13:00–18:00). Explica que los flujos, pistas y composición vienen de visión computacional real (`data_final`).
