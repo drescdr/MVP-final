@@ -45,10 +45,20 @@ def venv_python():
     return VENV_DIR / "bin" / "python"
 
 
+def _verificar_venv(py):
+    r = subprocess.run([str(py), "-c", "import sys"], capture_output=True)
+    if r.returncode != 0:
+        fail(
+            f"El entorno virtual no es usable (esperado: {py}). "
+            "Elimina la carpeta .venv y vuelve a ejecutar install.py."
+        )
+
+
 def crear_venv():
     py = venv_python()
     if py.exists():
         info(f"Entorno virtual existente: {VENV_DIR}")
+        _verificar_venv(py)
         return py
     info(f"Creando entorno virtual en {VENV_DIR} ...")
     r = subprocess.run([sys.executable, "-m", "venv", str(VENV_DIR)], cwd=BASE_DIR)
@@ -57,6 +67,7 @@ def crear_venv():
     py = venv_python()
     if not py.exists():
         fail(f"El entorno virtual no se creó correctamente (esperado: {py}).")
+    _verificar_venv(py)
     return py
 
 
@@ -68,9 +79,12 @@ def pip_install(py, *args):
         fail("Fallo la instalación de dependencias (ver salida de pip arriba).")
 
 
-def instalar_web(py):
-    info("Actualizando pip ...")
-    pip_install(py, "--upgrade", "pip")
+def instalar_web(py, upgrade_pip=True):
+    if upgrade_pip:
+        info("Actualizando pip ...")
+        pip_install(py, "--upgrade", "pip")
+    else:
+        info("Usando Python del sistema: no se actualiza pip (--no-venv).")
     info("Instalando dependencias web (requirements-web.txt — solo stdlib) ...")
     pip_install(py, "-r", "requirements-web.txt")
 
@@ -89,8 +103,13 @@ def _tiene_gpu():
 def instalar_cv(py, cpu):
     if cpu:
         info("Instalando PyTorch CPU + torchvision ...")
-        pip_install(py, "torch", "torchvision")
+        pip_install(
+            py, "torch", "torchvision",
+            "--index-url", "https://download.pytorch.org/whl/cpu",
+        )
     else:
+        if sys.platform == "darwin":
+            fail("PyTorch CUDA no está disponible en macOS. Usa --cv-cpu en su lugar.")
         if not _tiene_gpu():
             info("AVISO: no se detectó GPU NVIDIA con nvidia-smi.")
             info("Si no tienes GPU, usa --cv-cpu en su lugar.")
@@ -134,7 +153,7 @@ def main():
     else:
         py = crear_venv()
 
-    instalar_web(py)
+    instalar_web(py, upgrade_pip=not args.no_venv)
 
     if args.cv or args.cv_cpu:
         instalar_cv(py, cpu=args.cv_cpu)
